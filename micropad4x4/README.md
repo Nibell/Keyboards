@@ -15,8 +15,8 @@ to hand-solder. Use it for shortcuts, macros, a numpad or gaming.
 ## Features
 
 - **Compact**: 4 × 4 grid of MX switches – shortcuts, macros, numpad or a mini gaming keyboard.
-- **Through-hole only**: DO-35 diodes and a Pico – easy to hand-solder, no SMD.
-- **Raspberry Pi Pico 1** as controller, on the top of the PCB next to the keys.
+- **Through-hole only**: DO-35 diodes and the Pico on pin headers – easy to hand-solder, no SMD.
+- **Raspberry Pi Pico 1** as controller, on pin headers on the top of the PCB next to the keys.
 - **QMK / VIA / Vial firmware** (`nibell/micropad4x4`), detected automatically in VIA.
 - **PCB sandwich case**: switch plate and bottom plate are made as PCBs too – no 3D printing needed.
 - **Open Source Hardware** (MIT) – OSHW logo, name and Pico pin names on the silkscreen.
@@ -33,7 +33,7 @@ cd Keyboards/micropad4x4
 | | |
 |---|---|
 | Layout | 4 × 4 ortho, 16 × 1u MX (QMK `LAYOUT_ortho_4x4`) |
-| Controller | Raspberry Pi Pico 1 (RP2040), on the top of the PCB, USB at the edge |
+| Controller | Raspberry Pi Pico 1 (RP2040), on pin headers on the top of the PCB, USB at the edge |
 | Matrix | 4 × 4, COL2ROW, 1N4148 DO-35 per key (on the back) |
 | Pins | COL0–3 = GP2–GP5, ROW0–3 = GP10–GP13 |
 | USB | Pico micro-USB, VID `0x4C4E`, PID `0xFEED` |
@@ -59,13 +59,14 @@ Upload the three zips in `production/V3/` (`Top`, `Middle`, `Bottom`) to JLCPCB 
 defaults: 2 layers, 1.6 mm, HASL or ENIG. Black solder mask looks best. No assembly service is needed.
 See `production/V3/Middle/bom.csv` for the parts.
 
-Other parts: Raspberry Pi Pico (optionally 2 × 20 pin headers), 16 MX switches, 16 1N4148 diodes (DO-35), a 4 × 4 keycap set,
+Other parts: Raspberry Pi Pico + 2 × 20 pin headers, 16 MX switches, 16 1N4148 diodes (DO-35), a 4 × 4 keycap set,
 M3 standoffs and screws.
 
 ## Build order
 
 1. **Diodes** on the back of the PCB, next to each switch; cathode band → square pad marked **K**. Trim the leads on the top.
-2. **Pico** on the top of the PCB, chip side up, USB toward the edge: solder it flush, or on 2 × 20 pin headers.
+2. **Pico** on 2 × 20 pin headers on the top of the PCB, chip side up, USB toward the edge: solder the headers to the Pico,
+   put it in the PCB and solder the pins from the back.
 3. **Flash the firmware** (see *Firmware*) and test each key by shorting the switch pads with tweezers.
 4. Put the **switches** through the switch plate, press them into the PCB and solder them.
 5. Screw the **bottom plate** on with M3 standoffs, then fit the keycaps.
