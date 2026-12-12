@@ -77,12 +77,25 @@ You’ll need:
 
 Matrix: COL2ROW, columns GP2–GP5, rows GP10–GP13. USB VID `0x4C4E`, PID `0xFEED`.
 
+Until the Vial PR is merged, the `vial` keymap is on the
+[`nibell/micropad4x4`](https://github.com/Nibell/vial-qmk/tree/nibell/micropad4x4) branch of Nibell/vial-qmk.
+
+Install [QMK](https://docs.qmk.fm/#/newbs), then compile:
+
 ```bash
-qmk compile -kb nibell/micropad4x4 -km default   # or -km via (QMK userspace), or in vial-qmk: make nibell/micropad4x4:vial
+qmk compile -kb nibell/micropad4x4 -km default   # QMK
+qmk compile -kb nibell/micropad4x4 -km via       # VIA (qmk_userspace_via as QMK userspace)
+make nibell/micropad4x4:vial                     # Vial, in vial-qmk
 ```
 
-To flash: hold **BOOTSEL** on the Pico while plugging it in (or press the top-right key, `QK_BOOT`, on the default keymap),
-then copy the `.uf2` file to the `RPI-RP2` drive.
+Flash:
+
+```bash
+qmk flash -kb nibell/micropad4x4 -km default
+```
+
+Or flash manually: hold **BOOTSEL** on the Pico while plugging it in (or press the top-right key, `QK_BOOT`, on the
+default keymap), then copy the `.uf2` file to the `RPI-RP2` drive.
 
 Vial unlock combo: **top-left + top-right key**.
 
