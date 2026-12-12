@@ -1,0 +1,285 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T18:36:27",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/401c3dae-5965-5686-b10b-e893f9fdce2c",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'TestPoint'",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 [TestPoint]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 256.54
+                            },
+                            "uuid": "d4e7752d-6220-519b-89de-e80389e1b758"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 [TestPoint]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 256.54
+                            },
+                            "uuid": "d4e7752d-6220-519b-89de-e80389e1b758"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 314.96
+                            },
+                            "uuid": "e3e8acca-0acb-5b0b-9453-cacbbbd6bf27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Rotary_Encoder'",
+                    "items": [
+                        {
+                            "description": "Symbol ENC1 [RotaryEncoder_Switch_MP]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 180.34
+                            },
+                            "uuid": "25722250-9deb-5953-a3f0-006542c7abe1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol ENC1 [RotaryEncoder_Switch_MP]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 180.34
+                            },
+                            "uuid": "25722250-9deb-5953-a3f0-006542c7abe1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_02x04_Odd_Even]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 218.44
+                            },
+                            "uuid": "7b085a43-ecec-573d-b045-b3093a0279bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_02x04_Odd_Even]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 218.44
+                            },
+                            "uuid": "7b085a43-ecec-573d-b045-b3093a0279bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Button_Switch_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol SW83 [Placeholder_Switch]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 287.02
+                            },
+                            "uuid": "08780244-b424-5c06-b333-35f99c7a561d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'TestPoint'",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 [TestPoint]",
+                            "pos": {
+                                "x": 464.82,
+                                "y": 256.54
+                            },
+                            "uuid": "c9b25e7e-3b27-57d8-b785-21976d96377e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 [TestPoint]",
+                            "pos": {
+                                "x": 464.82,
+                                "y": 256.54
+                            },
+                            "uuid": "c9b25e7e-3b27-57d8-b785-21976d96377e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 464.82,
+                                "y": 314.96
+                            },
+                            "uuid": "16cc0716-ba3a-5f3a-bad9-9e14b3c0026c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 38 [GND, Bidirectional, Line]",
+                            "pos": {
+                                "x": 485.14,
+                                "y": 80.01
+                            },
+                            "uuid": "ee958508-9a97-5d0c-8cf2-dad0fce93769"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 314.96
+                            },
+                            "uuid": "f80f605d-8b65-5cf2-b809-d27e09797e95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'TestPoint'",
+                    "items": [
+                        {
+                            "description": "Symbol TP3 [TestPoint]",
+                            "pos": {
+                                "x": 490.22,
+                                "y": 256.54
+                            },
+                            "uuid": "456b447d-0dd9-5eea-837b-3ff8fc3472db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP3 [TestPoint]",
+                            "pos": {
+                                "x": 490.22,
+                                "y": 256.54
+                            },
+                            "uuid": "456b447d-0dd9-5eea-837b-3ff8fc3472db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Button_Switch_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol SW84 [Placeholder_Switch]",
+                            "pos": {
+                                "x": 490.22,
+                                "y": 287.02
+                            },
+                            "uuid": "bdef8b40-b685-5f01-b8cf-97c878dddaa4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG03 [PWR_FLAG]",
+                            "pos": {
+                                "x": 490.22,
+                                "y": 314.96
+                            },
+                            "uuid": "4e5daa27-46cd-5585-bff3-5a5a31ef7764"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "custom-q1-pico.kicad_sch"
+}
