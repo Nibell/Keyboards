@@ -1,0 +1,8 @@
+Bottom foams (3 mm PORON case foam + 1 mm silicone pad): cut a rectangular pocket for the Pico.
+Measured from the LEFT edge and the BACK (USB side) edge of the PCB outline, foam lying top-up:
+  from left edge  49.4 .. 105.4 mm
+  from back edge  22.2 .. 48.2 mm
+  size            56.0 x 26.0 mm
+
+Plate foam (POLON, between PCB and plate): the diodes, the two tact switches and J1 sit on top of
+the PCB, so either leave this foam out, or cut slits/holes at those spots (model q1-full shows the cuts).

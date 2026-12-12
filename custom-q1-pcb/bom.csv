@@ -1,0 +1,12 @@
+Ref,Qty,Part,Package,Notes,Example source
+SW1-SW82,82,MX-style switch (3/5-pin),THT,Plate-mount; soldered (no hotswap),Your existing Q1 switches
+D1-D83,83,1N4148 diode,DO-35 axial,Bend 7.62 mm (0.3in) pitch; cathode band = square pad,Any
+U1,1,Raspberry Pi Pico (RP2040; non-W),Castellated module,Mounted chip-side up under PCB via headers,e.g. Elecfreaks / RPi
+J_PICO,2,1x20 pin header 2.54 mm (male),THT,Standard 2.5 mm plastic; ships with many Picos,Any
+SHIM,1,0.5 mm spacer / washer layer,-,Optional; sets 3.0 mm Pico gap,Kapton/plastic
+SW_RESET;SW_BOOT,2,6x3.5 mm tact switch,THT 2-pin,Pressed through plate openings,APEM MJTP1243 (6x3.5 H4.3) or compatible
+ENC1,1,EC11E rotary encoder with push switch (20 mm shaft),THT,Desolder from the stock PCB or buy Alps EC11E,Stock / any
+J1,0-1,2x4 2.54 mm pads,THT,Solder the stock daughterboard cable wires directly (or fit 2x4 header),-
+WIRE,3,30 AWG wire ~5 cm,-,Pico TP2/TP3/TP6 to PCB pads DM/DP/BOOT,-
+PCB,1,q1-pico PCB 2-layer 1.6 mm FR4,-,Gerbers in fab/q1-pico-jlcpcb.zip,JLCPCB
+--,--,Reused from stock Q1 V2,--,Case; plate; plate foam; case foam; silicone; poron; gaskets; stabs; knob+encoder; USB-C/Mac-Win daughterboard+cable; screws; keycaps,--

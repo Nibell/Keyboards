@@ -23,6 +23,7 @@ This repository includes:
 
 - `extra/`: Schematics and files for keyboard components.
 - `micropad4x4/`:  [Custom Micropad 4x4](https://github.com/Nibell/Keyboards/tree/main/micropad4x4)
+- `custom-q1-pcb/`: [Custom Q1 PCB – Keychron Q1 V2 ISO, Raspberry Pi Pico, through-hole](https://github.com/Nibell/Keyboards/tree/main/custom-q1-pcb)
 
 ## License
 

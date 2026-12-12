@@ -1,0 +1,199 @@
+# Custom Q1 PCB – Keychron Q1 V2 ISO, Raspberry Pi Pico, through-hole only
+
+A drop-in replacement PCB for the **Keychron Q1 V2 (knob version)**. It has a **Nordic/Swedish ISO** layout and uses only
+**through-hole** parts. The controller is a **Raspberry Pi Pico (RP2040)**. There are no LEDs and no SMD parts: every part is solder-through-a-hole.
+
+It reuses everything else from the stock keyboard: the case, plate, foams, gaskets, stabilizers, knob/encoder and the stock
+USB-C + Mac/Win daughterboard with its cable.
+
+Inspired by [nathantsai1/normalpad](https://github.com/nathantsai1/normalpad). The outline, mounting holes and switch
+positions come from Keychron's published CAD
+([Keychron-Keyboards-Hardware-Design](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)).
+
+> Not affiliated with or endorsed by Keychron. "Compatible with Keychron Q1 V2." This repo contains no Keychron design
+> files. The assemblies that use their geometry are regenerated locally from your own download (see *3D models*).
+
+| Top | Bottom | PCBA |
+|---|---|---|
+| ![](fab/render-top.png) | ![](fab/render-bottom.png) | ![](3d/q1-pcba.png) |
+
+## Features
+
+- **Drop-in**: stock Q1 V2 knob outline, screw holes, switch/stab/encoder positions – reuse the case, plate, foams and daughterboard.
+- **Through-hole only**: diodes, tact switches, headers – easy to hand-solder, 0 SMD pads.
+- **Raspberry Pi Pico 1** as controller, mounted under the PCB.
+- **Vial/QMK firmware** with stock-like Mac/Win layers and knob = volume.
+- **Clean 2-layer routing**: rows on the top layer, columns on the bottom, 45° corners; solid GND on both layers stitched with ~360 vias.
+- **Open Source Hardware** (MIT) – logo, credits and Pico pin names on the back silkscreen, key names on the front.
+
+## Getting Started
+
+```bash
+git clone https://github.com/Nibell/Keyboards.git
+cd Keyboards/custom-q1-pcb
+```
+
+## Specs
+
+| | |
+|---|---|
+| Layout | ISO 83 keys (75%), Q1 V2 knob: 2u Backspace, ISO Enter, 1.25u LShift + `<`, 6.25u space |
+| Controller | Raspberry Pi Pico 1 (RP2040, non-W), mounted under the PCB, chip side facing the PCB, 3.0 mm gap |
+| Matrix | 6 × 15, COL2ROW, 1N4148 DO-35 per key (83 incl. encoder push) |
+| Pins | COL0–14 = GP0–14, ROW0–5 = GP15–20, encoder A/B = GP21/GP22, Mac/Win = GP26 |
+| USB | Stock USB-C daughterboard → J1 → Pico TP2/TP3 (D−/D+). The Pico micro-USB still works too |
+| PCB | 2-layer, 1.6 mm, GND pour on both layers tied together with stitching vias (no floating copper), 0 SMD pads, DRC clean (0 unconnected, 0 clearance errors) |
+| Firmware | QMK / **Vial** (`firmware/`) |
+
+## Files
+
+```
+pcb/        KiCad 10 project: q1-pico.kicad_pcb, q1-pico.kicad_sch (+ q1-pico-schematic.pdf);
+            footprints/symbols/3D models come from the repo's shared ../../extra libraries
+fab/        Gerbers + drill (JLCPCB-ready zip), renders
+firmware/   QMK keyboard (custom_q1_pico) + prebuilt .uf2 (vial, default)
+3d/         q1-pcba.step/.glb – this PCB with Pico, headers, diodes and tacts (no Keychron geometry)
+            foam-cut.txt – where to trim the stock foams
+bom.csv     Bill of materials
+tools/      Generators: layout → PCB → router → silk → GND stitching → DRC, 3D assemblies, firmware JSON
+```
+
+## Ordering
+
+Upload `fab/q1-pico-jlcpcb.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
+Pick "Specify a location" for the order number – the `JLCJLCJLCJLC` text on the back marks the spot. Board size is about 310.5 × 126.9 mm.
+No assembly service is needed. See `bom.csv` for the parts.
+
+## Build order
+
+1. **Desolder the encoder** from the stock PCB, or use a new EC11E with a 20 mm shaft.
+2. **Diodes** (top side, next to each switch; cathode band → square pad marked **K**). Diodes and switch leads that sit over the Pico area
+   (left side; silk: "PICO UNDER PCB") **must be trimmed flush** after soldering, because the Pico sits 3 mm below them.
+3. **Tact switches** RESET and BOOT on the top side. They line up with the plate openings and can be pressed with a
+   pin through the plate.
+4. **Pico**:
+   1. Solder 2 × 20 pin headers to the Pico, long pins toward the PCB.
+   2. Put the Pico chip-side up against the PCB bottom on the headers, with a 0.5 mm shim between the plastic and the PCB so the gap is 3.0 mm.
+   3. Solder the pins from the top and trim them flush on top. Also trim the header stubs under the Pico flush.
+5. **Wire the Pico test points** with thin (30 AWG) wire to the pads next to it:
+   * Pico **TP3 → DP** pad, Pico **TP2 → DM** pad (USB data to J1 / stock USB-C)
+   * Pico **TP6 → BOOT** pad (BOOT tact on the PCB)
+
+   Keep the D+/D− wires short and the same length.
+6. **Encoder** from the top.
+7. Fit the **stabs** to the plate, put the plate + plate foam on the PCB, and solder the **switches** last.
+
+### J1 – stock daughterboard cable
+
+| J1 pin | Signal | | J1 pin | Signal |
+|---|---|---|---|---|
+| 1 | VBUS | | 2 | GND |
+| 3 | D+ | | 4 | D− |
+| 5 | MAC/WIN (GP26) | | 6 | 3V3 |
+| 7 | GND | | 8 | VBUS |
+
+The stock 7-wire cable has no published pinout. **Identify each wire with a multimeter** against the USB-C connector on
+the daughterboard (VBUS, GND, D+, D−) and against the Mac/Win slide switch. Then solder the wires to the J1 pads.
+
+* J1 VBUS goes straight to the Pico VBUS pin (40), which is also the micro-USB 5 V, and D+/D− are shared with the
+  micro-USB. **Never plug in the USB-C and the Pico micro-USB at the same time.**
+* **Mac/Win switch:** wire its common pin to MAC/WIN (GP26) and one throw to GND. If Mac/Win reads backwards, swap the throw.
+  Firmware: switch to GND = Windows layers.
+
+### Foams
+
+The stock foams are reused. `3d/foam-cut.txt` lists the small cut-outs:
+* the plate foam needs ISO openings and clearance for the diodes, tacts and J1;
+* the bottom foams need a pocket for the Pico.
+
+## Firmware
+
+Prebuilt files are in `firmware/`: `custom_q1_pico_vial.uf2` (Vial, recommended) and `custom_q1_pico_default.uf2`.
+
+Flashing:
+1. Get into the bootloader in one of these ways:
+   * hold **BOOT** and tap **RESET**;
+   * double-tap **RESET**;
+   * hold **Esc** while plugging in.
+2. The Pico shows up as the drive `RPI-RP2`.
+3. Copy the `.uf2` file onto it.
+
+Keymap (like the stock Q1):
+* layers MAC_BASE / MAC_FN / WIN_BASE / WIN_FN, picked by the Mac/Win switch;
+* knob = volume (Fn + knob = brightness), knob press = mute.
+
+Set your OS keyboard layout to **Swedish**: the firmware sends standard ISO positions, so Å/Ä/Ö/`<` print correctly.
+Vial unlock combo: **Esc + Del**.
+
+Building from source with [vial-qmk](https://github.com/vial-kb/vial-qmk):
+
+```sh
+cp -r firmware/custom_q1_pico <vial-qmk>/keyboards/
+cd <vial-qmk> && make custom_q1_pico:vial
+```
+
+`tools/gen_firmware.py` regenerates `keyboard.json` and `vial.json` from the key table.
+
+## 3D models
+
+`3d/q1-pcba.step` is the bare assembly: the PCB with Pico, headers, diodes and tacts.
+
+`tools/make_3d.py` builds assemblies with all stock parts from Keychron's `Q1-V2-Full-Model` STEP: the plate converted to ISO, ISO keycaps,
+stabs, foams and case. Variants:
+`full`, `no-keycaps`, `no-topcase`, `bottom-pcba`, `internals`, `pcba-switches`, `pcba`, `exploded`
+(STEP + GLB + PNG). These are not redistributed here because of Keychron's license.
+
+```sh
+# needs: python with OCP (cadquery-ocp), numpy, pyvista
+python tools/extract_stock.py                 # in the folder with Q1-V2-Full-Model-20211220.stp → parts.pkl, shapes/
+# only diodes, tacts, J1 and test points – switches, encoder and Pico are added by make_3d.py
+kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' pcb/q1-pico.kicad_pcb -o board.step
+python tools/make_3d.py board.step tools/layout.json <KiCad>/3dmodels/Module.3dshapes/RaspberryPi_Pico.step shapes parts.pkl out3d
+python tools/render_3d.py out3d
+```
+
+## Schematic and libraries
+
+`pcb/q1-pico.kicad_sch` is generated from the board (`tools/gen_sch.py`) and is in sync with it: ERC 0 errors, and the
+DRC schematic-parity check only reports the Pico's three SWD pins, which have no pads on the board (see below).
+
+The project uses the shared libraries in this repo's `extra/` folder, through relative lib tables in `pcb/`
+(`${KIPRJMOD}/../../extra/...`), so open it from inside a clone of the whole Keyboards repo:
+
+| Part | Library |
+|---|---|
+| Key switches | `MX:MX_PCB_1.00u` |
+| Diodes | `Components:Diode_DO-35` |
+| Pico | `MCU:Raspberry_Pi_Pico_Flipped` (symbol `extra:Raspberry_Pi_Pico`) |
+
+Everything else (tact switches, encoder, header, test points, mounting holes) comes from KiCad's standard libraries.
+
+> **Pico footprint:** the board copy of `Raspberry_Pi_Pico_Flipped` has its SMD castellation pads and the three SWD pads
+> removed. In the library footprint each SMD pad overlaps the opposite pin's hole when mounted this way (pin 1 ↔ 40 etc.),
+> and the SWD pads collide with a switch. KiCad therefore reports a footprint/library mismatch on U1 –
+> **do not "Update footprint from library" on U1**, it would bring the shorts back. SWD is not needed: flash over USB (BOOTSEL).
+
+## Regenerating the PCB
+
+`tools/layout.json` holds every footprint position, derived from the Keychron CAD and checked against a real Q1 V2 ISO
+board. `PY=<python with numpy+shapely> tools/run_all.sh <outdir>` runs:
+
+1. `gen_pcb.py` – place footprints (from `extra/` + KiCad libs) and nets, `route.py zones` – GND pours on both layers
+2. `export.py` + `router.py` – grid A* router: rows on F.Cu (horizontal), columns on B.Cu (vertical), 45° bends,
+   retries failed nets first until everything routes
+3. `finish.py` – apply tracks, key legends, back silk (OSHW logo, credits, Pico pin names)
+4. `kfill.py` + `stitch.py` – fill, find GND islands / isolated pieces and add stitching vias (repeat 3×)
+5. `gen_sch.py` – schematic from the board, ERC, then DRC with schematic parity
+
+It needs KiCad 10. Remaining DRC warnings are cosmetic (silk overlaps, the Pico courtyard under the switches by design,
+and a few GND pads with one thermal spoke).
+
+### Why some Pico pins are not grounded
+
+Every unused copper area is GND. The unused Pico pins are deliberately left unconnected:
+GP27, GP28, ADC_VREF, **3V3_EN** (tying it to GND turns the Pico's 3.3 V regulator off) and **VSYS** (GND here would short
+the supply).
+
+## License
+
+The PCB, firmware and tools are MIT licensed. Keychron and Q1 are trademarks of Keychron.
