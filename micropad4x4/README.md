@@ -31,7 +31,9 @@ The project uses the shared libraries in this repo's `extra/` folder through rel
 | Diodes | `Components:Diode_DO-35` (symbol `extra:Placeholder_Diode`) |
 | Pico | `MCU:Raspberry_Pi_Pico` (symbol `extra:MCU_Raspberry_Pi_Pico`) |
 
-Mounting holes and the OSHW logo come from KiCad's standard libraries. 3D models are in `extra/3dmodels/`.
+Mounting holes and the OSHW logo come from KiCad's standard libraries and are marked *board only* (not in the schematic).
+3D models are in `extra/3dmodels/`. ERC: 0 errors (unused Pico pins have no-connect flags). DRC: 0 unconnected,
+0 schematic-parity issues; the remaining warnings are silk-over-copper and the plates' unconnected copper fills.
 
 To regenerate the 3D model and renders:
 
@@ -66,13 +68,23 @@ You’ll need:
 
 ### 3. Flash Firmware
 
-- Install [QMK Firmware](https://docs.qmk.fm/#/newbs).
-- Build and flash the firmware for your microcontroller:
+| Firmware | Where | Status |
+|---|---|---|
+| QMK | [`keyboards/nibell/micropad4x4`](https://github.com/qmk/qmk_firmware/tree/master/keyboards/nibell/micropad4x4) | merged ([#24662](https://github.com/qmk/qmk_firmware/pull/24662)) |
+| VIA keymap | [`qmk_userspace_via`](https://github.com/the-via/qmk_userspace_via/tree/main/keyboards/nibell/micropad4x4) | merged ([#33](https://github.com/the-via/qmk_userspace_via/pull/33)) |
+| VIA definition | [`v3/nibell/micropad4x4`](https://github.com/the-via/keyboards/tree/master/v3/nibell/micropad4x4) | merged ([#2376](https://github.com/the-via/keyboards/pull/2376)) – detected automatically in [usevia.app](https://usevia.app) |
+| Vial | [`vial-qmk`](https://github.com/vial-kb/vial-qmk/tree/vial/keyboards/nibell/micropad4x4) | PR open ([#1060](https://github.com/vial-kb/vial-qmk/pull/1060)) – adds the `vial` keymap |
 
-  ```bash
-  qmk compile -kb nibell/micropad4x4 -km default
-  qmk flash -kb nibell/micropad4x4 -km default
-  ```
+Matrix: COL2ROW, columns GP2–GP5, rows GP10–GP13. USB VID `0x4C4E`, PID `0xFEED`.
+
+```bash
+qmk compile -kb nibell/micropad4x4 -km default   # or -km via (QMK userspace), or in vial-qmk: make nibell/micropad4x4:vial
+```
+
+To flash: hold **BOOTSEL** on the Pico while plugging it in (or press the top-right key, `QK_BOOT`, on the default keymap),
+then copy the `.uf2` file to the `RPI-RP2` drive.
+
+Vial unlock combo: **top-left + top-right key**.
 
 ## License
 
