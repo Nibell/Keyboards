@@ -4,6 +4,9 @@ A step-by-step workflow for adding a new board to this repo with KiCad and the s
 [micropad4x4](../micropad4x4) and [custom-q1-pico](../custom-q1-pico) were made this way. At the end you have a KiCad project,
 JLCPCB files, and QMK, VIA and Vial firmware.
 
+An AI coding agent can do the same steps for you: see [AGENTS.md](../AGENTS.md) and the
+[`new-keyboard` skill](../.github/skills/new-keyboard/SKILL.md) (in Copilot CLI: `/new-keyboard`).
+
 ## 0. Before you start
 
 - Tools: KiCad 10, Docker (for building QMK) and the `gh` CLI.
