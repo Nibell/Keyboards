@@ -13,7 +13,7 @@ positions come from Keychron's published CAD
 > Not affiliated with or endorsed by Keychron. "Compatible with Keychron Q1 V2." This repo contains no Keychron design
 > files. The assemblies that use their geometry are regenerated locally from your own download (see *3D models*).
 
-| Top | Bottom | PCBA |
+| Top | Bottom | 3D |
 |---|---|---|
 | ![](images/render-top.png) | ![](images/render-bottom.png) | ![](images/q1-pcba.png) |
 
