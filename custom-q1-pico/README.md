@@ -109,12 +109,12 @@ The stock foams are reused. `3d/foam-cut.txt` lists the small cut-outs:
 The firmware is the QMK keyboard **`nibell/custom_q1_pico`** (VID `0x4C4E`, PID `0x5131`), in the same places as the
 [micropad4x4](../micropad4x4):
 
-| | Repo | Path |
-|---|---|---|
-| QMK (`default` keymap) | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | `keyboards/nibell/custom_q1_pico` |
-| VIA keymap | [the-via/qmk_userspace_via](https://github.com/the-via/qmk_userspace_via) | `keyboards/nibell/custom_q1_pico/keymaps/via` |
-| VIA definition | [the-via/keyboards](https://github.com/the-via/keyboards) | `v3/nibell/custom_q1_pico/custom_q1_pico.json` |
-| Vial | [vial-kb/vial-qmk](https://github.com/vial-kb/vial-qmk) | `keyboards/nibell/custom_q1_pico` |
+| | Repo | Path | Status |
+|---|---|---|---|
+| QMK (`default` keymap) | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | `keyboards/nibell/custom_q1_pico` | branch ready, PR after hardware test |
+| VIA keymap | [the-via/qmk_userspace_via](https://github.com/the-via/qmk_userspace_via) | `keyboards/nibell/custom_q1_pico/keymaps/via` | branch ready, PR after QMK merge |
+| VIA definition | [the-via/keyboards](https://github.com/the-via/keyboards) | `v3/nibell/custom_q1_pico/custom_q1_pico.json` | branch ready, PR after QMK merge |
+| Vial | [vial-kb/vial-qmk](https://github.com/vial-kb/vial-qmk) | `keyboards/nibell/custom_q1_pico/keymaps/vial` | branch ready, PR after hardware test |
 
 Until those are merged, the same files are on the `nibell/custom_q1_pico` branch of
 [Nibell/qmk_firmware](https://github.com/Nibell/qmk_firmware/tree/nibell/custom_q1_pico),
@@ -123,13 +123,21 @@ Until those are merged, the same files are on the `nibell/custom_q1_pico` branch
 [Nibell/vial-qmk](https://github.com/Nibell/vial-qmk/tree/nibell/custom_q1_pico).
 Before VIA lists the board, load the definition JSON in VIA's *Design* tab.
 
+Install [QMK](https://docs.qmk.fm/#/newbs), then compile:
+
 ```sh
 qmk compile -kb nibell/custom_q1_pico -km default   # QMK
 qmk compile -kb nibell/custom_q1_pico -km via       # VIA (qmk_userspace_via as QMK userspace)
 make nibell/custom_q1_pico:vial                     # Vial, in vial-qmk
 ```
 
-Flashing:
+Flash:
+
+```sh
+qmk flash -kb nibell/custom_q1_pico -km default
+```
+
+Or flash manually:
 1. Get into the bootloader in one of these ways:
    * hold **BOOT** and tap **RESET**;
    * double-tap **RESET**;
@@ -166,9 +174,9 @@ The project uses the shared libraries in this repo's `extra/` folder, through re
 
 | Part | Library |
 |---|---|
-| Key switches | `MX:MX_PCB_1.00u` |
-| Diodes | `Components:Diode_DO-35` |
-| Pico | `MCU:Raspberry_Pi_Pico_Flipped` (symbol `extra:Raspberry_Pi_Pico`) |
+| Key switches | `MX:MX_PCB_1.00u` (symbol `extra:Placeholder_Keyswitch`) |
+| Diodes | `Components:Diode_DO-35` (symbol `extra:Placeholder_Diode`) |
+| Pico | `MCU:Raspberry_Pi_Pico_Flipped` (symbol `extra:MCU_Raspberry_Pi_Pico`) |
 
 Everything else (tact switches, encoder, header, test points, mounting holes) comes from KiCad's standard libraries.
 

@@ -4,13 +4,13 @@ A 4 × 4 macropad (16 keys) in a **PCB sandwich**: switch plate, PCB and bottom 
 together with M3 standoffs. The controller is a **Raspberry Pi Pico (RP2040)**. Every part is through-hole, so it is easy
 to hand-solder. Use it for shortcuts, macros, a numpad or gaming.
 
-| Photo | PCB | Render |
+| Top | Bottom | 3D |
 |---|---|---|
-| ![](images/micorpad4x4.jpg) | ![](images/micorpad4x4-pcb.jpg) | ![](images/render-iso.png) |
+| ![](images/render-top.png) | ![](images/render-bottom.png) | ![](images/render-iso.png) |
 
-| Top | Bottom |
+| Built | PCB |
 |---|---|
-| ![](images/render-top.png) | ![](images/render-bottom.png) |
+| ![](images/micorpad4x4.jpg) | ![](images/micorpad4x4-pcb.jpg) |
 
 ## Features
 
@@ -87,7 +87,7 @@ VIA ([usevia.app](https://usevia.app)) detects the board automatically.
 
 Install [QMK](https://docs.qmk.fm/#/newbs), then compile:
 
-```bash
+```sh
 qmk compile -kb nibell/micropad4x4 -km default   # QMK
 qmk compile -kb nibell/micropad4x4 -km via       # VIA (qmk_userspace_via as QMK userspace)
 make nibell/micropad4x4:vial                     # Vial, in vial-qmk
@@ -95,7 +95,7 @@ make nibell/micropad4x4:vial                     # Vial, in vial-qmk
 
 Flash:
 
-```bash
+```sh
 qmk flash -kb nibell/micropad4x4 -km default
 ```
 
