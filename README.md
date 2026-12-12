@@ -21,6 +21,7 @@ This repository includes:
 
 ## Repository Structure
 
+- `docs/`: [How to make a new keyboard PCB](docs/new-keyboard.md) – KiCad, production files, QMK/VIA/Vial.
 - `extra/`: Schematics and files for keyboard components.
 - `micropad4x4/`:  [Custom Micropad 4x4](https://github.com/Nibell/Keyboards/tree/main/micropad4x4)
 - `custom-q1-pico/`: [Custom Q1 Pico – Keychron Q1 V2 ISO, Raspberry Pi Pico, through-hole](https://github.com/Nibell/Keyboards/tree/main/custom-q1-pico)

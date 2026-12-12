@@ -53,7 +53,8 @@ cd Keyboards/custom-q1-pico
 - **`production/V1/`**: `custom-q1-pico.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
 - **`3d/`**: `q1-pcba.step/.glb` – this PCB with Pico, headers, diodes and tacts (no Keychron geometry);
   `foam-cut.txt` – where to trim the stock foams.
-- **`tools/`**: generators: layout → PCB → router → silk → GND stitching → DRC, schematic, 3D assemblies, firmware JSON.
+
+To make another board the same way, see [docs/new-keyboard.md](../docs/new-keyboard.md).
 
 ## Ordering
 
@@ -143,30 +144,21 @@ Keymap (like the stock Q1):
 Set your OS keyboard layout to **Swedish**: the firmware sends standard ISO positions, so Å/Ä/Ö/`<` print correctly.
 Vial unlock combo: **Esc + Del**.
 
-`tools/gen_firmware.py` regenerates `keyboard.json`, `vial.json` and the VIA definition from the key table
-(`--qmk <dir>`, `--vial <dir>`, `--via <file>`).
+To change the firmware, edit the files directly in the `nibell/custom_q1_pico` branches listed above.
 
 ## 3D models
 
 `3d/q1-pcba.step` is the bare assembly: the PCB with Pico, headers, diodes and tacts.
 
-`tools/make_3d.py` builds assemblies with all stock parts from Keychron's `Q1-V2-Full-Model` STEP: the plate converted to ISO, ISO keycaps,
-stabs, foams and case. Variants:
-`full`, `no-keycaps`, `no-topcase`, `bottom-pcba`, `internals`, `pcba-switches`, `pcba`, `exploded`
-(STEP + GLB + PNG). These are not redistributed here because of Keychron's license.
-
 ```sh
-# needs: python with OCP (cadquery-ocp), numpy, pyvista
-python tools/extract_stock.py                 # in the folder with Q1-V2-Full-Model-20211220.stp → parts.pkl, shapes/
-# only diodes, tacts, J1 and test points – switches, encoder and Pico are added by make_3d.py
-kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' custom-q1-pico.kicad_pcb -o board.step
-python tools/make_3d.py board.step tools/layout.json <KiCad>/3dmodels/Module.3dshapes/RaspberryPi_Pico.step shapes parts.pkl out3d
-python tools/render_3d.py out3d
+kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' custom-q1-pico.kicad_pcb -o 3d/q1-pcba.step
 ```
+
+Assemblies with Keychron's stock case, plate, keycaps and foams are not redistributed here because of Keychron's license.
 
 ## Schematic and libraries
 
-`custom-q1-pico.kicad_sch` is generated from the board (`tools/gen_sch.py`) and is in sync with it: ERC 0 errors, and the
+`custom-q1-pico.kicad_sch` is in sync with the board: ERC 0 errors, and the
 DRC schematic-parity check only reports the Pico's three SWD pins, which have no pads on the board (see below).
 
 The project uses the shared libraries in this repo's `extra/` folder, through relative lib tables next to the project
@@ -185,19 +177,12 @@ Everything else (tact switches, encoder, header, test points, mounting holes) co
 > and the SWD pads collide with a switch. KiCad therefore reports a footprint/library mismatch on U1 –
 > **do not "Update footprint from library" on U1**, it would bring the shorts back. SWD is not needed: flash over USB (BOOTSEL).
 
-## Regenerating the PCB
+## Editing the PCB
 
-`tools/layout.json` holds every footprint position, derived from the Keychron CAD and checked against a real Q1 V2 ISO
-board. `PY=<python with numpy+shapely> tools/run_all.sh <outdir>` runs:
-
-1. `gen_pcb.py` – place footprints (from `extra/` + KiCad libs) and nets, `route.py zones` – GND pours on both layers
-2. `export.py` + `router.py` – grid A* router: rows on F.Cu (horizontal), columns on B.Cu (vertical), 45° bends,
-   retries failed nets first until everything routes
-3. `finish.py` – apply tracks, key legends, back silk (OSHW logo, credits, Pico pin names)
-4. `kfill.py` + `stitch.py` – fill, find GND islands / isolated pieces and add stitching vias (repeat 3×)
-5. `gen_sch.py` – schematic from the board, ERC, then DRC with schematic parity
-
-It needs KiCad 10. Remaining DRC warnings are cosmetic (silk overlaps, the Pico courtyard under the switches by design,
+Open `custom-q1-pico.kicad_pro` in KiCad 10 and edit it by hand; the workflow is in [docs/new-keyboard.md](../docs/new-keyboard.md).
+Footprint positions come from the Keychron CAD and were checked against a real Q1 V2 ISO board.
+Rows are on F.Cu, columns on B.Cu, GND pours on both layers with stitching vias.
+Remaining DRC warnings are cosmetic (silk overlaps, the Pico courtyard under the switches by design,
 and a few GND pads with one thermal spoke).
 
 ### Why some Pico pins are not grounded
@@ -208,4 +193,4 @@ the supply).
 
 ## License
 
-The PCB, firmware and tools are MIT licensed. Keychron and Q1 are trademarks of Keychron.
+The PCB and firmware are MIT licensed (see the repo [LICENSE](../LICENSE)). Keychron and Q1 are trademarks of Keychron.

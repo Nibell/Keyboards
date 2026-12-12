@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# KiCad backups / local state
+*.kicad-save-*
+*-backups/
+fp-info-cache
+*.lck
+*.kicad_prl.lck
+_autosave-*
+logs/
+
+# Autorouter exchange files
+freerouting.jar
+*.dsn
+*.ses
+
+# Assemblies containing third-party (e.g. Keychron) geometry – not redistributable
+**/3d/with-stock-parts/
+
+# Python
+__pycache__/
+.venv/
