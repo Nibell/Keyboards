@@ -168,7 +168,8 @@ Follow **7A** for RP2040 boards or **7B** for nRF52840 boards – never both.
 
 ### 7A – RP2040: QMK + VIA + Vial (template custom-q1-rp2040 / micropad4x4)
 
-Sibling clones (fork under `Nibell` with `gh repo fork --clone` if missing, add `upstream`):
+Sibling clones (fork under `Nibell` with `gh repo fork --clone` if missing, add `upstream` and block pushing to it with
+`git remote set-url --push upstream no_push`; branches go to the fork only):
 `../qmk_firmware` (qmk/qmk_firmware, `master`), `../qmk_userspace_via` (the-via/qmk_userspace_via, `main`),
 `../via-keyboards` (the-via/keyboards, `master`), `../vial-qmk` (vial-kb/vial-qmk, `vial`).
 In each: `git fetch upstream && git checkout -b nibell/<snake> upstream/<default branch>`.
@@ -220,7 +221,9 @@ definition) only after QMK has merged. Put the compare links in the final report
 
 ### 7B – nRF52840: ZMK (template custom-q1-super-mini-nRF52840)
 
-Details in "Wireless boards (ZMK)" in `docs/new-keyboard.md`. ZMK wants new keyboards as modules, so the shield goes in
+Details in "Wireless boards (ZMK)" in `docs/new-keyboard.md`. Tools: ZMK CLI (`uv tool install zmk`) and `../zmk-config`
+(Nibell/zmk-config; if missing: `zmk init`, then set ZMK `main` in `config/west.yml` and the workflow, then
+`zmk module add https://github.com/Nibell/zmk-keyboard-nibell main`). ZMK wants new keyboards as modules, so the shield goes in
 the module `../zmk-keyboard-nibell` (Nibell/zmk-keyboard-nibell, branch `main`); there is no ZMK fork. Copy
 `boards/shields/custom_q1_super_mini_nrf52840/` to `boards/shields/<snake>/` and rename the files:
 
@@ -249,7 +252,8 @@ The `.config` must show VID `0x4C4E` and the new PID. Commit as `Nibell19 <nibel
 `Add <snake> shield` + a body), **no Copilot/AI mention and no co-author trailer**, push `main`, and confirm the module's
 **Build ZMK firmware** run is green. Then in `../zmk-config`: `zmk update`, `zmk keyboard add -k <snake> -c nice_nano@2.0.0//zmk`,
 add `snippet: studio-rpc-usb-uart` to the new `build.yaml` entry (the zmk-config must use ZMK `main` in `config/west.yml` and
-`build-user-config.yml@main` in `.github/workflows/build.yml`), commit, push, confirm the run has the `.uf2`.
+`build-user-config.yml@main` in `.github/workflows/build.yml`), commit (same author rules), push, confirm the run has the
+`firmware` artifact with `<snake>-nice_nano-zmk.uf2`.
 ZMK has no official module list. Add the board's entry to `../awesome-zmk` (fork `Nibell/awesome-zmk`, branch
 `nibell/<snake>`, push to the fork only); open that PR and add the repo topics `zmk-module` / `zmk-keyboard` only after
 the user has tested the hardware. Link the module and zmk-config in
@@ -257,9 +261,11 @@ the board README (*Firmware*).
 
 ## Phase 8 – Finish
 
-1. Root `README.md` entry, board README firmware table (status: "branch ready, PR after hardware test").
+1. Root `README.md` entry, board README firmware table (status QMK/VIA/Vial: "branch ready, PR after hardware test";
+   ZMK: "builds, untested on hardware") and the *What to buy* table.
 2. Re-run the Phase 4 gate; `git status` must show only the new board folder and the README change.
 3. Commit in this repo (ask the user whether to add a Copilot co-author trailer – default none) and push.
 4. Remove `$SCRATCH`.
-5. Report: board summary (size, matrix, pins, PID), ERC/DRC result, files, firmware branches + build results, and the
-   user's remaining steps (order, build, test, photo → imgur, open PRs).
+5. Report: board summary (size, matrix, pins, PID), ERC/DRC result, files, firmware branches (QMK) or module +
+   zmk-config commits (ZMK) + build results, and the user's remaining steps (order, build, test, photo → imgur, open
+   the QMK/Vial/VIA PRs or the awesome-zmk PR + repo topics).
