@@ -1,6 +1,6 @@
 ---
 name: new-keyboard
-description: Create a new keyboard or macropad in the Nibell/Keyboards repo end to end – interview the user, generate the KiCad 10 project (schematic + PCB) with the shared extra/ libraries, pass ERC/DRC, export JLCPCB files, renders and 3D, write the README like micropad4x4, and prepare QMK, VIA and Vial firmware branches. Use when the user asks for a new keyboard, macropad, PCB, drop-in replacement PCB, or "a board like micropad4x4 / custom-q1-pico".
+description: Create a new keyboard or macropad in the Nibell/Keyboards repo end to end – interview the user, generate the KiCad 10 project (schematic + PCB) with the shared extra/ libraries, pass ERC/DRC, export JLCPCB files, renders and 3D, write the README like micropad4x4, and prepare QMK, VIA and the firmware – QMK + VIA + Vial for RP2040 boards (like custom-q1-rp2040) or ZMK for wireless nRF52840 boards (like custom-q1-super-mini-nRF52840). Use when the user asks for a new keyboard, macropad, PCB, drop-in replacement PCB, or "a board like micropad4x4 / custom-q1-rp2040 / custom-q1-super-mini-nRF52840".
 ---
 
 # New keyboard
@@ -10,10 +10,27 @@ You build a complete, ready-to-order keyboard in this repo. References – read 
 - `AGENTS.md` – repo rules (layout, quality gates, VID/PID, commit rules). They are mandatory.
 - `docs/new-keyboard.md` – the manual workflow; it explains every design rule used below.
 - `micropad4x4/` – the template for folder layout, README and firmware (simple board, already merged in QMK/VIA).
-- `custom-q1-pico/` – a large board: drop-in outline from a case CAD, ISO layout, GND pours + stitching.
+- `custom-q1-rp2040/` – a large **wired** board (Raspberry Pi Pico 1 / RP2040, **QMK + VIA + Vial**): drop-in outline
+  from a case CAD, ISO layout, GND pours + stitching.
+- `custom-q1-super-mini-nRF52840/` – the same drop-in as a **wireless** board (SuperMini nRF52840 + 2 × 74HC595, LiPo,
+  SMA antenna, **ZMK**), with printed parts and case mods.
+- Git commit `1c92788` and earlier: `custom-q1-rp2040/` was called `custom-q1-pico/` (firmware `nibell/custom_q1_pico`).
 - Git commit `e7503be` – the removed `custom-q1-pico/tools/` pipeline (generators, router, schematic generator,
   firmware generator). Reference code only – extract it to a scratch folder, never commit it back:
   `git archive e7503be custom-q1-pico/tools | tar -x -C "$SCRATCH"`.
+
+## Firmware stack = controller
+
+The controller picked in the interview decides the firmware, and the board folder is named after it
+(`custom-q1-<controller>`, `<name>-<controller>`):
+
+| Controller | Folder like | Firmware | Template | Phase 7 |
+|---|---|---|---|---|
+| RP2040 (Raspberry Pi Pico 1, wired USB) | `custom-q1-rp2040` | QMK + VIA + Vial, `nibell/<snake>` | `custom-q1-rp2040`, `micropad4x4` | 7A |
+| nRF52840 (SuperMini / nice!nano, Bluetooth + USB, battery) | `custom-q1-super-mini-nRF52840` | ZMK shield `<snake>` | `custom-q1-super-mini-nRF52840` | 7B |
+
+Never mix them: no QMK/VIA/Vial for nRF52840 boards, no ZMK for RP2040 boards. `<snake>` = folder in lower snake_case
+(`custom-q1-super-mini-nRF52840` → `custom_q1_super_mini_nrf52840`).
 
 Work in phases. After each phase, verify it before moving on, and keep the user updated.
 
@@ -22,27 +39,34 @@ Work in phases. After each phase, verify it before moving on, and keep the user 
 Ask **one question at a time**, each with your recommended answer (use the ask_user tool). Don't ask what you can find in
 the repo. Resolve at least:
 
-1. Board name: folder `kebab-case` (e.g. `numpad-pico`), firmware `nibell/<snake_case>`.
-2. Layout: KLE JSON / ortho N×M / ISO or ANSI and size, or "drop-in for <keyboard>" (then: case CAD source – STEP/DXF –
+1. Controller (this picks the firmware stack, see the table above): RP2040 / Pico 1 wired (default) or nRF52840
+   SuperMini wireless. Ask this first.
+2. Board name: folder `kebab-case` ending in the controller (e.g. `numpad-rp2040`, `numpad-super-mini-nRF52840`),
+   firmware `nibell/<snake>` (QMK) or shield `<snake>` (ZMK).
+3. Layout: KLE JSON / ortho N×M / ISO or ANSI and size, or "drop-in for <keyboard>" (then: case CAD source – STEP/DXF –
    and a photo of the stock PCB).
-3. Switches: MX soldered (`MX:MX_PCB_*`), MX hotswap (`Hotswap:*`), Choc (`Choc:*`/`Hotswap:Hotswap_Choc_*`).
-4. Controller and its side/mounting (default: Raspberry Pi Pico 1 on pin headers, top side like micropad4x4).
-5. Through-hole only (default, like both existing boards) or SMD allowed.
-6. Extras: rotary encoder(s), reset/boot tact switches, LEDs (default none), OLED.
-7. Case: PCB sandwich like micropad4x4 (switch plate + PCB + bottom plate, M3) / stock case / none.
-8. Firmware: QMK + VIA + Vial (default all three); default keymap/layers.
+4. Switches: MX soldered (`MX:MX_PCB_*`), MX hotswap (`Hotswap:*`), Choc (`Choc:*`/`Hotswap:Hotswap_Choc_*`).
+5. Controller side/mounting (default: on pin headers, top side like micropad4x4; under the PCB for drop-ins like the
+   Q1 boards). Wireless: battery size/place, power switch, antenna (case material – metal needs an external antenna).
+6. Through-hole only (default, like both existing boards) or SMD allowed.
+7. Extras: rotary encoder(s), reset/boot tact switches, LEDs (default none), OLED.
+8. Case: PCB sandwich like micropad4x4 (switch plate + PCB + bottom plate, M3) / stock case / none.
+9. Firmware: RP2040 → QMK + VIA + Vial (default all three); nRF52840 → ZMK (+ ZMK Studio). Default keymap/layers.
 
 Then write the plan (pin map, matrix, board size, file list) to the session plan and confirm it once with the user.
 
 ### Pin and matrix rules
 
 - Matrix COL2ROW, one 1N4148 per key (`Components:Diode_DO-35` THT or `Components:Diode_SOD-123`).
-- Square-ish matrix minimises pins: keys ≤ rows × cols. Pico has GP0–GP22 + GP26–GP28 usable.
+- Square-ish matrix minimises pins: keys ≤ rows × cols. Pico has GP0–GP22 + GP26–GP28 usable. The SuperMini nRF52840
+  has ~18 usable GPIOs (nice!nano pinout, `nice_nano//zmk`): for big matrices drive the columns with daisy-chained
+  74HC595 on SPI (`zmk,gpio-595`) like custom-q1-super-mini-nRF52840. Avoid P0.09/P0.10 (NFC) and P1.01–P1.07 (bottom pads).
 - Assign pins in the order they sit along the controller edge so traces don't cross
-  (micropad4x4: cols GP2–GP5, rows GP10–GP13; custom-q1-pico: cols GP0–14, rows GP15–20, encoder GP21/22).
+  (micropad4x4: cols GP2–GP5, rows GP10–GP13; custom-q1-rp2040: cols GP0–14, rows GP15–20, encoder GP21/22;
+  custom-q1-super-mini-nRF52840: rows P0.31/P0.29/P0.02/P1.15/P1.13/P1.11, 595 SPI P0.17/P0.20/P0.22, encoder P0.24/P1.00).
 - Never connect `3V3_EN`, `VSYS`, `RUN` or `ADC_VREF` to GND; unused pins get no-connect flags.
-- Pick a new USB PID: check `../qmk_firmware/keyboards/nibell/*/keyboard.json` and `../via-keyboards/v3/nibell/*/*.json`
-  and the PIDs in `AGENTS.md`; VID is always `0x4C4E`.
+- Pick a new USB PID: check `../qmk_firmware/keyboards/nibell/*/keyboard.json`, `../via-keyboards/v3/nibell/*/*.json`,
+  `../zmk/app/boards/shields/nibell/*/*.conf` and the PIDs in `AGENTS.md`; VID is always `0x4C4E`.
 
 ## Phase 2 – Tooling
 
@@ -138,12 +162,18 @@ pins, PID) – read them with pcbnew, don't guess. Board-specific subsections go
 
 ## Phase 7 – Firmware
 
+Follow **7A** for RP2040 boards or **7B** for nRF52840 boards – never both.
+
+### 7A – RP2040: QMK + VIA + Vial (template custom-q1-rp2040 / micropad4x4)
+
 Sibling clones (fork under `Nibell` with `gh repo fork --clone` if missing, add `upstream`):
 `../qmk_firmware` (qmk/qmk_firmware, `master`), `../qmk_userspace_via` (the-via/qmk_userspace_via, `main`),
 `../via-keyboards` (the-via/keyboards, `master`), `../vial-qmk` (vial-kb/vial-qmk, `vial`).
 In each: `git fetch upstream && git checkout -b nibell/<snake> upstream/<default branch>`.
 
-Use `micropad4x4` as template in every repo (`keyboards/nibell/micropad4x4`, `v3/nibell/micropad4x4`):
+Use `micropad4x4` (small) or `custom_q1_rp2040` (large, encoder, Mac/Win layers) as template in every repo
+(`keyboards/nibell/<template>`, `v3/nibell/<template>`; custom_q1_rp2040 is on the `nibell/custom_q1_rp2040` branches
+until it is merged):
 
 | Repo | Files |
 |---|---|
@@ -186,14 +216,40 @@ Delete build artefacts (`*.uf2`, `.build/`) that are not gitignored. Commit in e
 to the fork. Don't open PRs until the user has tested the hardware; then the order is QMK + Vial first, VIA (keymap +
 definition) only after QMK has merged. Put the compare links in the final report.
 
-### Wireless (ZMK) branch
+### 7B – nRF52840: ZMK (template custom-q1-super-mini-nRF52840)
 
-If the controller is an nRF52840 (SuperMini / nice!nano), skip QMK/VIA/Vial and follow "Wireless boards (ZMK)" in
-`docs/new-keyboard.md`, using `../zmk` (fork of zmkfirmware/zmk) branch `<board-folder>` and
-`app/boards/shields/nibell/custom-q1-super-mini-nRF52840/` as the template. Verify with a local Docker build
-(`zmkfirmware/zmk-build-arm:stable`, `west init -l app && west update && west zephyr-export`, then `west build`),
-check `.config` for the VID/PID, run ZMK's pre-commit, push, and confirm the fork's **Build nibell keyboards** run is green.
-Same commit rules as the QMK repos.
+Details in "Wireless boards (ZMK)" in `docs/new-keyboard.md`. Clone: `../zmk` = `Nibell/zmk` (fork of zmkfirmware/zmk,
+`upstream` remote). `git fetch upstream && git checkout -b nibell/<snake> upstream/main`, then copy from the
+`nibell/custom_q1_super_mini_nrf52840` branch:
+
+| Path | Content |
+|---|---|
+| `app/boards/shields/nibell/Kconfig.shield`, `Kconfig.defconfig` | `rsource "*/Kconfig.shield"` / `rsource "*/Kconfig.defconfig"` shims (keep if present) |
+| `app/boards/shields/nibell/<board-folder>/Kconfig.shield`, `Kconfig.defconfig` | `SHIELD_<SNAKE>`, keyboard name, `ZMK_KEYBOARD_NAME` (≤ 16 chars for BLE) |
+| `…/<snake>.overlay`, `<snake>-layouts.dtsi` | kscan (rows, 595 columns or GPIO columns), encoder, LEDs, physical layout for ZMK Studio |
+| `…/<snake>.keymap` | layers, BT/USB/output keys, `&soft_off`, Studio unlock, bootloader |
+| `…/<snake>.conf` | USB/BT IDs (`CONFIG_USB_DEVICE_VID/PID/MANUFACTURER`, `CONFIG_BT_DIS_PNP_VID/PID`), soft-off, sleep, choice symbols |
+| `…/<snake>.zmk.yml` | id, name, url to this repo's board folder, `requires: [nice_nano]` |
+| `.github/workflows/nibell-build.yml` | add the branch to `on.push.branches` and the shield to the build matrix |
+
+Verify (all must pass):
+
+```sh
+cd ../zmk
+mkdir -p "$SCRATCH/zmkws"   # west topdir: only app/ is mounted, so zephyr + modules (~4 GB) stay out of the fork
+docker run --rm -v "$SCRATCH/zmkws":/ws -v "$PWD/app":/ws/app -w /ws zmkfirmware/zmk-build-arm:stable sh -c \
+  "git config --global --add safe.directory '*'; [ -d .west ] || west init -l app; west update -n >/dev/null 2>&1; west zephyr-export >/dev/null; \
+   west build -p -s app -d build -b nice_nano//zmk -S studio-rpc-usb-uart -- -DSHIELD=<snake> && \
+   grep -E 'USB_DEVICE_(VID|PID)|BT_DIS_PNP_(VID|PID)' build/zephyr/.config"
+python3 -m venv "$SCRATCH/venv" && "$SCRATCH/venv/bin/pip" -q install pre-commit
+"$SCRATCH/venv/bin/pre-commit" run --files $(git diff --name-only upstream/main)   # prettier, clang-format, gitlint …
+```
+
+The `.config` must show VID `0x4C4E` and the new PID. Commit as `Nibell19 <nibell91@gmail.com>` (conventional title + a body, ZMK's
+gitlint requires both: `feat(shields): add <snake>`), **no Copilot/AI mention and no co-author trailer**, push, and confirm the fork's
+**Build nibell keyboards** run is green and has the `<snake>-nice_nano-zmk` artifact. No upstream PR: ZMK takes new
+keyboards as modules; only open one if the user asks after a hardware test. Link the branch and the Actions run in the
+board README (*Firmware*).
 
 ## Phase 8 – Finish
 

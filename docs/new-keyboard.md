@@ -1,7 +1,7 @@
 # Making a new keyboard PCB
 
 A step-by-step workflow for adding a new board to this repo with KiCad and the shared `extra/` libraries.
-[micropad4x4](../micropad4x4) and [custom-q1-pico](../custom-q1-pico) were made this way. At the end you have a KiCad project,
+[micropad4x4](../micropad4x4) and [custom-q1-rp2040](../custom-q1-rp2040) were made this way. At the end you have a KiCad project,
 JLCPCB files, and QMK, VIA and Vial firmware.
 
 An AI coding agent can do the same steps for you: see [AGENTS.md](../AGENTS.md) and the
@@ -33,7 +33,7 @@ For a **drop-in replacement**, measure the stock PCB or its CAD. The outline, ho
 
 1. `File → New Project` → `Keyboards/my-board/my-board.kicad_pro`. The project files go at the folder root, like micropad4x4.
 2. Add **project-specific** library tables with paths relative to the project, so the repo works on any computer
-   (copy `fp-lib-table` and `sym-lib-table` from custom-q1-pico):
+   (copy `fp-lib-table` and `sym-lib-table` from custom-q1-rp2040):
    - Footprints: `MX` → `${KIPRJMOD}/../extra/footprints/MX.pretty`. Add `Components`, `MCU`, `Stabilizer`, `Hotswap` and any others the same way.
    - Symbols: `extra` → `${KIPRJMOD}/../extra/symbols/extra.kicad_sym`.
 3. Board setup (`File → Board Setup`): 2 layers, 1.6 mm. JLCPCB's minimums are fine: track and clearance 0.2 mm,
@@ -68,7 +68,7 @@ For a **drop-in replacement**, measure the stock PCB or its CAD. The outline, ho
 > **Pico footprint:** the `MCU:Raspberry_Pi_Pico*` footprints have SMD castellation pads as well as the holes.
 > On the `_Flipped` variant (Pico chip-side down), each SMD pad lands on the *opposite* pin's hole and shorts it
 > (pin 1 ↔ 40, and so on). To use it, delete the SMD and SWD pads on the board copy and never run "Update footprint from library"
-> on that part (custom-q1-pico does this). Flash over USB (BOOTSEL); SWD is not needed.
+> on that part (custom-q1-rp2040 does this). Flash over USB (BOOTSEL); SWD is not needed.
 
 ## 4. Placement
 
@@ -131,8 +131,8 @@ A new revision goes in `production/V2/`.
 
 ## 8. Firmware (QMK, VIA, Vial)
 
-- **Name**: `nibell/<board>`, for example `nibell/custom_q1_pico`.
-- **USB IDs**: VID **`0x4C4E`** for every board and a **new PID** for each one (micropad4x4 = `0xFEED`, custom_q1_pico = `0x5131`, custom_q1_super_mini_nrf52840 = `0x5132`).
+- **Name**: `nibell/<board>`, for example `nibell/custom_q1_rp2040`.
+- **USB IDs**: VID **`0x4C4E`** for every board and a **new PID** for each one (micropad4x4 = `0xFEED`, custom_q1_rp2040 = `0x5131`, custom_q1_super_mini_nrf52840 = `0x5132`).
   VIA identifies the board by VID + PID.
 - **Forks**: fork these and clone them next to this repo (in `Git/github/`):
   - `qmk/qmk_firmware`
@@ -199,7 +199,7 @@ Build with `make git-submodule && make nibell/<board>:vial` in the same Docker i
 2. Put a photo on imgur and link it in `readme.md`.
 3. Open the **QMK** PR (`[Keyboard] Add nibell/<board>`, target `master`) and the **Vial** PR (target `vial`).
 4. Once QMK has merged, open the **VIA keymap** and **VIA definition** PRs. VIA only accepts boards that are already in QMK.
-5. Link the firmware from the board's README (see custom-q1-pico → *Firmware*).
+5. Link the firmware from the board's README (see custom-q1-rp2040 → *Firmware*).
 
 ### Wireless boards (ZMK)
 
@@ -207,7 +207,7 @@ A wireless board (nRF52840, e.g. SuperMini / nice!nano) uses **ZMK** instead of 
 [custom-q1-super-mini-nRF52840](../custom-q1-super-mini-nRF52840). Not yet hardware-tested.
 
 - **Fork**: `zmkfirmware/zmk` as `Nibell/zmk`, cloned to `../zmk` with an `upstream` remote. One branch per board,
-  named like the board folder.
+  `nibell/<board_snake_case>` (same naming as the QMK/VIA/Vial forks).
 - **Shield**: `app/boards/shields/nibell/<board-folder>/` with `Kconfig.shield`, `Kconfig.defconfig`, `<shield>.overlay`,
   `<shield>-layouts.dtsi` (physical layout for ZMK Studio), `<shield>.keymap`, `<shield>.conf`, `<shield>.zmk.yml`.
   The shield ID is the board folder in snake_case.
@@ -226,7 +226,7 @@ A wireless board (nRF52840, e.g. SuperMini / nice!nano) uses **ZMK** instead of 
 
 ## 9. Board README
 
-Copy the structure of [micropad4x4](../micropad4x4/README.md) or [custom-q1-pico](../custom-q1-pico/README.md):
+Copy the structure of [micropad4x4](../micropad4x4/README.md) or [custom-q1-rp2040](../custom-q1-rp2040/README.md):
 
 - renders and features
 - specs: layout, controller, matrix, pin map

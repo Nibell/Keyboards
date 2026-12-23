@@ -22,7 +22,7 @@ positions come from Keychron's published CAD
 - **Drop-in**: stock Q1 V2 knob outline, screw holes, switch/stab/encoder positions – reuse the case, plate, foams and daughterboard.
 - **Through-hole only**: diodes, tact switches, headers – easy to hand-solder, 0 SMD pads.
 - **Raspberry Pi Pico 1** as controller, mounted under the PCB.
-- **QMK / VIA / Vial firmware** (`nibell/custom_q1_pico`) with stock-like Mac/Win layers and knob = volume.
+- **QMK / VIA / Vial firmware** (`nibell/custom_q1_rp2040`) with stock-like Mac/Win layers and knob = volume.
 - **Clean 2-layer routing**: rows on the top layer, columns on the bottom, 45° corners; solid GND on both layers stitched with ~360 vias.
 - **Open Source Hardware** (MIT) – logo, credits and Pico pin names on the back silkscreen, key names on the front.
 
@@ -30,7 +30,7 @@ positions come from Keychron's published CAD
 
 ```bash
 git clone https://github.com/Nibell/Keyboards.git
-cd Keyboards/custom-q1-pico
+cd Keyboards/custom-q1-rp2040
 ```
 
 ## Specs
@@ -43,14 +43,14 @@ cd Keyboards/custom-q1-pico
 | Pins | COL0–14 = GP0–14, ROW0–5 = GP15–20, encoder A/B = GP21/GP22, Mac/Win = GP26 |
 | USB | Stock USB-C daughterboard → J1 → Pico TP2/TP3 (D−/D+). The Pico micro-USB still works too |
 | PCB | 2-layer, 1.6 mm, GND pour on both layers tied together with stitching vias (no floating copper), 0 SMD pads, DRC clean (0 unconnected, 0 clearance errors) |
-| Firmware | QMK / VIA / Vial: `nibell/custom_q1_pico` (see *Firmware*) |
+| Firmware | QMK / VIA / Vial: `nibell/custom_q1_rp2040` (see *Firmware*) |
 
 ## Repository Structure
 
-- **`custom-q1-pico.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ `custom-q1-pico-schematic.pdf`) and lib tables.
+- **`custom-q1-rp2040.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ `custom-q1-rp2040-schematic.pdf`) and lib tables.
   Footprints, symbols and 3D models come from the repo's shared `../extra` libraries.
 - **`images/`**: renders of the PCB and PCBA.
-- **`production/V1/`**: `custom-q1-pico.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
+- **`production/V1/`**: `custom-q1-rp2040.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
 - **`3d/`**: `q1-pcba.step/.glb` – this PCB with Pico, headers, diodes and tacts (no Keychron geometry);
   `foam-cut.txt` – where to trim the stock foams.
 
@@ -58,7 +58,7 @@ To make another board the same way, see [docs/new-keyboard.md](../docs/new-keybo
 
 ## Ordering
 
-Upload `production/V1/custom-q1-pico.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
+Upload `production/V1/custom-q1-rp2040.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
 Pick "Specify a location" for the order number – the `JLCJLCJLCJLC` text on the back marks the spot. Board size is about 310.5 × 126.9 mm.
 No assembly service is needed. See `production/V1/bom.csv` for the parts.
 
@@ -106,35 +106,35 @@ The stock foams are reused. `3d/foam-cut.txt` lists the small cut-outs:
 
 ## Firmware
 
-The firmware is the QMK keyboard **`nibell/custom_q1_pico`** (VID `0x4C4E`, PID `0x5131`), in the same places as the
+The firmware is the QMK keyboard **`nibell/custom_q1_rp2040`** (VID `0x4C4E`, PID `0x5131`), in the same places as the
 [micropad4x4](../micropad4x4):
 
 | | Repo | Path | Status |
 |---|---|---|---|
-| QMK (`default` keymap) | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | `keyboards/nibell/custom_q1_pico` | branch ready, PR after hardware test |
-| VIA keymap | [the-via/qmk_userspace_via](https://github.com/the-via/qmk_userspace_via) | `keyboards/nibell/custom_q1_pico/keymaps/via` | branch ready, PR after QMK merge |
-| VIA definition | [the-via/keyboards](https://github.com/the-via/keyboards) | `v3/nibell/custom_q1_pico/custom_q1_pico.json` | branch ready, PR after QMK merge |
-| Vial | [vial-kb/vial-qmk](https://github.com/vial-kb/vial-qmk) | `keyboards/nibell/custom_q1_pico/keymaps/vial` | branch ready, PR after hardware test |
+| QMK (`default` keymap) | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | `keyboards/nibell/custom_q1_rp2040` | branch ready, PR after hardware test |
+| VIA keymap | [the-via/qmk_userspace_via](https://github.com/the-via/qmk_userspace_via) | `keyboards/nibell/custom_q1_rp2040/keymaps/via` | branch ready, PR after QMK merge |
+| VIA definition | [the-via/keyboards](https://github.com/the-via/keyboards) | `v3/nibell/custom_q1_rp2040/custom_q1_rp2040.json` | branch ready, PR after QMK merge |
+| Vial | [vial-kb/vial-qmk](https://github.com/vial-kb/vial-qmk) | `keyboards/nibell/custom_q1_rp2040/keymaps/vial` | branch ready, PR after hardware test |
 
-Until those are merged, the same files are on the `nibell/custom_q1_pico` branch of
-[Nibell/qmk_firmware](https://github.com/Nibell/qmk_firmware/tree/nibell/custom_q1_pico),
-[Nibell/qmk_userspace_via](https://github.com/Nibell/qmk_userspace_via/tree/nibell/custom_q1_pico),
-[Nibell/via-keyboards](https://github.com/Nibell/via-keyboards/tree/nibell/custom_q1_pico) and
-[Nibell/vial-qmk](https://github.com/Nibell/vial-qmk/tree/nibell/custom_q1_pico).
+Until those are merged, the same files are on the `nibell/custom_q1_rp2040` branch of
+[Nibell/qmk_firmware](https://github.com/Nibell/qmk_firmware/tree/nibell/custom_q1_rp2040),
+[Nibell/qmk_userspace_via](https://github.com/Nibell/qmk_userspace_via/tree/nibell/custom_q1_rp2040),
+[Nibell/via-keyboards](https://github.com/Nibell/via-keyboards/tree/nibell/custom_q1_rp2040) and
+[Nibell/vial-qmk](https://github.com/Nibell/vial-qmk/tree/nibell/custom_q1_rp2040).
 Before VIA lists the board, load the definition JSON in VIA's *Design* tab.
 
 Install [QMK](https://docs.qmk.fm/#/newbs), then compile:
 
 ```sh
-qmk compile -kb nibell/custom_q1_pico -km default   # QMK
-qmk compile -kb nibell/custom_q1_pico -km via       # VIA (qmk_userspace_via as QMK userspace)
-make nibell/custom_q1_pico:vial                     # Vial, in vial-qmk
+qmk compile -kb nibell/custom_q1_rp2040 -km default   # QMK
+qmk compile -kb nibell/custom_q1_rp2040 -km via       # VIA (qmk_userspace_via as QMK userspace)
+make nibell/custom_q1_rp2040:vial                     # Vial, in vial-qmk
 ```
 
 Flash:
 
 ```sh
-qmk flash -kb nibell/custom_q1_pico -km default
+qmk flash -kb nibell/custom_q1_rp2040 -km default
 ```
 
 Or flash manually:
@@ -152,21 +152,21 @@ Keymap (like the stock Q1):
 Set your OS keyboard layout to **Swedish**: the firmware sends standard ISO positions, so Å/Ä/Ö/`<` print correctly.
 Vial unlock combo: **Esc + Del**.
 
-To change the firmware, edit the files directly in the `nibell/custom_q1_pico` branches listed above.
+To change the firmware, edit the files directly in the `nibell/custom_q1_rp2040` branches listed above.
 
 ## 3D models
 
 `3d/q1-pcba.step` is the bare assembly: the PCB with Pico, headers, diodes and tacts.
 
 ```sh
-kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' custom-q1-pico.kicad_pcb -o 3d/q1-pcba.step
+kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' custom-q1-rp2040.kicad_pcb -o 3d/q1-pcba.step
 ```
 
 Assemblies with Keychron's stock case, plate, keycaps and foams are not redistributed here because of Keychron's license.
 
 ## Schematic and libraries
 
-`custom-q1-pico.kicad_sch` is in sync with the board: ERC 0 errors, and the
+`custom-q1-rp2040.kicad_sch` is in sync with the board: ERC 0 errors, and the
 DRC schematic-parity check only reports the Pico's three SWD pins, which have no pads on the board (see below).
 
 The project uses the shared libraries in this repo's `extra/` folder, through relative lib tables next to the project
@@ -187,7 +187,7 @@ Everything else (tact switches, encoder, header, test points, mounting holes) co
 
 ## Editing the PCB
 
-Open `custom-q1-pico.kicad_pro` in KiCad 10 and edit it by hand; the workflow is in [docs/new-keyboard.md](../docs/new-keyboard.md).
+Open `custom-q1-rp2040.kicad_pro` in KiCad 10 and edit it by hand; the workflow is in [docs/new-keyboard.md](../docs/new-keyboard.md).
 Footprint positions come from the Keychron CAD and were checked against a real Q1 V2 ISO board.
 Rows are on F.Cu, columns on B.Cu, GND pours on both layers with stitching vias.
 Remaining DRC warnings are cosmetic (silk overlaps, the Pico courtyard under the switches by design,

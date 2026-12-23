@@ -13,7 +13,7 @@ The SuperMini hangs ~4.7 mm under the PCB and ends ~0.5 mm above the case floor,
 be left under it. The battery tray roof is 2.2 mm above the floor and sits under the PCB.
 
 Plate foam (POLON, between PCB and plate): the diodes, SW83 and J1 sit on top of the PCB, so either
-leave this foam out or cut slits/holes at those spots (same as custom-q1-pico).
+leave this foam out or cut slits/holes at those spots (same as custom-q1-rp2040).
 
 Case mods (printable helpers in print/):
   floor window  68 x 40 mm, corner radius 3, long side left-right, 138.5 mm left of the right inner

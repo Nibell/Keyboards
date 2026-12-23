@@ -8,5 +8,5 @@ SW_RESET;SW_BOOT,2,6x3.5 mm tact switch,THT 2-pin,Pressed through plate openings
 ENC1,1,EC11E rotary encoder with push switch (20 mm shaft),THT,Desolder from the stock PCB or buy Alps EC11E,Stock / any
 J1,0-1,2x4 2.54 mm pads,THT,Solder the stock daughterboard cable wires directly (or fit 2x4 header),-
 WIRE,3,30 AWG wire ~5 cm,-,Pico TP2/TP3/TP6 to PCB pads DM/DP/BOOT,-
-PCB,1,q1-pico PCB 2-layer 1.6 mm FR4,-,Gerbers in fab/q1-pico-jlcpcb.zip,JLCPCB
+PCB,1,custom-q1-rp2040 PCB 2-layer 1.6 mm FR4,-,Gerbers in production/V1/custom-q1-rp2040.zip,JLCPCB
 --,--,Reused from stock Q1 V2,--,Case; plate; plate foam; case foam; silicone; poron; gaskets; stabs; knob+encoder; USB-C/Mac-Win daughterboard+cable; screws; keycaps,--

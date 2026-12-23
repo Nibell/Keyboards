@@ -267,7 +267,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "custom-q1-pico.kicad_pro",
+    "filename": "custom-q1-rp2040.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -316,8 +316,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "custom-q1-pico.kicad_sch",
-        "name": "custom-q1-pico",
+        "filename": "custom-q1-rp2040.kicad_sch",
+        "name": "custom-q1-rp2040",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]

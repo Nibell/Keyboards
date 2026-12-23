@@ -140,7 +140,7 @@
 		)
 		(path "/d4f1963b-fabf-5a23-9ed4-1ec71f058dcf")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -480,7 +480,7 @@
 		)
 		(path "/de22b247-a593-528c-b9a7-1df97e7e1542")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -799,7 +799,7 @@
 		)
 		(path "/4ee7cb23-e8d9-56ed-93df-4d111b5e1255")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1118,7 +1118,7 @@
 		)
 		(path "/b3df828e-bf50-5472-be57-1549d8fa369a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1437,7 +1437,7 @@
 		)
 		(path "/b8e452a7-6620-5baa-b52d-6fb45d90465e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1756,7 +1756,7 @@
 		)
 		(path "/ef72f915-a18f-5b57-b40d-19f871acf907")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2096,7 +2096,7 @@
 		)
 		(path "/ef59ea6c-15f1-5cdf-8054-2098c501ff9a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2436,7 +2436,7 @@
 		)
 		(path "/80a76b0c-00d2-5233-a700-673eb525d3e6")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2755,7 +2755,7 @@
 		)
 		(path "/56fe9a85-61ea-5294-b89c-67eed81c9c1f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3074,7 +3074,7 @@
 		)
 		(path "/986061c8-8734-5f1d-9c6d-49faa6723518")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3414,7 +3414,7 @@
 		)
 		(path "/1dc79488-77d0-5cea-a9b3-c3fd4d73b708")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3733,7 +3733,7 @@
 		)
 		(path "/d53d52b6-11e0-5755-ad85-e05fcd7acfcb")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4052,7 +4052,7 @@
 		)
 		(path "/17817dc7-01c2-5724-bb7f-5e156318e8f9")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4371,7 +4371,7 @@
 		)
 		(path "/9d119f3a-6b04-543e-9437-4a062c69c7b8")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4819,7 +4819,7 @@
 		)
 		(path "/dd46b0dc-b284-5e7f-9b29-1cdef9f052dd")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5159,7 +5159,7 @@
 		)
 		(path "/b237b1fb-e5f7-5c05-b43b-9d76be79c2d5")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5499,7 +5499,7 @@
 		)
 		(path "/d23e29f2-bf37-5160-aba6-103fab4efed8")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5818,7 +5818,7 @@
 		)
 		(path "/b5e1ac11-ff29-50bd-8add-51e77d30f13c")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6137,7 +6137,7 @@
 		)
 		(path "/5b4b124b-7275-5173-8d56-eefd7d02b8e4")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6477,7 +6477,7 @@
 		)
 		(path "/13434745-836b-50de-b425-e78067fdeb61")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6796,7 +6796,7 @@
 		)
 		(path "/ec9e8e98-9482-54d7-ae60-1ec43f85886b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7136,7 +7136,7 @@
 		)
 		(path "/6d496d7c-3a99-5f84-8306-85a1b6730356")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7476,7 +7476,7 @@
 		)
 		(path "/73cdabf7-c8e4-5a12-9b1b-ab25af672684")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7795,7 +7795,7 @@
 		)
 		(path "/a7c33b83-71a0-506d-902e-032f36e3a096")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8114,7 +8114,7 @@
 		)
 		(path "/d32aa6cd-bc41-5cd5-9265-d7b15be9f995")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8454,7 +8454,7 @@
 		)
 		(path "/bb101ffb-68f1-5fd3-85c2-4dae8fc0028c")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8794,7 +8794,7 @@
 		)
 		(path "/5abb7ee1-971f-5d46-a15e-4d342008a389")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9113,7 +9113,7 @@
 		)
 		(path "/232b9ef4-8554-5223-85f2-52e2ba34983d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9432,7 +9432,7 @@
 		)
 		(path "/c218b529-3d81-58de-ac71-80a6d5f96159")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9772,7 +9772,7 @@
 		)
 		(path "/45fad273-7fa4-5770-b0b7-0ecdebd89f9a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10112,7 +10112,7 @@
 		)
 		(path "/445542fb-8db3-5a7d-a07d-750529c78a08")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10668,7 +10668,7 @@
 		)
 		(path "/0328ca31-aadd-5652-8cf6-9c8869180e00")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10987,7 +10987,7 @@
 		)
 		(path "/5093fbc8-7ddf-5617-a8d8-0bac0e2ea64d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11327,7 +11327,7 @@
 		)
 		(path "/943ee666-c532-5f39-bee9-63cabf86f900")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11667,7 +11667,7 @@
 		)
 		(path "/624f568a-f94c-5fd6-9e9a-7cce4d13ad40")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12007,7 +12007,7 @@
 		)
 		(path "/22c9141b-7a77-5294-9a94-72686c8228e2")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12347,7 +12347,7 @@
 		)
 		(path "/16184358-2291-5580-afec-a663b0adb855")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12687,7 +12687,7 @@
 		)
 		(path "/64251ad7-59a3-56f7-827e-9514eb74e019")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13027,7 +13027,7 @@
 		)
 		(path "/260290f3-164f-59d2-a90d-4b8ddc08ed2f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13454,7 +13454,7 @@
 		)
 		(path "/8bc88009-6298-5229-b86d-af9cc007cfd9")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13794,7 +13794,7 @@
 		)
 		(path "/59350076-ec64-568d-b7c5-335d41f74f2b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14221,7 +14221,7 @@
 		)
 		(path "/4c406446-fd5b-58f2-9eea-e8a7675acea3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14540,7 +14540,7 @@
 		)
 		(path "/2bf8864d-99c0-5ba7-ba2b-6e1d7fc8230b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14859,7 +14859,7 @@
 		)
 		(path "/e8f91cca-8528-5487-9661-c67e0b71fb64")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15203,7 +15203,7 @@
 		)
 		(path "/456b447d-0dd9-5eea-837b-3ff8fc3472db")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -15303,7 +15303,7 @@
 		)
 		(path "/7375bb2b-6604-5b76-8ae8-c07c44027e47")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15622,7 +15622,7 @@
 		)
 		(path "/cfffa575-f931-5af6-89a3-4cda9fdfae40")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15941,7 +15941,7 @@
 		)
 		(path "/02b877bb-541d-5006-baed-b3b8c976595e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16281,7 +16281,7 @@
 		)
 		(path "/e2699f92-1f54-5410-9cd4-6a3eb9dc5ce7")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16621,7 +16621,7 @@
 		)
 		(path "/77295444-75fe-5674-adf2-ca1382f21f4d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17069,7 +17069,7 @@
 		)
 		(path "/6bd276d4-4f1f-5fbd-b8cf-019eabc4d506")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17517,7 +17517,7 @@
 		)
 		(path "/8f030633-33c8-5fd1-b36c-9bf486083728")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17857,7 +17857,7 @@
 		)
 		(path "/d811f4f5-8fb4-526a-9c74-bfa3fafd5b2b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18176,7 +18176,7 @@
 		)
 		(path "/89abcd06-878c-5494-8e6c-7d47a99b3ba3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18603,7 +18603,7 @@
 		)
 		(path "/fcdc8ce0-ae21-5e67-b84a-cdcf7f1014af")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18922,7 +18922,7 @@
 		)
 		(path "/eefc2c04-2ffe-50db-9271-9e6d40dd6f21")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19262,7 +19262,7 @@
 		)
 		(path "/75343a2b-6ee7-5e12-b147-626ff8faa761")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19585,7 +19585,7 @@
 		)
 		(path "/d4e7752d-6220-519b-89de-e80389e1b758")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -19685,7 +19685,7 @@
 		)
 		(path "/6a04f3da-db58-5844-a355-f8420b01b92d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20025,7 +20025,7 @@
 		)
 		(path "/a66fd741-758d-5e81-b067-bc87feb0c767")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20365,7 +20365,7 @@
 		)
 		(path "/7386a49c-8cbd-52f8-8794-f4065ee8e5d8")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20687,7 +20687,7 @@
 		)
 		(path "/bdef8b40-b685-5f01-b8cf-97c878dddaa4")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21017,7 +21017,7 @@
 		)
 		(path "/8a545126-a375-5d82-a2fe-ced2add2a27f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21336,7 +21336,7 @@
 		)
 		(path "/470aaed6-d355-57d8-9fb0-5fac588309e3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21676,7 +21676,7 @@
 		)
 		(path "/2186791f-6dfe-59f7-9d27-c1c65c3a7b29")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22016,7 +22016,7 @@
 		)
 		(path "/60407a08-3d13-5c78-9c37-a93215c8c810")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22356,7 +22356,7 @@
 		)
 		(path "/e1e40734-7052-5baa-a9a4-a2fac85d801e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22783,7 +22783,7 @@
 		)
 		(path "/62f973f5-e242-5a88-ad56-16a1450c118d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23102,7 +23102,7 @@
 		)
 		(path "/fd92a851-1c8a-5e91-82ee-68fbb8dc44c0")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23442,7 +23442,7 @@
 		)
 		(path "/0c8dc247-b341-5b10-96ae-ea19bd7ac080")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23761,7 +23761,7 @@
 		)
 		(path "/6ce17312-5b83-5c73-95e6-025f2d277520")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24080,7 +24080,7 @@
 		)
 		(path "/cc2568f8-5cf8-5910-bc11-c767bb22ed64")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24420,7 +24420,7 @@
 		)
 		(path "/6126a2e1-fd11-53e2-ac27-7429b0b59ee2")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24847,7 +24847,7 @@
 		)
 		(path "/7622deb2-a5f0-5c8d-b5a5-a0ed3ccb8fff")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25187,7 +25187,7 @@
 		)
 		(path "/6e1d1ecb-3aa1-53ec-a282-481b4f60daeb")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25506,7 +25506,7 @@
 		)
 		(path "/81ed5c05-eead-5acd-b45f-93dc0baf23f4")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25846,7 +25846,7 @@
 		)
 		(path "/31f6c5bb-c405-5cbd-a9ff-252a78447078")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26186,7 +26186,7 @@
 		)
 		(path "/c133041c-834c-5da1-83f6-d9004bde349a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26526,7 +26526,7 @@
 		)
 		(path "/1215e7fd-fe5c-5e1a-b480-51cdf7c10529")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26845,7 +26845,7 @@
 		)
 		(path "/65fcc111-d630-58f0-8e56-7d63b07e7d24")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27164,7 +27164,7 @@
 		)
 		(path "/cf4dec39-9b67-502f-9146-aa070cd6a299")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27504,7 +27504,7 @@
 		)
 		(path "/8b6dbe5f-ceef-59c4-96e1-bb87d483aa5e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27855,7 +27855,7 @@
 		)
 		(path "/7b085a43-ecec-573d-b045-b3093a0279bc")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28137,7 +28137,7 @@
 		)
 		(path "/3d3a1a7a-95f8-57a9-8adc-a7a519f94288")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28456,7 +28456,7 @@
 		)
 		(path "/12caf594-50e6-57fa-8c1f-143c19f349ea")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28775,7 +28775,7 @@
 		)
 		(path "/c7a35be3-0502-5a6c-ba69-b12204d63da6")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29094,7 +29094,7 @@
 		)
 		(path "/9099c992-6278-5d48-88fe-4a292e0a8370")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29434,7 +29434,7 @@
 		)
 		(path "/86110ac4-359b-527c-b789-9c81cb36912b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29753,7 +29753,7 @@
 		)
 		(path "/09b99f2c-5cb3-58b1-a5a4-c7ffa0b8a66b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30072,7 +30072,7 @@
 		)
 		(path "/9dfdaf39-27f6-5824-b410-9e55b9b62c86")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30412,7 +30412,7 @@
 		)
 		(path "/51e580fd-b98a-563e-9e3d-6dcbb46b7846")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30752,7 +30752,7 @@
 		)
 		(path "/7da5397e-c4c6-5fab-92e7-c9a0c7f14d2c")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31095,7 +31095,7 @@
 		)
 		(path "/08780244-b424-5c06-b333-35f99c7a561d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31425,7 +31425,7 @@
 		)
 		(path "/2cef85f9-4699-5197-bb56-5ab64006ffad")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31765,7 +31765,7 @@
 		)
 		(path "/4a9998e8-2df2-581e-9ad6-8303443da6d6")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32105,7 +32105,7 @@
 		)
 		(path "/a57db178-2d84-51c9-b968-fdfa4b601dd7")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32424,7 +32424,7 @@
 		)
 		(path "/780a6d16-417b-59bf-898b-df3bcb479696")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32851,7 +32851,7 @@
 		)
 		(path "/627485f9-9078-507f-b0ce-cb94c154adc8")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33191,7 +33191,7 @@
 		)
 		(path "/774059f2-dfba-5e8a-ab55-4cdd1bdeeac1")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33531,7 +33531,7 @@
 		)
 		(path "/74a66f66-51be-5180-8a0f-fa0e38f36e65")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33871,7 +33871,7 @@
 		)
 		(path "/933be9b6-fb0f-56f0-ba6c-d9935eb8e3cf")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34190,7 +34190,7 @@
 		)
 		(path "/86854979-3ea2-55de-b8d0-3ce1f64db14a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34530,7 +34530,7 @@
 		)
 		(path "/72988f4d-e604-53eb-87a3-cd08ba6e98d2")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34978,7 +34978,7 @@
 		)
 		(path "/4d2f58ef-5c6e-5a7a-9572-48fe129f2f9e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35318,7 +35318,7 @@
 		)
 		(path "/ba0a2b4b-f33b-5ece-8ac6-99862b693726")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35637,7 +35637,7 @@
 		)
 		(path "/12242172-099f-5396-8941-c0da81a43e2a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35956,7 +35956,7 @@
 		)
 		(path "/df317739-f230-5444-a0eb-0f14f3894208")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36296,7 +36296,7 @@
 		)
 		(path "/fa5aad8a-9c30-57ff-9959-ce250b20432e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36636,7 +36636,7 @@
 		)
 		(path "/ce2f69f4-ef35-5193-b28c-2cf50a8dc5a1")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36976,7 +36976,7 @@
 		)
 		(path "/ac6c2e9e-d610-52ff-a61c-551978fb6aa1")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37295,7 +37295,7 @@
 		)
 		(path "/e3768ab5-38d1-5d77-9acd-b8c28d6becc1")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37635,7 +37635,7 @@
 		)
 		(path "/595af57a-e274-5bcf-b708-e4f813d6db9d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37975,7 +37975,7 @@
 		)
 		(path "/7b84a78d-e421-58ce-8041-3486050aae94")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38294,7 +38294,7 @@
 		)
 		(path "/87b64487-6950-5b3a-a7c3-486f3145b9b3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38613,7 +38613,7 @@
 		)
 		(path "/cbc0bd91-6ff1-5f10-b114-a0a99858f3a7")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38936,7 +38936,7 @@
 		)
 		(path "/c9b25e7e-3b27-57d8-b785-21976d96377e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -39036,7 +39036,7 @@
 		)
 		(path "/b4575735-945b-5d89-b835-db16af3e2d3d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39355,7 +39355,7 @@
 		)
 		(path "/595544fe-8c6d-53ae-94dc-04796ac15e28")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39695,7 +39695,7 @@
 		)
 		(path "/4affb339-90cb-579f-a337-6af4ac304702")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40014,7 +40014,7 @@
 		)
 		(path "/bc7e6ffc-53b0-550e-a788-4f20ea20a34e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40333,7 +40333,7 @@
 		)
 		(path "/c549811d-88c1-58cd-a544-9aa9fce6802d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40652,7 +40652,7 @@
 		)
 		(path "/3192ee73-c2fb-5448-8704-d8cc26e751a3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40992,7 +40992,7 @@
 		)
 		(path "/00dc50e3-56b0-5ae9-9e6c-6df9cfe41ac5")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41311,7 +41311,7 @@
 		)
 		(path "/34fec799-840c-54f9-80a3-1f5ef8755a8b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41630,7 +41630,7 @@
 		)
 		(path "/fa574d72-383f-5bbb-be64-080a0dbcf89f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41949,7 +41949,7 @@
 		)
 		(path "/b4a44dbe-6290-581f-a660-6788898691f4")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42268,7 +42268,7 @@
 		)
 		(path "/ab54656d-ff1b-5b64-b844-cd93896784fd")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42608,7 +42608,7 @@
 		)
 		(path "/3d4c1ddd-08b1-5c6b-9d5a-899221d19155")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42927,7 +42927,7 @@
 		)
 		(path "/03954b72-4b30-5dfd-b533-4a5f9e79875d")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43246,7 +43246,7 @@
 		)
 		(path "/7ef0a34a-a8dd-5b25-ab35-7df717529ad5")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43565,7 +43565,7 @@
 		)
 		(path "/c2d97451-3449-585f-9420-0310d19498ab")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43884,7 +43884,7 @@
 		)
 		(path "/879e23ec-a82f-5e0b-9ab3-e93c1f3d915a")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44203,7 +44203,7 @@
 		)
 		(path "/77804679-f571-552b-8314-44e8efb6aba8")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44522,7 +44522,7 @@
 		)
 		(path "/9d71fe99-dc8f-50af-8c98-9acb7e39bce9")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44841,7 +44841,7 @@
 		)
 		(path "/0f9f24e5-1348-593f-9b1c-f288e78281ab")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45160,7 +45160,7 @@
 		)
 		(path "/0eece5b1-a134-534b-8107-7b75864c5cfc")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45500,7 +45500,7 @@
 		)
 		(path "/6a431cca-a9f9-5630-8d8f-d267117aab3f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45819,7 +45819,7 @@
 		)
 		(path "/476fef8e-4583-53ce-ba8c-3b77a2fabdad")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46159,7 +46159,7 @@
 		)
 		(path "/8d4b5bfa-3e42-543e-bac5-175415d66286")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46607,7 +46607,7 @@
 		)
 		(path "/4202b835-ec96-5c78-8d19-33a64b606361")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46947,7 +46947,7 @@
 		)
 		(path "/487d17c2-946d-5a07-a5f9-7ae34e21175c")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47270,7 +47270,7 @@
 		)
 		(path "/25722250-9deb-5953-a3f0-006542c7abe1")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47783,7 +47783,7 @@
 		)
 		(path "/d519c3b6-ca28-54d7-943d-477e12fb2c30")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48123,7 +48123,7 @@
 		)
 		(path "/dd9c072a-1071-587d-8907-3b5dac0b7dba")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48442,7 +48442,7 @@
 		)
 		(path "/5062340e-bfd1-58ec-b4fa-6678cb65a16f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48761,7 +48761,7 @@
 		)
 		(path "/d69b652b-645f-5009-9278-b61c55bbe0d3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49101,7 +49101,7 @@
 		)
 		(path "/3131d069-df38-565f-8d7b-5c5c32444eec")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49441,7 +49441,7 @@
 		)
 		(path "/6439a1c3-4a6b-5161-85cb-b2cbed687f16")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49760,7 +49760,7 @@
 		)
 		(path "/a04f3b1a-cebb-5900-832b-713b08b4e7b3")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50079,7 +50079,7 @@
 		)
 		(path "/ff980f6d-64dd-504f-999a-25df26078c12")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50398,7 +50398,7 @@
 		)
 		(path "/c4933de8-d1c8-5681-bf4c-b54a7bddd9bb")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50825,7 +50825,7 @@
 		)
 		(path "/51d56274-8749-5ee5-a535-69d33d63ec74")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51252,7 +51252,7 @@
 		)
 		(path "/a64551bf-bb3c-5e3f-949e-2558cdd357e7")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51592,7 +51592,7 @@
 		)
 		(path "/e7edada9-c279-55c0-b15a-1e6cf651406e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51932,7 +51932,7 @@
 		)
 		(path "/f07f9d1f-6588-5743-bf8b-93807932e444")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52251,7 +52251,7 @@
 		)
 		(path "/39054300-bc5e-5d76-a988-a979a1dd864b")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52591,7 +52591,7 @@
 		)
 		(path "/c836b28b-71f8-5082-9108-4ce0f7febf83")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52910,7 +52910,7 @@
 		)
 		(path "/e8ea031a-397f-5b7e-97c3-554ed1aef997")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53358,7 +53358,7 @@
 		)
 		(path "/513b3f76-6072-51c1-8cfb-f860e8cbf383")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53698,7 +53698,7 @@
 		)
 		(path "/ae559965-7b72-5c6c-a98a-01be4f380c4e")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54017,7 +54017,7 @@
 		)
 		(path "/9b0b13c9-6c35-50cb-bb39-59d92fa29f44")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54357,7 +54357,7 @@
 		)
 		(path "/2040ee2e-6dd9-5c3b-a0d4-e597b1071482")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54676,7 +54676,7 @@
 		)
 		(path "/c1d98f83-f5bd-5523-a7c4-c92bd156cea0")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55016,7 +55016,7 @@
 		)
 		(path "/580f55a2-73bc-585d-993d-52c9b15c4db7")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55356,7 +55356,7 @@
 		)
 		(path "/b504c8f6-baa5-5a58-8fcc-b6255adec581")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55696,7 +55696,7 @@
 		)
 		(path "/07c674ac-7c5b-54fa-bdfe-39e4207c2aad")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56036,7 +56036,7 @@
 		)
 		(path "/c8301e59-f1f0-5824-9dd9-2dad4efd5e44")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56484,7 +56484,7 @@
 		)
 		(path "/90c8f579-ef45-5661-9e06-a6186db51587")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56824,7 +56824,7 @@
 		)
 		(path "/fa888f64-217c-5683-b2f8-5530747c447f")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57143,7 +57143,7 @@
 		)
 		(path "/92e99c8a-66ef-5fb2-8a63-99f2953e6359")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57483,7 +57483,7 @@
 		)
 		(path "/144f2a0e-f614-541b-a479-a5736283b585")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57823,7 +57823,7 @@
 		)
 		(path "/c21b9f5b-e7e0-5e1b-b29e-210ebc2106ff")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58145,7 +58145,7 @@
 		)
 		(path "/37303465-fa57-5d76-b3ab-c3cddc479d2c")
 		(sheetname "Root")
-		(sheetfile "custom-q1-pico.kicad_sch")
+		(sheetfile "custom-q1-rp2040.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line

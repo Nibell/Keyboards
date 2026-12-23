@@ -7,7 +7,7 @@ A wireless drop-in replacement PCB for the **Keychron Q1 V2 (knob version)**. It
 It reuses the stock case, plate, foams, gaskets, stabilizers, knob/encoder and the stock USB-C + Mac/Win daughterboard
 with its cable. The Mac/Win switch becomes the power switch.
 
-The wired sibling is [custom-q1-pico](../custom-q1-pico) (Raspberry Pi Pico, QMK/VIA/Vial).
+The wired sibling is [custom-q1-rp2040](../custom-q1-rp2040) (Raspberry Pi Pico, QMK/VIA/Vial).
 
 > **Not yet tested on hardware.** Not affiliated with or endorsed by Keychron. "Compatible with Keychron Q1 V2." This repo
 > contains no Keychron design files (see *3D models*).
@@ -42,7 +42,7 @@ The wired sibling is [custom-q1-pico](../custom-q1-pico) (Raspberry Pi Pico, QMK
 ## Repository Structure
 
 - **`custom-q1-super-mini-nRF52840.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ PDF) and lib tables
-  (shared `../extra` libraries, like custom-q1-pico).
+  (shared `../extra` libraries, like custom-q1-rp2040).
 - **`images/`**: renders.
 - **`production/V1/`**: `custom-q1-super-mini-nRF52840.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
 - **`3d/`**: `custom-q1-super-mini-nRF52840.step/.glb` (PCB with SuperMini, 595s, diodes; no Keychron geometry),
@@ -85,7 +85,7 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 4. **RESET tact** (SW83) on top. Double-tap = UF2 bootloader.
 5. **USB-C plug breakout** in the SuperMini's port, 4 short wires to J2 (V+, D−, D+, G).
 6. **Encoder** from the top.
-7. **Stock cable to J1** (identify each wire with a multimeter, as in custom-q1-pico):
+7. **Stock cable to J1** (identify each wire with a multimeter, as in custom-q1-rp2040):
 
    | J1 pin | Signal | | J1 pin | Signal |
    |---|---|---|---|---|
@@ -111,12 +111,12 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 ## Firmware
 
 ZMK shield **`custom_q1_super_mini_nrf52840`** (board `nice_nano//zmk`, VID `0x4C4E`, PID `0x5132`), in the
-[Nibell/zmk](https://github.com/Nibell/zmk/tree/custom-q1-super-mini-nRF52840) fork of
+[Nibell/zmk](https://github.com/Nibell/zmk/tree/nibell/custom_q1_super_mini_nrf52840) fork of
 [zmkfirmware/zmk](https://github.com/zmkfirmware/zmk):
 
 | | Repo | Path | Status |
 |---|---|---|---|
-| ZMK shield | [Nibell/zmk](https://github.com/Nibell/zmk) branch `custom-q1-super-mini-nRF52840` | `app/boards/shields/nibell/custom-q1-super-mini-nRF52840/` | branch ready, untested on hardware |
+| ZMK shield | [Nibell/zmk](https://github.com/Nibell/zmk) branch `nibell/custom_q1_super_mini_nrf52840` | `app/boards/shields/nibell/custom-q1-super-mini-nRF52840/` | branch ready, untested on hardware |
 
 Download: Actions → **Build nibell keyboards** → `custom_q1_super_mini_nrf52840-nice_nano-zmk` (and
 `settings_reset-nice_nano-zmk`). Double-tap RESET (or Fn+Esc), copy the `.uf2` to the drive.
