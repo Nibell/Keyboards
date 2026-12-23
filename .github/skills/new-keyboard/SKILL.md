@@ -186,6 +186,15 @@ Delete build artefacts (`*.uf2`, `.build/`) that are not gitignored. Commit in e
 to the fork. Don't open PRs until the user has tested the hardware; then the order is QMK + Vial first, VIA (keymap +
 definition) only after QMK has merged. Put the compare links in the final report.
 
+### Wireless (ZMK) branch
+
+If the controller is an nRF52840 (SuperMini / nice!nano), skip QMK/VIA/Vial and follow "Wireless boards (ZMK)" in
+`docs/new-keyboard.md`, using `../zmk` (fork of zmkfirmware/zmk) branch `<board-folder>` and
+`app/boards/shields/nibell/custom-q1-super-mini-nRF52840/` as the template. Verify with a local Docker build
+(`zmkfirmware/zmk-build-arm:stable`, `west init -l app && west update && west zephyr-export`, then `west build`),
+check `.config` for the VID/PID, run ZMK's pre-commit, push, and confirm the fork's **Build nibell keyboards** run is green.
+Same commit rules as the QMK repos.
+
 ## Phase 8 – Finish
 
 1. Root `README.md` entry, board README firmware table (status: "branch ready, PR after hardware test").

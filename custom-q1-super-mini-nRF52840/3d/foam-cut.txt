@@ -1,0 +1,42 @@
+Bottom foams (3 mm PORON case foam + 1 mm silicone pad): cut through BOTH layers at these spots.
+Measured from the LEFT edge and the BACK (USB side) edge of the PCB outline, foam lying top-up.
+
+                                   from left edge     from back edge     size
+  U1 SuperMini + USB-C plug + J2/J3  142 .. 186 mm      95 .. 121 mm      44 x 26 mm
+  U2/U3 74HC595 + C1/C2              87 .. 124 mm      99 .. 122 mm      37 x 23 mm
+  R1 + J4 (status LED)               61 .. 80 mm       19 .. 25 mm       19 x  6 mm
+  battery tray flange               134 .. 212 mm      37 .. 87 mm       78 x 50 mm
+  battery wire (tray -> J3)         148 .. 162 mm      86 .. 96 mm       14 x 10 mm
+  SMA + LED wires (drop behind PCB)  50 .. 58 mm        0 ..  8 mm        8 x  8 mm
+
+The SuperMini hangs ~4.7 mm under the PCB and ends ~0.5 mm above the case floor, so nothing may
+be left under it. The battery tray roof is 2.2 mm above the floor and sits under the PCB.
+
+Plate foam (POLON, between PCB and plate): the diodes, SW83 and J1 sit on top of the PCB, so either
+leave this foam out or cut slits/holes at those spots (same as custom-q1-pico).
+
+Case mods (printable helpers in print/):
+  floor window  68 x 40 mm, corner radius 3, long side left-right, 138.5 mm left of the right inner
+                wall (window centre) and centred between the front and back inner walls (+1.2 mm to the back).
+                template-floor-window: lay it on the floor inside the case; it touches the front and
+                back inner walls and the right inner wall. The notch points to the back (USB) wall.
+                Scribe the window, chain-drill + file (or mill). The floor is 7-11 mm aluminium.
+  SMA + LED   two holes straight through the back wall of the TOP case, at the same height as the
+              USB-C port and the Mac/Win switch. Take the top case off the bottom case first.
+              Put template-back-drill on the outside of the back wall: its lip goes under the top case's
+              bottom edge and its left tab into the right end of the back recess (where USB-C and
+              the Mac/Win switch sit). Clamp it.
+                SMA  14.8 mm right of the recess's right edge, 4.1 mm above the top case's bottom edge.
+                     5.7 mm drill, then tap 1/4"-36 UNS from the outside. The wall is 3.5 mm (~5 threads).
+                     Long-thread SMA female bulkhead (U.FL pigtail, 1.13 mm coax) with threadlocker, thin
+                     nut outside. Inside, its rear must be <= 3.4 mm across and <= 3 mm long: the gap
+                     between the bottom case and the plate is only 3.5 mm there.
+                LED  9 mm right of the SMA, same height. 3.1 mm drill, FLANGELESS 3 mm LED (or file the
+                     flange off), dome ~1.5 mm proud, drop of glue. Leads straight back, bend flat.
+              Back pad: trim the left 18 mm of the soft 37 x 3 x 2 mm pad that sits on the bottom case
+              right behind the back wall (right of the USB-C pocket); the coax and LED wires run there.
+              Wire route: from the holes run left on top of the bottom case, under the plate, to just
+              left of the PCB's back-edge step (~55 mm from the PCB's left edge), then down behind the
+              PCB edge to underneath it, then along the foam to U1 (coax) and J4 (LED). Leave slack so
+              the top case can be lifted off; tape the wires down.
+              An articulating 2.4 GHz SMA stub stands up behind the case.

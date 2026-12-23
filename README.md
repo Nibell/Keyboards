@@ -21,11 +21,12 @@ This repository includes:
 
 ## Repository Structure
 
-- `docs/`: [How to make a new keyboard PCB](docs/new-keyboard.md) – KiCad, production files, QMK/VIA/Vial.
+- `docs/`: [How to make a new keyboard PCB](docs/new-keyboard.md) – KiCad, production files, QMK/VIA/Vial or ZMK.
 - `AGENTS.md` + `.github/skills/new-keyboard/`: instructions for AI coding agents – ask an agent (e.g. Copilot CLI `/new-keyboard`) to generate a new board end to end.
 - `extra/`: Schematics and files for keyboard components.
 - `micropad4x4/`:  [Custom Micropad 4x4](https://github.com/Nibell/Keyboards/tree/main/micropad4x4)
 - `custom-q1-pico/`: [Custom Q1 Pico – Keychron Q1 V2 ISO, Raspberry Pi Pico, through-hole](https://github.com/Nibell/Keyboards/tree/main/custom-q1-pico)
+- `custom-q1-super-mini-nRF52840/`: [Custom Q1 SuperMini nRF52840 – Keychron Q1 V2 ISO, wireless ZMK, through-hole](https://github.com/Nibell/Keyboards/tree/main/custom-q1-super-mini-nRF52840)
 
 ## License
 

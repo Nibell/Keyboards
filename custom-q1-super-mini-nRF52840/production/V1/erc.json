@@ -1,0 +1,662 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T13:53:01",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/401c3dae-5965-5686-b10b-e893f9fdce2c",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 314.96
+                            },
+                            "uuid": "e3e8acca-0acb-5b0b-9453-cacbbbd6bf27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Rotary_Encoder'",
+                    "items": [
+                        {
+                            "description": "Symbol ENC1 [RotaryEncoder_Switch_MP]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 180.34
+                            },
+                            "uuid": "25722250-9deb-5953-a3f0-006542c7abe1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol ENC1 [RotaryEncoder_Switch_MP]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 180.34
+                            },
+                            "uuid": "25722250-9deb-5953-a3f0-006542c7abe1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_02x04_Odd_Even]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 218.44
+                            },
+                            "uuid": "7b085a43-ecec-573d-b045-b3093a0279bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_02x04_Odd_Even]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 218.44
+                            },
+                            "uuid": "7b085a43-ecec-573d-b045-b3093a0279bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Button_Switch_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol SW83 [Placeholder_Switch]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 287.02
+                            },
+                            "uuid": "08780244-b424-5c06-b333-35f99c7a561d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 3 [GND, Bidirectional, Line]",
+                            "pos": {
+                                "x": 454.66,
+                                "y": 90.17
+                            },
+                            "uuid": "e0ffb9a7-96ac-5662-9ce0-fa9b69bec399"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 314.96
+                            },
+                            "uuid": "f80f605d-8b65-5cf2-b809-d27e09797e95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 4 [GND, Bidirectional, Line]",
+                            "pos": {
+                                "x": 454.66,
+                                "y": 92.71
+                            },
+                            "uuid": "9d38c507-2d1d-5698-98e4-ef36d7c02189"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 314.96
+                            },
+                            "uuid": "f80f605d-8b65-5cf2-b809-d27e09797e95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 464.82,
+                                "y": 314.96
+                            },
+                            "uuid": "16cc0716-ba3a-5f3a-bad9-9e14b3c0026c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 24 [B+, Bidirectional, Line]",
+                            "pos": {
+                                "x": 485.14,
+                                "y": 85.09
+                            },
+                            "uuid": "e8a74ae5-a00d-5495-9433-4efa59570e07"
+                        },
+                        {
+                            "description": "Symbol #FLG03 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 490.22,
+                                "y": 314.96
+                            },
+                            "uuid": "289e99d1-1c10-5bab-819c-f428b4322386"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 23 [GND, Bidirectional, Line]",
+                            "pos": {
+                                "x": 485.14,
+                                "y": 87.63
+                            },
+                            "uuid": "d7b47bfe-f34a-5752-bc64-65ce18fb3345"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 439.42,
+                                "y": 314.96
+                            },
+                            "uuid": "f80f605d-8b65-5cf2-b809-d27e09797e95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 21 [3.3v, Bidirectional, Line]",
+                            "pos": {
+                                "x": 485.14,
+                                "y": 92.71
+                            },
+                            "uuid": "e1424cbc-e18a-5c10-9c4b-ae4d6d917e31"
+                        },
+                        {
+                            "description": "Symbol #FLG05 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 541.02,
+                                "y": 314.96
+                            },
+                            "uuid": "f8a3e33d-5145-5972-8e1a-01fddbdf6f42"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG03 [PWR_FLAG]",
+                            "pos": {
+                                "x": 490.22,
+                                "y": 314.96
+                            },
+                            "uuid": "4e5daa27-46cd-5585-bff3-5a5a31ef7764"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG04 [PWR_FLAG]",
+                            "pos": {
+                                "x": 515.62,
+                                "y": 314.96
+                            },
+                            "uuid": "803dccf1-2fe3-5dd2-a148-cb0b82fcfec6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 524.5,
+                                "y": 180.34
+                            },
+                            "uuid": "eba161e1-395a-5957-95d0-e34eb26b61dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 524.5,
+                                "y": 205.74
+                            },
+                            "uuid": "1e15e863-5fa9-57d4-a736-be71f7e4b0f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J4 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 524.5,
+                                "y": 226.06
+                            },
+                            "uuid": "7261bd29-93ca-5d12-a32a-ae4fec1f0355"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_01x04]",
+                            "pos": {
+                                "x": 529.58,
+                                "y": 182.88
+                            },
+                            "uuid": "17172f83-ee37-5bcc-8f7b-298e5c32fdb6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_01x04]",
+                            "pos": {
+                                "x": 529.58,
+                                "y": 182.88
+                            },
+                            "uuid": "17172f83-ee37-5bcc-8f7b-298e5c32fdb6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x02]",
+                            "pos": {
+                                "x": 529.58,
+                                "y": 205.74
+                            },
+                            "uuid": "f9859176-e458-51e1-bbd0-cc5cce2883e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x02]",
+                            "pos": {
+                                "x": 529.58,
+                                "y": 205.74
+                            },
+                            "uuid": "f9859176-e458-51e1-bbd0-cc5cce2883e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [Conn_01x02]",
+                            "pos": {
+                                "x": 529.58,
+                                "y": 226.06
+                            },
+                            "uuid": "ff1efc9a-53a8-578f-b259-9fa149749a2d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [Conn_01x02]",
+                            "pos": {
+                                "x": 529.58,
+                                "y": 226.06
+                            },
+                            "uuid": "ff1efc9a-53a8-578f-b259-9fa149749a2d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Package_DIP'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [74HC595]",
+                            "pos": {
+                                "x": 539.58,
+                                "y": 81.28
+                            },
+                            "uuid": "5bee1ffe-440f-57a4-8c8d-7f5c94448b77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library '74xx'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [74HC595]",
+                            "pos": {
+                                "x": 539.58,
+                                "y": 81.28
+                            },
+                            "uuid": "5bee1ffe-440f-57a4-8c8d-7f5c94448b77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Package_DIP'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [74HC595]",
+                            "pos": {
+                                "x": 539.58,
+                                "y": 132.08
+                            },
+                            "uuid": "bbeccb5f-cf51-5876-b8d7-1ba3f94c0300"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library '74xx'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [74HC595]",
+                            "pos": {
+                                "x": 539.58,
+                                "y": 132.08
+                            },
+                            "uuid": "bbeccb5f-cf51-5876-b8d7-1ba3f94c0300"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG05 [PWR_FLAG]",
+                            "pos": {
+                                "x": 541.02,
+                                "y": 314.96
+                            },
+                            "uuid": "f440d6b8-af8d-51ec-a6a3-75ac25d541ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 1 [QB, Tri-state, Line]",
+                            "pos": {
+                                "x": 549.74,
+                                "y": 73.66
+                            },
+                            "uuid": "f019f1c8-d026-50ae-a9f6-99d8304b7257"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 1 [QB, Tri-state, Line]",
+                            "pos": {
+                                "x": 549.74,
+                                "y": 124.46
+                            },
+                            "uuid": "de99090b-b55e-5342-b5b1-598c681efdad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol R1 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 554.58,
+                                "y": 214.63
+                            },
+                            "uuid": "d200798b-f3c0-5cd6-b60f-e2221d7c9a6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 554.58,
+                                "y": 218.44
+                            },
+                            "uuid": "7036604b-2fe5-540c-8084-91696858e893"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 554.58,
+                                "y": 218.44
+                            },
+                            "uuid": "7036604b-2fe5-540c-8084-91696858e893"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C1 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 574.58,
+                                "y": 72.39
+                            },
+                            "uuid": "3095ec62-0771-5b00-a862-f4d963b399a8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 574.58,
+                                "y": 76.2
+                            },
+                            "uuid": "f954fb1f-bebb-58b8-bc31-ff562ef4bfbc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 574.58,
+                                "y": 76.2
+                            },
+                            "uuid": "f954fb1f-bebb-58b8-bc31-ff562ef4bfbc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C2 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 574.58,
+                                "y": 123.19
+                            },
+                            "uuid": "5995aa13-3f45-5699-a1d8-0a5a0919a3e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 574.58,
+                                "y": 127.0
+                            },
+                            "uuid": "6e46e593-df09-5296-a936-7d0932e0595a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 574.58,
+                                "y": 127.0
+                            },
+                            "uuid": "6e46e593-df09-5296-a936-7d0932e0595a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "custom-q1-super-mini-nRF52840.kicad_sch"
+}

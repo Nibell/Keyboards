@@ -29,9 +29,11 @@ docs/                              human guides
 - Quality gates before committing a board: ERC 0 errors, DRC 0 unconnected / 0 clearance / 0 schematic-parity errors.
   Mounting holes and logos are *board only*. Unused controller pins get no-connect flags – never GND (`3V3_EN`, `VSYS`).
 - Firmware is named `nibell/<board_snake_case>`. USB VID `0x4C4E` for all boards; each board gets a new, unused PID
-  (taken: `0xFEED` micropad4x4, `0x5131` custom_q1_pico).
+  (taken: `0xFEED` micropad4x4, `0x5131` custom_q1_pico, `0x5132` custom_q1_super_mini_nrf52840).
 - Firmware lives in sibling clones next to this repo (`../qmk_firmware`, `../qmk_userspace_via`, `../via-keyboards`,
   `../vial-qmk`, all forks under `Nibell`), on a branch `nibell/<board_snake_case>`.
+  Wireless (ZMK) boards: `../zmk` (fork of zmkfirmware/zmk), shield `<board_snake_case>` in
+  `app/boards/shields/nibell/<board-folder>/`, on a branch named like the board folder.
 - **Commits and PRs in the firmware repos must not mention Copilot or AI and must not have a co-author trailer.**
   Author: `Nibell19 <nibell91@gmail.com>`. Don't open upstream PRs before the user has built and tested the hardware,
   unless the user says so.
