@@ -53,14 +53,24 @@ cd Keyboards/micropad4x4
 
 To make another board the same way, see [docs/new-keyboard.md](../docs/new-keyboard.md).
 
-## Ordering
+## What to buy
+
+Everything is through-hole. PCB references: `production/V3/Middle/bom.csv`.
+
+| Qty | Part | Where |
+|---|---|---|
+| 1 each | Switch plate, PCB, bottom plate (`production/V3/Top`, `Middle`, `Bottom`) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs each) |
+| 1 | Raspberry Pi Pico 1 (RP2040) | [Raspberry Pi resellers](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
+| 2 | 1×20 pin header 2.54 mm, male (often ships with the Pico) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-pin-header-1x20.html) |
+| 16 | MX-style switch, 3- or 5-pin | any keyboard shop |
+| 16 | 1N4148 diode, DO-35 axial | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-do-35.html) |
+| 16 | 1u MX keycaps | any keyboard shop |
+| – | M3 standoffs + M3 screws for the plate holes (4 switch plate, 6 PCB/bottom plate) | [AliExpress](https://www.aliexpress.com/w/wholesale-m3-standoff-kit.html) |
+
 
 Upload the three zips in `production/V3/` (`Top`, `Middle`, `Bottom`) to JLCPCB as three separate orders with the
 defaults: 2 layers, 1.6 mm, HASL or ENIG. Black solder mask looks best. No assembly service is needed.
-See `production/V3/Middle/bom.csv` for the parts.
-
-Other parts: Raspberry Pi Pico + 2 × 20 pin headers, 16 MX switches, 16 1N4148 diodes (DO-35), a 4 × 4 keycap set,
-M3 standoffs and screws.
+See *What to buy* for the parts.
 
 ## Build order
 

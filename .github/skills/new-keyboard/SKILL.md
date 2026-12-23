@@ -66,7 +66,7 @@ Then write the plan (pin map, matrix, board size, file list) to the session plan
   custom-q1-super-mini-nRF52840: rows P0.31/P0.29/P0.02/P1.15/P1.13/P1.11, 595 SPI P0.17/P0.20/P0.22, encoder P0.24/P1.00).
 - Never connect `3V3_EN`, `VSYS`, `RUN` or `ADC_VREF` to GND; unused pins get no-connect flags.
 - Pick a new USB PID: check `../qmk_firmware/keyboards/nibell/*/keyboard.json`, `../via-keyboards/v3/nibell/*/*.json`,
-  `../zmk/app/boards/shields/nibell/*/*.conf` and the PIDs in `AGENTS.md`; VID is always `0x4C4E`.
+  `../zmk-keyboard-nibell/boards/shields/*/*.conf` and the PIDs in `AGENTS.md`; VID is always `0x4C4E`.
 
 ## Phase 2 – Tooling
 
@@ -155,9 +155,11 @@ View the renders and confirm all 3D models loaded (switches, diodes, controller)
 ## Phase 6 – README
 
 Copy `micropad4x4/README.md` and keep **the same sections in the same order**: title, intro, image table
-(`| Top | Bottom | 3D |`), Features, Getting Started, Specs, Repository Structure, Ordering, Build order, Firmware,
-3D models, Schematic and libraries, Editing the PCB, License. Fill in real numbers from the board (size, holes,
-pins, PID) – read them with pcbnew, don't guess. Board-specific subsections go under *Build order* or
+(`| Top | Bottom | 3D |`), Features, Getting Started, Specs, Repository Structure, What to buy, Ordering, Build order,
+Firmware, 3D models, Schematic and libraries, Editing the PCB, License. Fill in real numbers from the board (size, holes,
+pins, PID) – read them with pcbnew, don't guess. *What to buy* is a `| Qty | Part | Where |` table made from `bom.csv`
+(PCB at JLCPCB, controller, every part with an AliExpress search link or shop) plus a line on what is reused from a stock
+case; keep it in sync with `bom.csv`. Board-specific subsections go under *Build order* or
 *Editing the PCB*. Add the board to *Repository Structure* in the root `README.md`.
 
 ## Phase 7 – Firmware
@@ -218,38 +220,38 @@ definition) only after QMK has merged. Put the compare links in the final report
 
 ### 7B – nRF52840: ZMK (template custom-q1-super-mini-nRF52840)
 
-Details in "Wireless boards (ZMK)" in `docs/new-keyboard.md`. Clone: `../zmk` = `Nibell/zmk` (fork of zmkfirmware/zmk,
-`upstream` remote). `git fetch upstream && git checkout -b nibell/<snake> upstream/main`, then copy from the
-`nibell/custom_q1_super_mini_nrf52840` branch:
+Details in "Wireless boards (ZMK)" in `docs/new-keyboard.md`. ZMK wants new keyboards as modules, so the shield goes in
+the module `../zmk-keyboard-nibell` (Nibell/zmk-keyboard-nibell, branch `main`); there is no ZMK fork. Copy
+`boards/shields/custom_q1_super_mini_nrf52840/` to `boards/shields/<snake>/` and rename the files:
 
 | Path | Content |
 |---|---|
-| `app/boards/shields/nibell/Kconfig.shield`, `Kconfig.defconfig` | `rsource "*/Kconfig.shield"` / `rsource "*/Kconfig.defconfig"` shims (keep if present) |
-| `app/boards/shields/nibell/<board-folder>/Kconfig.shield`, `Kconfig.defconfig` | `SHIELD_<SNAKE>`, keyboard name, `ZMK_KEYBOARD_NAME` (≤ 16 chars for BLE) |
+| `boards/shields/<snake>/Kconfig.shield`, `Kconfig.defconfig` | `SHIELD_<SNAKE>`, keyboard name, `ZMK_KEYBOARD_NAME` (≤ 16 chars for BLE) |
 | `…/<snake>.overlay`, `<snake>-layouts.dtsi` | kscan (rows, 595 columns or GPIO columns), encoder, LEDs, physical layout for ZMK Studio |
 | `…/<snake>.keymap` | layers, BT/USB/output keys, `&soft_off`, Studio unlock, bootloader |
 | `…/<snake>.conf` | USB/BT IDs (`CONFIG_USB_DEVICE_VID/PID/MANUFACTURER`, `CONFIG_BT_DIS_PNP_VID/PID`), soft-off, sleep, choice symbols |
-| `…/<snake>.zmk.yml` | id, name, url to this repo's board folder, `requires: [nice_nano]` |
-| `.github/workflows/nibell-build.yml` | add the branch to `on.push.branches` and the shield to the build matrix |
+| `…/<snake>.zmk.yml` | id, name, url to this repo's board folder, `requires: [pro_micro]` |
+| `build.yaml` | add `nice_nano//zmk` + `<snake>` + `snippet: studio-rpc-usb-uart` |
+| `README.md` | row in the shield table + keymap section |
 
 Verify (all must pass):
 
 ```sh
-cd ../zmk
-mkdir -p "$SCRATCH/zmkws"   # west topdir: only app/ is mounted, so zephyr + modules (~4 GB) stay out of the fork
-docker run --rm -v "$SCRATCH/zmkws":/ws -v "$PWD/app":/ws/app -w /ws zmkfirmware/zmk-build-arm:stable sh -c \
-  "git config --global --add safe.directory '*'; [ -d .west ] || west init -l app; west update -n >/dev/null 2>&1; west zephyr-export >/dev/null; \
-   west build -p -s app -d build -b nice_nano//zmk -S studio-rpc-usb-uart -- -DSHIELD=<snake> && \
+cd ../zmk-keyboard-nibell
+mkdir -p "$SCRATCH/zmkws"   # west workspace outside the repo (~4 GB)
+docker run --rm -v "$SCRATCH/zmkws":/ws -v "$PWD/config":/ws/config:ro -v "$PWD":/ws/module:ro -w /ws zmkfirmware/zmk-build-arm:stable sh -c \
+  "git config --global --add safe.directory '*'; [ -d .west ] || west init -l config; west update -n >/dev/null 2>&1; west zephyr-export >/dev/null; \
+   west build -p -s zmk/app -d build -b nice_nano//zmk -S studio-rpc-usb-uart -- -DSHIELD=<snake> -DZMK_EXTRA_MODULES=/ws/module -DZMK_CONFIG=/ws/config && \
    grep -E 'USB_DEVICE_(VID|PID)|BT_DIS_PNP_(VID|PID)' build/zephyr/.config"
-python3 -m venv "$SCRATCH/venv" && "$SCRATCH/venv/bin/pip" -q install pre-commit
-"$SCRATCH/venv/bin/pre-commit" run --files $(git diff --name-only upstream/main)   # prettier, clang-format, gitlint …
 ```
 
-The `.config` must show VID `0x4C4E` and the new PID. Commit as `Nibell19 <nibell91@gmail.com>` (conventional title + a body, ZMK's
-gitlint requires both: `feat(shields): add <snake>`), **no Copilot/AI mention and no co-author trailer**, push, and confirm the fork's
-**Build nibell keyboards** run is green and has the `<snake>-nice_nano-zmk` artifact. No upstream PR: ZMK takes new
-keyboards as modules; only open one if the user asks after a hardware test. Link the branch and the Actions run in the
-board README (*Firmware*).
+The `.config` must show VID `0x4C4E` and the new PID. Commit as `Nibell19 <nibell91@gmail.com>` (title like
+`Add <snake> shield` + a body), **no Copilot/AI mention and no co-author trailer**, push `main`, and confirm the module's
+**Build ZMK firmware** run is green. Then in `../zmk-config`: `zmk update`, `zmk keyboard add -k <snake> -c nice_nano@2.0.0//zmk`,
+add `snippet: studio-rpc-usb-uart` to the new `build.yaml` entry (the zmk-config must use ZMK `main` in `config/west.yml` and
+`build-user-config.yml@main` in `.github/workflows/build.yml`), commit, push, confirm the run has the `.uf2`.
+Don't add the module to ZMK's module list until the user has tested the hardware. Link the module and zmk-config in
+the board README (*Firmware*).
 
 ## Phase 8 – Finish
 

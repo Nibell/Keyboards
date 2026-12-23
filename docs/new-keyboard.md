@@ -206,23 +206,27 @@ Build with `make git-submodule && make nibell/<board>:vial` in the same Docker i
 A wireless board (nRF52840, e.g. SuperMini / nice!nano) uses **ZMK** instead of QMK/VIA/Vial. Example:
 [custom-q1-super-mini-nRF52840](../custom-q1-super-mini-nRF52840). Not yet hardware-tested.
 
-- **Fork**: `zmkfirmware/zmk` as `Nibell/zmk`, cloned to `../zmk` with an `upstream` remote. One branch per board,
-  `nibell/<board_snake_case>` (same naming as the QMK/VIA/Vial forks).
-- **Shield**: `app/boards/shields/nibell/<board-folder>/` with `Kconfig.shield`, `Kconfig.defconfig`, `<shield>.overlay`,
+- **Module** (ZMK wants new keyboards as [modules](https://zmk.dev/docs/features/modules), not in ZMK itself):
+  [Nibell/zmk-keyboard-nibell](https://github.com/Nibell/zmk-keyboard-nibell), cloned to `../zmk-keyboard-nibell`.
+  One module for all boards; `zephyr/module.yml` sets `board_root: .`.
+- **Shield**: `boards/shields/<shield>/` with `Kconfig.shield`, `Kconfig.defconfig`, `<shield>.overlay`,
   `<shield>-layouts.dtsi` (physical layout for ZMK Studio), `<shield>.keymap`, `<shield>.conf`, `<shield>.zmk.yml`.
-  The shield ID is the board folder in snake_case.
-- **Nested folder**: Zephyr only reads shield Kconfig from `boards/shields/*/`, so `app/boards/shields/nibell/` has
-  `Kconfig.shield` / `Kconfig.defconfig` that only `rsource "*/Kconfig.shield"` / `rsource "*/Kconfig.defconfig"`.
+  The shield ID is the board folder in snake_case. Add a row to the module README table.
 - **USB/BT IDs** go in `<shield>.conf` (`CONFIG_USB_DEVICE_VID/PID/MANUFACTURER`, `CONFIG_BT_DIS_PNP_VID/PID`):
   ZMK's own Kconfig defaults win over `Kconfig.defconfig`. Choice symbols (e.g. `EC11_TRIGGER_GLOBAL_THREAD`) also
   have to be set in `.conf`.
 - **Shift registers** (74HC595 for extra columns): `zmk,gpio-595` on SPI; keep VCC on (`EXT_POWER` disabled + GPIO hog)
   so a key can wake the board.
-- **Build**: `.github/workflows/nibell-build.yml` in the fork (zmk-build-arm container, `nice_nano//zmk`,
-  snippet `studio-rpc-usb-uart`, plus `settings_reset`). Disable ZMK's own workflows in the fork. Locally:
-  `west build -s app -b nice_nano//zmk -S studio-rpc-usb-uart -- -DSHIELD=<shield>`.
-- **Checks**: run ZMK's `pre-commit` (prettier etc.) before pushing. ZMK only takes new keyboards as separate modules,
-  so a PR to ZMK is for fixes, not for the shield.
+- **Module CI**: `build.yaml` (`nice_nano//zmk`, snippet `studio-rpc-usb-uart`, plus `settings_reset`) and
+  `config/west.yml` (ZMK `main`) build every shield with ZMK's `build-user-config.yml`.
+- **Your firmware**: [Nibell/zmk-config](https://github.com/Nibell/zmk-config), cloned to `../zmk-config`, made with
+  [ZMK CLI](https://github.com/zmkfirmware/zmk-cli) (`uv tool install zmk`, then `zmk init`). The module is added with
+  `zmk module add https://github.com/Nibell/zmk-keyboard-nibell main`; `zmk update` pulls a new module commit.
+  Add a board with `zmk keyboard add -k <shield> -c nice_nano@2.0.0//zmk` (copies the keymap and `.conf` to `config/`
+  for local changes), then add `snippet: studio-rpc-usb-uart` and a `settings_reset` entry to `build.yaml`.
+  ZMK `main` is needed for `nice_nano//zmk`, but `zmk init` pins `v0.3`: set `revision: main` in `config/west.yml` and
+  `build-user-config.yml@main` in `.github/workflows/build.yml` (the v0.3 workflow fails on `//` board names).
+- **Publish**: after a hardware test, add the module to ZMK's module list (PR to zmkfirmware/zmk docs). No shield PR to ZMK.
 
 ## 9. Board README
 
@@ -231,6 +235,7 @@ Copy the structure of [micropad4x4](../micropad4x4/README.md) or [custom-q1-rp20
 - renders and features
 - specs: layout, controller, matrix, pin map
 - repository structure
+- **what to buy**: table with qty, part and where to buy (+ what is reused from a stock case), from `bom.csv`
 - ordering and build order
 - firmware
 - licence.

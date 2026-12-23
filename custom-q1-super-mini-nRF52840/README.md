@@ -48,6 +48,31 @@ The wired sibling is [custom-q1-rp2040](../custom-q1-rp2040) (Raspberry Pi Pico,
 - **`3d/`**: `custom-q1-super-mini-nRF52840.step/.glb` (PCB with SuperMini, 595s, diodes; no Keychron geometry),
   `foam-cut.txt` (foam cuts **and case mods**), `print/` (printed parts, STEP + STL).
 
+## What to buy
+
+Everything on the PCB is through-hole. Full list with references: `production/V1/bom.csv`.
+
+| Qty | Part | Where |
+|---|---|---|
+| 1 | PCB (`production/V1/custom-q1-super-mini-nRF52840.zip`, bare, no assembly) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs) |
+| 1 | SuperMini nRF52840 (nice!nano v2 clone, normal ceramic-antenna version) + 2 × 12 pin headers | [AliExpress](https://www.aliexpress.com/w/wholesale-supermini-nrf52840.html) |
+| 2 | 74HC595 shift register, DIP-16 (SN74HC595N) | [AliExpress](https://www.aliexpress.com/w/wholesale-74hc595n-dip16.html) |
+| 83 | 1N4148 diode, DO-35 axial (buy 100) | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-do-35.html) |
+| 2 | 100 nF ceramic capacitor, 2.5 mm pitch | [AliExpress](https://www.aliexpress.com/w/wholesale-100nf-ceramic-capacitor-104.html) |
+| 1 | 1 kΩ resistor, 1/4 W axial | [AliExpress](https://www.aliexpress.com/w/wholesale-1k-resistor-1-4w.html) |
+| 1 | 6 × 3.5 mm tact switch, THT 2-pin, ~4.3 mm tall (RESET) | [AliExpress](https://www.aliexpress.com/w/wholesale-6x3.5-tact-switch-2pin.html) |
+| 1 | 3 mm flangeless LED, any colour | [AliExpress](https://www.aliexpress.com/w/wholesale-3mm-led-flat-top.html) |
+| 1 | USB-C **male plug** breakout, 4 pads (VBUS/D−/D+/GND), max 10 mm wide / 3 mm thick | [AliExpress](https://www.aliexpress.com/w/wholesale-usb-type-c-male-plug-breakout-4p.html) |
+| 1 | 1S LiPo **603450** (6 × 34 × 50 mm, ~1000 mAh) with protection PCB | [AliExpress](https://www.aliexpress.com/w/wholesale-603450-lipo.html) |
+| 1 | U.FL (IPEX1) → SMA **female** bulkhead pigtail, 1.13 mm coax, 15–20 cm, long thread | [AliExpress](https://www.aliexpress.com/w/wholesale-ipex-to-sma-female-pigtail-1.13.html) |
+| 1 | 2.4 GHz SMA **male** stub antenna, 2–3 dBi (SMA, not RP-SMA) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.4ghz-sma-antenna-stub.html) |
+| – | 5.7 mm drill + 1/4"-36 UNS tap, 3.1 mm drill, Kapton tape, 30 AWG wire | any |
+| – | 3D prints from `3d/print/` (PETG or ASA) | own printer / print service |
+
+Reused from the stock Q1 V2: case, plate, foams, gaskets, stabilizers, encoder + knob, USB-C/Mac-Win daughterboard +
+cable (the Mac/Win switch becomes the power switch), screws, keycaps and the **82 switches** (desolder them from the
+stock PCB, or buy new 3- or 5-pin MX switches).
+
 ## Ordering
 
 Upload `production/V1/custom-q1-super-mini-nRF52840.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG,
@@ -110,16 +135,26 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 
 ## Firmware
 
-ZMK shield **`custom_q1_super_mini_nrf52840`** (board `nice_nano//zmk`, VID `0x4C4E`, PID `0x5132`), in the
-[Nibell/zmk](https://github.com/Nibell/zmk/tree/nibell/custom_q1_super_mini_nrf52840) fork of
-[zmkfirmware/zmk](https://github.com/zmkfirmware/zmk):
+ZMK shield **`custom_q1_super_mini_nrf52840`** (board `nice_nano//zmk`, VID `0x4C4E`, PID `0x5132`), in the ZMK module
+[Nibell/zmk-keyboard-nibell](https://github.com/Nibell/zmk-keyboard-nibell):
 
 | | Repo | Path | Status |
 |---|---|---|---|
-| ZMK shield | [Nibell/zmk](https://github.com/Nibell/zmk) branch `nibell/custom_q1_super_mini_nrf52840` | `app/boards/shields/nibell/custom-q1-super-mini-nRF52840/` | branch ready, untested on hardware |
+| ZMK module | [Nibell/zmk-keyboard-nibell](https://github.com/Nibell/zmk-keyboard-nibell) | `boards/shields/custom_q1_super_mini_nrf52840/` | builds, untested on hardware |
+| ZMK config | [Nibell/zmk-config](https://github.com/Nibell/zmk-config) | `config/custom_q1_super_mini_nrf52840.keymap` / `.conf` | builds |
 
-Download: Actions → **Build nibell keyboards** → `custom_q1_super_mini_nrf52840-nice_nano-zmk` (and
-`settings_reset-nice_nano-zmk`). Double-tap RESET (or Fn+Esc), copy the `.uf2` to the drive.
+Own zmk-config with [ZMK CLI](https://github.com/zmkfirmware/zmk-cli) (ZMK `main`):
+
+```sh
+zmk module add https://github.com/Nibell/zmk-keyboard-nibell main
+zmk keyboard add -k custom_q1_super_mini_nrf52840 -c nice_nano@2.0.0//zmk
+```
+
+Then add `snippet: studio-rpc-usb-uart` to the entry in `build.yaml`. A new `zmk init` config uses ZMK `v0.3`: change it to
+`main` in `config/west.yml` and in `.github/workflows/build.yml` (`build-user-config.yml@main`).
+
+Download: zmk-config Actions → latest run → `firmware` (`custom_q1_super_mini_nrf52840-nice_nano-zmk.uf2` and
+`settings_reset-nice_nano-zmk.uf2`). Double-tap RESET (or Fn+Esc), copy the `.uf2` to the drive.
 
 Keymap (like the stock Q1, set the OS layout to **Swedish**):
 - Win layer by default, Fn+M = Mac, Fn+W = Win.

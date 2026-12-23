@@ -32,8 +32,9 @@ docs/                              human guides
   (taken: `0xFEED` micropad4x4, `0x5131` custom_q1_rp2040, `0x5132` custom_q1_super_mini_nrf52840).
 - Firmware lives in sibling clones next to this repo (`../qmk_firmware`, `../qmk_userspace_via`, `../via-keyboards`,
   `../vial-qmk`, all forks under `Nibell`), on a branch `nibell/<board_snake_case>`.
-  Wireless (ZMK) boards: `../zmk` (fork of zmkfirmware/zmk), shield `<board_snake_case>` in
-  `app/boards/shields/nibell/<board-folder>/`, on a branch `nibell/<board_snake_case>`.
+  Wireless (ZMK) boards: ZMK module `../zmk-keyboard-nibell` (Nibell/zmk-keyboard-nibell, branch `main`), shield in
+  `boards/shields/<board_snake_case>/`; built for use by `../zmk-config` (Nibell/zmk-config, made with ZMK CLI).
+  No ZMK fork: new keyboards go in the module.
 - **Commits and PRs in the firmware repos must not mention Copilot or AI and must not have a co-author trailer.**
   Author: `Nibell19 <nibell91@gmail.com>`. Don't open upstream PRs before the user has built and tested the hardware,
   unless the user says so.

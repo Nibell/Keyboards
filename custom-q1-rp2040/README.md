@@ -56,6 +56,23 @@ cd Keyboards/custom-q1-rp2040
 
 To make another board the same way, see [docs/new-keyboard.md](../docs/new-keyboard.md).
 
+## What to buy
+
+Everything is through-hole. Full list with references: `production/V1/bom.csv`.
+
+| Qty | Part | Where |
+|---|---|---|
+| 1 | PCB (`production/V1/custom-q1-rp2040.zip`) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs) |
+| 1 | Raspberry Pi Pico (RP2040, **not** Pico W / Pico 2) | [Raspberry Pi resellers](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
+| 2 | 1×20 pin header 2.54 mm, male (often ships with the Pico) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-pin-header-1x20.html) |
+| 83 | 1N4148 diode, DO-35 axial (buy 100) | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-do-35.html) |
+| 2 | 6 × 3.5 mm tact switch, THT 2-pin, ~4.3 mm tall (RESET, BOOT) | [AliExpress](https://www.aliexpress.com/w/wholesale-6x3.5-tact-switch-2pin.html) |
+| – | 30 AWG wire (Pico test points), 0.5 mm shim/Kapton | any |
+
+Reused from the stock Q1 V2: case, plate, foams, gaskets, stabilizers, encoder + knob, USB-C/Mac-Win daughterboard +
+cable, screws, keycaps and the **82 switches** (desolder them from the stock PCB, or buy new 3- or 5-pin MX switches).
+Optional: a new EC11E encoder with a 20 mm shaft instead of desoldering the stock one.
+
 ## Ordering
 
 Upload `production/V1/custom-q1-rp2040.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
