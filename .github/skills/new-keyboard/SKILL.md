@@ -250,7 +250,9 @@ The `.config` must show VID `0x4C4E` and the new PID. Commit as `Nibell19 <nibel
 **Build ZMK firmware** run is green. Then in `../zmk-config`: `zmk update`, `zmk keyboard add -k <snake> -c nice_nano@2.0.0//zmk`,
 add `snippet: studio-rpc-usb-uart` to the new `build.yaml` entry (the zmk-config must use ZMK `main` in `config/west.yml` and
 `build-user-config.yml@main` in `.github/workflows/build.yml`), commit, push, confirm the run has the `.uf2`.
-Don't add the module to ZMK's module list until the user has tested the hardware. Link the module and zmk-config in
+ZMK has no official module list. Add the board's entry to `../awesome-zmk` (fork `Nibell/awesome-zmk`, branch
+`nibell/<snake>`, push to the fork only); open that PR and add the repo topics `zmk-module` / `zmk-keyboard` only after
+the user has tested the hardware. Link the module and zmk-config in
 the board README (*Firmware*).
 
 ## Phase 8 – Finish

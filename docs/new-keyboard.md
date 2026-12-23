@@ -226,7 +226,10 @@ A wireless board (nRF52840, e.g. SuperMini / nice!nano) uses **ZMK** instead of 
   for local changes), then add `snippet: studio-rpc-usb-uart` and a `settings_reset` entry to `build.yaml`.
   ZMK `main` is needed for `nice_nano//zmk`, but `zmk init` pins `v0.3`: set `revision: main` in `config/west.yml` and
   `build-user-config.yml@main` in `.github/workflows/build.yml` (the v0.3 workflow fails on `//` board names).
-- **Publish**: after a hardware test, add the module to ZMK's module list (PR to zmkfirmware/zmk docs). No shield PR to ZMK.
+- **Publish**: ZMK has no official module list and takes no new keyboards, so there is no ZMK fork or PR. After a hardware
+  test: add the GitHub topics `zmk-module` and `zmk-keyboard` to the module repo, and open the prepared PR to the community
+  list [awesome-zmk](https://github.com/mctechnology17/awesome-zmk) from `../awesome-zmk` (fork `Nibell/awesome-zmk`,
+  branch `nibell/<board_snake_case>`, entry under "Projects using ZMK closed-source or not upstreamed").
 
 ## 9. Board README
 
