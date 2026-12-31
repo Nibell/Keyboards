@@ -17,6 +17,6 @@ ANT2,1,2.4 GHz SMA male stub antenna 2-3 dBi,-,SMA (not RP-SMA),https://www.alie
 PRINT,1,3D-printed battery tray + lid + 2 drill templates,PETG/ASA,STL/STEP in 3d/print/,-
 TAPE,1,Kapton tape,-,Over trimmed pins; holds the coax/LED wires,Any
 TAP,1,5.7 mm drill + 1/4in-36 UNS tap,-,For the SMA hole (and a 3.1 mm drill for the LED),Any
-WIRE,~10,30 AWG wire ~5-15 cm,-,USB breakout; battery; LED,-
+WIRE,~10,0.05-0.14 mm² wire ~5-15 cm,-,USB breakout; battery; LED,-
 PCB,1,custom-q1-super-mini-nRF52840 PCB 2-layer 1.6 mm FR4,-,Gerbers in production/V1/custom-q1-super-mini-nRF52840.zip (bare PCB; no assembly),JLCPCB
 --,--,Reused from stock Q1 V2,--,Case; plate; plate foam; case foam; silicone; poron; gaskets; stabs; knob+encoder; USB-C/Mac-Win daughterboard+cable (Mac/Win switch = power switch); screws; keycaps,--

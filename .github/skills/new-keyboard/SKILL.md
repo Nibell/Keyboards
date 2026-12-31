@@ -159,7 +159,7 @@ Copy `micropad4x4/README.md` and keep **the same sections in the same order**: t
 Firmware, 3D models, Schematic and libraries, Editing the PCB, License. Fill in real numbers from the board (size, holes,
 pins, PID) – read them with pcbnew, don't guess. *What to buy* is a `| Qty | Part | Where |` table made from `bom.csv`
 (PCB at JLCPCB, controller, every part with an AliExpress search link or shop) plus a line on what is reused from a stock
-case; keep it in sync with `bom.csv`. Board-specific subsections go under *Build order* or
+case; keep it in sync with `bom.csv`. Use metric units: wire in mm² (e.g. 0.14 mm²), never AWG. Board-specific subsections go under *Build order* or
 *Editing the PCB*. Add the board to *Repository Structure* in the root `README.md`.
 
 ## Phase 7 – Firmware

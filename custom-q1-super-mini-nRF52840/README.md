@@ -72,7 +72,7 @@ Everything on the PCB is through-hole. Full list with references: `production/V2
 | 1 | 1S LiPo **603450** (6 × 34 × 50 mm, ~1000 mAh) with protection PCB and a **JST PH 2.0** plug | [AliExpress](https://www.aliexpress.com/w/wholesale-603450-lipo-jst-ph-2.0.html) |
 | 1 | U.FL (IPEX1) → SMA **female** bulkhead pigtail, 1.13 mm coax, 15–20 cm, long thread | [AliExpress](https://www.aliexpress.com/w/wholesale-ipex-to-sma-female-pigtail-1.13.html) |
 | 1 | 2.4 GHz SMA **male** stub antenna, 2–3 dBi (SMA, not RP-SMA) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.4ghz-sma-antenna-stub.html) |
-| – | 5.7 mm drill + 1/4"-36 UNS tap, 3.1 mm drill, Kapton tape, 30 AWG wire | any |
+| – | 5.7 mm drill + 1/4"-36 UNS tap, 3.1 mm drill, Kapton tape, 0.05–0.14 mm² wire | any |
 | – | 3D prints from `3d/print/` (PETG or ASA) | own printer / print service |
 
 Reused from the stock Q1 V2: case, plate, foams, gaskets, stabilizers, encoder + knob, USB-C/Mac-Win daughterboard +

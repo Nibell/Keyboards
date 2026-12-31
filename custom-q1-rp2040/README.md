@@ -67,7 +67,7 @@ Everything is through-hole. Full list with references: `production/V1/bom.csv`.
 | 2 | 1×20 pin header 2.54 mm, male (often ships with the Pico) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-pin-header-1x20.html) |
 | 83 | 1N4148 diode, DO-35 axial (buy 100) | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-do-35.html) |
 | 2 | 6 × 3.5 mm tact switch, THT 2-pin, ~4.3 mm tall (RESET, BOOT) | [AliExpress](https://www.aliexpress.com/w/wholesale-6x3.5-tact-switch-2pin.html) |
-| – | 30 AWG wire (Pico test points), 0.5 mm shim/Kapton | any |
+| – | 0.14 mm² wire or thinner (Pico test points), 0.5 mm shim/Kapton | any |
 
 Reused from the stock Q1 V2: case, plate, foams, gaskets, stabilizers, encoder + knob, USB-C/Mac-Win daughterboard +
 cable, screws, keycaps and the **82 switches** (desolder them from the stock PCB, or buy new 3- or 5-pin MX switches).
@@ -90,7 +90,7 @@ No assembly service is needed. See `production/V1/bom.csv` for the parts.
    1. Solder 2 × 20 pin headers to the Pico, long pins toward the PCB.
    2. Put the Pico chip-side up against the PCB bottom on the headers, with a 0.5 mm shim between the plastic and the PCB so the gap is 3.0 mm.
    3. Solder the pins from the top and trim them flush on top. Also trim the header stubs under the Pico flush.
-5. **Wire the Pico test points** with thin (30 AWG) wire to the pads next to it:
+5. **Wire the Pico test points** with thin (0.05–0.14 mm²) wire to the pads next to it:
    * Pico **TP3 → DP** pad, Pico **TP2 → DM** pad (USB data to J1 / stock USB-C)
    * Pico **TP6 → BOOT** pad (BOOT tact on the PCB)
 

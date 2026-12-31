@@ -21,6 +21,7 @@ docs/                              human guides
 - No generator scripts are committed (no `tools/`). Generate in a scratch folder and commit only the outputs.
 - `.gitignore` and `LICENSE` (MIT) live at the repo root only.
 - Add every new board to *Repository Structure* in the root `README.md`.
+- Metric units in docs and BOMs (the builder is in Sweden): wire cross-sections in mm² (e.g. 0.14 mm²), never AWG.
 
 ## Rules
 
