@@ -50,20 +50,21 @@ cd Keyboards/custom-q1-rp2040
 - **`custom-q1-rp2040.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ `custom-q1-rp2040-schematic.pdf`) and lib tables.
   Footprints, symbols and 3D models come from the repo's shared `../extra` libraries.
 - **`images/`**: renders of the PCB and PCBA.
-- **`production/V1/`**: `custom-q1-rp2040.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports,
+- **`production/V2/`**: `custom-q1-rp2040.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports,
   `print-1to1.pdf` (1:1 paper print for test fitting).
+  `production/V1/` is the previous revision (diodes on top), kept for reference.
 - **`3d/`**: `q1-pcba.step/.glb` – this PCB with Pico, headers, diodes and tacts (no Keychron geometry);
-  `foam-cut.txt` – where to trim the stock foams.
+  `foam-cut.txt` – where to trim the stock foams; `foam-diode-slits.svg` – 1:1 template for the diode slits.
 
 To make another board the same way, see [docs/new-keyboard.md](../docs/new-keyboard.md).
 
 ## What to buy
 
-Everything is through-hole. Full list with references: `production/V1/bom.csv`.
+Everything is through-hole. Full list with references: `production/V2/bom.csv`.
 
 | Qty | Part | Where |
 |---|---|---|
-| 1 | PCB (`production/V1/custom-q1-rp2040.zip`) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs) |
+| 1 | PCB (`production/V2/custom-q1-rp2040.zip`) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs) |
 | 1 | Raspberry Pi Pico (RP2040, **not** Pico W / Pico 2) | [Raspberry Pi resellers](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
 | 2 | 1×20 pin header 2.54 mm, male (often ships with the Pico) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-pin-header-1x20.html) |
 | 83 | 1N4148 diode, DO-35 axial (buy 100) | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-do-35.html) |
@@ -93,24 +94,23 @@ The PCB is the largest cost, and JLCPCB's minimum order is 5 boards. Share the o
 
 ## Ordering
 
-Upload `production/V1/custom-q1-rp2040.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
+Upload `production/V2/custom-q1-rp2040.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
 Pick "Specify a location" for the order number – the `JLCJLCJLCJLC` text on the back marks the spot. Board size is about 310.5 × 126.9 mm.
-No assembly service is needed. See `production/V1/bom.csv` for the parts.
+No assembly service is needed. See `production/V2/bom.csv` for the parts.
 
 ### Paper test fit (before ordering)
 
-Print `production/V1/print-1to1.pdf` at **100 % / Actual size** (not "fit to page") and check that the scale bar
+Print `production/V2/print-1to1.pdf` at **100 % / Actual size** (not "fit to page") and check that the scale bar
 measures 100 mm. Page 1 is the top view on A3; pages 2–3 are the same view as two A4 tiles (overlap them on the red
-line and tape). Pages 4–6 are the mirrored bottom view (Pico) in the same layout. Cut out the outline, then lay it on
+line and tape). Pages 4–6 are the mirrored bottom view (Pico, diodes) in the same layout. Cut out the outline, then lay it on
 the plate and in the case. Check the screw holes, stab holes, the knob, J1 and the Pico pocket.
 
 ## Build order
 
 1. **Desolder the encoder** from the stock PCB, or use a new EC11E with a 20 mm shaft.
-2. **Diodes** (top side, next to each switch; cathode band → square pad marked **K**). Diodes and switch leads that sit over the Pico area
-   (left side; silk: "PICO UNDER PCB") **must be trimmed flush** after soldering, because the Pico sits 3 mm below them.
-   No diode sits under a stabilizer wire. D77, under the spacebar, sits just in front of the wire, so keep it flat
-   against the PCB.
+2. **Diodes** on the **bottom side**, lying flat (cathode band → square pad, as on the bottom silk). Solder them from
+   the top and **trim the leads flush** (the switches sit there). D19, D20 and D21 sit right at the Pico's edge, so keep
+   them flat against the PCB. Solder all the diodes before the Pico.
 3. **Tact switches** RESET and BOOT on the top side. They line up with the plate openings and can be pressed with a
    pin through the plate.
 4. **Pico**:
@@ -145,8 +145,15 @@ the daughterboard (VBUS, GND, D+, D−) and against the Mac/Win slide switch. Th
 ### Foams
 
 The stock foams are reused. `3d/foam-cut.txt` lists the small cut-outs:
-* the plate foam needs ISO openings and clearance for the diodes, tacts and J1;
-* the bottom foams need a pocket for the Pico.
+* the bottom foams need a pocket for the Pico and a ~9 × 3 mm slit per diode (print
+  [`3d/foam-diode-slits.svg`](3d/foam-diode-slits.svg) at 100 % as a template);
+* the plate foam needs ISO openings and holes for the two tacts and J1 (or leave it out).
+
+### Changes since V1
+
+- Diodes moved to the bottom side (same holes, same firmware). D19/D20 moved 0.25 mm away from the Pico headers.
+  The plate foam no longer needs diode slits; the case foam gets slits instead (`3d/foam-diode-slits.svg`).
+- Silk "v2.0".
 
 ## Firmware
 

@@ -4,5 +4,10 @@ Measured from the LEFT edge and the BACK (USB side) edge of the PCB outline, foa
   from back edge  22.2 .. 48.2 mm
   size            56.0 x 26.0 mm
 
-Plate foam (POLON, between PCB and plate): the diodes, the two tact switches and J1 sit on top of
-the PCB, so either leave this foam out, or cut slits/holes at those spots (model q1-full shows the cuts).
+Diodes (D1-D83) sit UNDER the PCB (DO-35 lying flat, ~2 mm): cut a ~9 x 3 mm slit per diode
+through both bottom foams. Print foam-diode-slits.svg at 100 % (check the 50 mm scale bar), lay it
+on the foam top-up and cut the red rectangles (grey = the Pico pocket above). D19, D20 and D21 sit
+at the edge of the Pico pocket.
+
+Plate foam (POLON, between PCB and plate): only the two tact switches (RESET, BOOT) and J1 sit on
+top of the PCB: cut holes for them or leave this foam out. Trim all diode leads on top flush.

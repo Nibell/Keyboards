@@ -1,0 +1,2567 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T15:42:51",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "No pad found for pin 42 in schematic",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 41 in schematic",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 43 in schematic",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "custom-q1-rp2040.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW18",
+                    "pos": {
+                        "x": 89.197011,
+                        "y": 74.103838
+                    },
+                    "uuid": "bda0ddb5-9c75-427d-a596-3ca8d89603ba"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW18",
+                    "pos": {
+                        "x": 94.277011,
+                        "y": 74.103838
+                    },
+                    "uuid": "99799a59-739f-49b3-97c2-3fa738e1254f"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW18",
+                    "pos": {
+                        "x": 99.357011,
+                        "y": 74.103838
+                    },
+                    "uuid": "a9cf6b4d-037b-42b4-85cf-c8490ac116fe"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [D_R1C3] of SW18",
+                    "pos": {
+                        "x": 90.467011,
+                        "y": 71.563838
+                    },
+                    "uuid": "843591ea-ad5a-4bc4-b76a-c37f3168eaa1"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 2 [COL3] of SW18",
+                    "pos": {
+                        "x": 96.817011,
+                        "y": 69.023838
+                    },
+                    "uuid": "8017706d-1879-4e45-9ffb-00f7b936ab4a"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                },
+                {
+                    "description": "Footprint D21",
+                    "pos": {
+                        "x": 130.467011,
+                        "y": 64.603838
+                    },
+                    "uuid": "48b09802-7d7c-4d21-b9b7-54f63d9fa3df"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                },
+                {
+                    "description": "Footprint D20",
+                    "pos": {
+                        "x": 109.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "96c02293-1bab-47de-b5ed-7ea53d650800"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D20",
+                    "pos": {
+                        "x": 109.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "9e0a7000-bc85-4398-a456-ced14f32a679"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 2 [D_R1C4] of D20",
+                    "pos": {
+                        "x": 117.087011,
+                        "y": 84.853838
+                    },
+                    "uuid": "d1626f53-c0d3-455b-98b1-85481437ce4c"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW20",
+                    "pos": {
+                        "x": 127.197011,
+                        "y": 74.103838
+                    },
+                    "uuid": "12f4c74a-0188-4b7a-8690-844d02a541b4"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [D_R1C5] of SW20",
+                    "pos": {
+                        "x": 128.467011,
+                        "y": 71.563838
+                    },
+                    "uuid": "2ba26310-b892-4025-a49a-07d7cc956f99"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW17",
+                    "pos": {
+                        "x": 80.357011,
+                        "y": 74.103838
+                    },
+                    "uuid": "b5fd032f-3e53-4a91-b173-d55193d86278"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 2 [COL2] of SW17",
+                    "pos": {
+                        "x": 77.817011,
+                        "y": 69.023838
+                    },
+                    "uuid": "a10d3306-7502-4252-9c7d-85a4c41e5eb5"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 108.197011,
+                        "y": 74.103838
+                    },
+                    "uuid": "6747413d-68e1-4200-9135-46df395f7bab"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 113.277011,
+                        "y": 74.103838
+                    },
+                    "uuid": "41982c17-0f87-46a3-8f41-76afdf32c3c6"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 118.357011,
+                        "y": 74.103838
+                    },
+                    "uuid": "f2ae2395-0f27-4c19-b032-86760272fdd4"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [D_R1C4] of SW19",
+                    "pos": {
+                        "x": 109.467011,
+                        "y": 71.563838
+                    },
+                    "uuid": "ce9c4c71-b867-4ab1-be5a-046e890136de"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 2 [COL4] of SW19",
+                    "pos": {
+                        "x": 115.817011,
+                        "y": 69.023838
+                    },
+                    "uuid": "f6cb4f0d-08d3-49ce-bfd1-c1676fb9c34c"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                },
+                {
+                    "description": "Footprint D19",
+                    "pos": {
+                        "x": 96.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "fc622108-a7a2-4660-b68a-b4328c126818"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D19",
+                    "pos": {
+                        "x": 96.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "26181a8c-4b39-4d82-84ee-886a7323a5d0"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 2 [D_R1C3] of D19",
+                    "pos": {
+                        "x": 104.087011,
+                        "y": 84.853838
+                    },
+                    "uuid": "8ad20877-ce5d-4a7f-a717-b8dbef9e199d"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW32",
+                    "pos": {
+                        "x": 84.807011,
+                        "y": 93.103838
+                    },
+                    "uuid": "1eadd1be-f271-4b2a-a3ef-57aa222faea7"
+                },
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 93.25,
+                        "y": 85.75
+                    },
+                    "uuid": "45870dca-7c98-4955-8cab-ed1647b48d44"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 76.75,
+                        "y": 82.5
+                    },
+                    "uuid": "5518dca9-a07c-46b0-bf75-16ff3b3410d4"
+                },
+                {
+                    "description": "Footprint SW17",
+                    "pos": {
+                        "x": 75.277011,
+                        "y": 74.103838
+                    },
+                    "uuid": "cfce095c-1416-470a-8aaa-85672ed5c81a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 69.16,
+                        "y": 48.489999
+                    },
+                    "uuid": "764aeb3e-3b88-442f-8796-37cfe9229dce"
+                },
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 79.964511,
+                        "y": 50.103838
+                    },
+                    "uuid": "9992bc1f-02ad-4270-992c-ae26f5d8c6ac"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 69.16,
+                        "y": 48.489999
+                    },
+                    "uuid": "764aeb3e-3b88-442f-8796-37cfe9229dce"
+                },
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 60.914511,
+                        "y": 50.103838
+                    },
+                    "uuid": "fc5e9fa2-f97f-476d-919c-f64bd73b1962"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 76.75,
+                        "y": 65.75
+                    },
+                    "uuid": "a31b14bb-80bd-4353-b703-47f3dbcfb328"
+                },
+                {
+                    "description": "Footprint SW17",
+                    "pos": {
+                        "x": 75.277011,
+                        "y": 74.103838
+                    },
+                    "uuid": "cfce095c-1416-470a-8aaa-85672ed5c81a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of U1",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 82.39
+                    },
+                    "uuid": "77b0906c-0ffa-4873-a604-65af0c596c91"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "a8855a51-4a03-4ce2-8b71-ab3e39f89804"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of U1",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 82.39
+                    },
+                    "uuid": "77b0906c-0ffa-4873-a604-65af0c596c91"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U1",
+                    "pos": {
+                        "x": 97.65,
+                        "y": 82.39
+                    },
+                    "uuid": "0d42bfe5-c6b9-488a-8d60-39061af205cd"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of U1",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 82.39
+                    },
+                    "uuid": "b9b63060-a3df-48f9-ac68-a25e80760caf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "a8855a51-4a03-4ce2-8b71-ab3e39f89804"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of U1",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 82.39
+                    },
+                    "uuid": "b9b63060-a3df-48f9-ac68-a25e80760caf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 23 [GND] of U1",
+                    "pos": {
+                        "x": 123.05,
+                        "y": 64.61
+                    },
+                    "uuid": "9759c02f-1e86-46d5-9bfa-bd74e6d82ced"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "a8855a51-4a03-4ce2-8b71-ab3e39f89804"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U1",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 64.61
+                    },
+                    "uuid": "1eba9dc2-68c2-4f2c-8bd7-04b44157e463"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U1",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 64.61
+                    },
+                    "uuid": "1eba9dc2-68c2-4f2c-8bd7-04b44157e463"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 33 [GND] of U1",
+                    "pos": {
+                        "x": 97.65,
+                        "y": 64.61
+                    },
+                    "uuid": "cf7f9d20-8145-4fca-a380-f2fdf874d45e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "a8855a51-4a03-4ce2-8b71-ab3e39f89804"
+                },
+                {
+                    "description": "PTH pad 38 [GND] of U1",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 64.61
+                    },
+                    "uuid": "a3e64f62-ba53-4aac-a72e-fb7f7e4e0297"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 166.0
+                    },
+                    "uuid": "c2fc949b-cceb-466b-b4d6-ae353e1a752a"
+                },
+                {
+                    "description": "PTH pad 38 [GND] of U1",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 64.61
+                    },
+                    "uuid": "a3e64f62-ba53-4aac-a72e-fb7f7e4e0297"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST6",
+                    "pos": {
+                        "x": 208.482,
+                        "y": 141.704
+                    },
+                    "uuid": "1118717c-c036-40be-8e98-80286073badb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST4",
+                    "pos": {
+                        "x": 305.718,
+                        "y": 82.4
+                    },
+                    "uuid": "284e6ead-849d-431f-b478-eafc9ffea38a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST1",
+                    "pos": {
+                        "x": 281.918,
+                        "y": 67.05
+                    },
+                    "uuid": "2b9bfb71-27c4-41f3-9239-c188a346b681"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST5",
+                    "pos": {
+                        "x": 108.682,
+                        "y": 141.704
+                    },
+                    "uuid": "38d642c8-aa8f-45a2-9873-e5d47ed628dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 318.905,
+                        "y": 140.603999
+                    },
+                    "uuid": "3d1ffb44-5785-4d2d-bc6c-f6fb55e4042d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 93.25,
+                        "y": 85.75
+                    },
+                    "uuid": "45870dca-7c98-4955-8cab-ed1647b48d44"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 165.582,
+                        "y": 138.603999
+                    },
+                    "uuid": "4d14b375-089d-43bb-b4e4-aa4a4bdbc725"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST9",
+                    "pos": {
+                        "x": 307.997,
+                        "y": 114.604
+                    },
+                    "uuid": "4febebbd-f6a0-41f8-8594-4a929bc48bb3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST11",
+                    "pos": {
+                        "x": 307.997,
+                        "y": 90.804
+                    },
+                    "uuid": "53cf9ed7-e3b5-436e-9960-e9c55c7ce539"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 76.75,
+                        "y": 82.5
+                    },
+                    "uuid": "5518dca9-a07c-46b0-bf75-16ff3b3410d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Button_Switch_THT'",
+            "items": [
+                {
+                    "description": "Footprint SW84",
+                    "pos": {
+                        "x": 181.329999,
+                        "y": 150.103999
+                    },
+                    "uuid": "578d3e38-ebf3-4f30-88b7-7cec8a48be09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST8",
+                    "pos": {
+                        "x": 208.482,
+                        "y": 157.054
+                    },
+                    "uuid": "5d8c750e-4103-4bfd-8a28-4da6030673bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST10",
+                    "pos": {
+                        "x": 292.647,
+                        "y": 114.604
+                    },
+                    "uuid": "66843b8b-ca7b-40c8-8f01-d3003dfd45fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 69.16,
+                        "y": 48.489999
+                    },
+                    "uuid": "764aeb3e-3b88-442f-8796-37cfe9229dce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Button_Switch_THT'",
+            "items": [
+                {
+                    "description": "Footprint SW83",
+                    "pos": {
+                        "x": 129.329999,
+                        "y": 150.103999
+                    },
+                    "uuid": "82c50ba1-5ded-40ef-808b-2e4a802ca9c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST7",
+                    "pos": {
+                        "x": 108.682,
+                        "y": 157.054
+                    },
+                    "uuid": "8a56a3d1-7087-4bfc-9d3a-ad522776121f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 49.097,
+                        "y": 50.104
+                    },
+                    "uuid": "978edbf6-2b87-453d-8e75-b0b1b1c63797"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 76.75,
+                        "y": 65.75
+                    },
+                    "uuid": "a31b14bb-80bd-4353-b703-47f3dbcfb328"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 315.057,
+                        "y": 69.104
+                    },
+                    "uuid": "c9cc718c-b253-4b6e-ad91-8d9c57df4aee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Rotary_Encoder'",
+            "items": [
+                {
+                    "description": "Footprint ENC1",
+                    "pos": {
+                        "x": 330.307,
+                        "y": 42.604
+                    },
+                    "uuid": "cbac8822-f28c-47b7-8fa5-7318c5de59cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST12",
+                    "pos": {
+                        "x": 292.647,
+                        "y": 90.804
+                    },
+                    "uuid": "cd2006d0-e420-4e1c-99d6-aba434d9ebef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST3",
+                    "pos": {
+                        "x": 281.918,
+                        "y": 82.4
+                    },
+                    "uuid": "d9b7db99-f462-4cd6-89ce-ec9a7ab96a5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint ST2",
+                    "pos": {
+                        "x": 305.718,
+                        "y": 67.05
+                    },
+                    "uuid": "dc24ced3-e205-494b-9e7d-6b4fd668c92d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 170.277,
+                        "y": 62.104
+                    },
+                    "uuid": "e4316f72-e727-4ef3-ae47-1ce68582cc2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H5",
+                    "pos": {
+                        "x": 51.721,
+                        "y": 153.103999
+                    },
+                    "uuid": "fb4c375f-7963-43bb-a80b-9c57116029ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'Raspberry_Pi_Pico_Flipped' does not match copy in library 'MCU'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 73.5
+                    },
+                    "uuid": "16f03d6e-d5bc-4335-a1e0-377b385c7a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 68.014511,
+                        "y": 57.203838
+                    },
+                    "uuid": "8da3a0c7-c518-4f7e-98c6-7bca0a91eaef"
+                },
+                {
+                    "description": "PCB text 'VBUS' on F.Silkscreen",
+                    "pos": {
+                        "x": 66.56,
+                        "y": 48.489999
+                    },
+                    "uuid": "c60480b6-d834-455f-a9f9-6a4c16b86143"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.78,
+                        "y": 48.489999
+                    },
+                    "uuid": "5c54c2c9-2be9-49b7-9e87-ab755b38003f"
+                },
+                {
+                    "description": "PCB text 'VBUS' on F.Silkscreen",
+                    "pos": {
+                        "x": 66.56,
+                        "y": 48.489999
+                    },
+                    "uuid": "c60480b6-d834-455f-a9f9-6a4c16b86143"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.78,
+                        "y": 49.759999
+                    },
+                    "uuid": "5a63ee34-269d-4226-8c80-73c0f8f3e8cd"
+                },
+                {
+                    "description": "PCB text 'M/W' on F.Silkscreen",
+                    "pos": {
+                        "x": 66.56,
+                        "y": 53.569999
+                    },
+                    "uuid": "6fca44c7-1174-4df0-bceb-155e2b616efc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.78,
+                        "y": 47.109999
+                    },
+                    "uuid": "1c6970d3-6aff-4ace-ba90-d005efea87c2"
+                },
+                {
+                    "description": "Segment of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 68.014511,
+                        "y": 57.203838
+                    },
+                    "uuid": "8da3a0c7-c518-4f7e-98c6-7bca0a91eaef"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.78,
+                        "y": 49.759999
+                    },
+                    "uuid": "827bf3ec-3a0c-4323-a661-bb1d11a3e04a"
+                },
+                {
+                    "description": "Segment of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 68.014511,
+                        "y": 57.203838
+                    },
+                    "uuid": "8da3a0c7-c518-4f7e-98c6-7bca0a91eaef"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 70.43,
+                        "y": 47.109999
+                    },
+                    "uuid": "95f6c3b0-460e-4f24-b318-304738cdefde"
+                },
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 72.864511,
+                        "y": 43.003838
+                    },
+                    "uuid": "ef755196-cc37-4cb5-9874-eb2d84032b6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'VBUS' on F.Silkscreen",
+                    "pos": {
+                        "x": 74.299999,
+                        "y": 56.109999
+                    },
+                    "uuid": "1cfce8a1-fb3a-4329-a407-cc93b8dba65e"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 73.08,
+                        "y": 47.109999
+                    },
+                    "uuid": "205d3d8b-894e-46cf-ae93-8477dbbb114b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'VBUS' on F.Silkscreen",
+                    "pos": {
+                        "x": 74.299999,
+                        "y": 56.109999
+                    },
+                    "uuid": "1cfce8a1-fb3a-4329-a407-cc93b8dba65e"
+                },
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 72.864511,
+                        "y": 43.003838
+                    },
+                    "uuid": "ef755196-cc37-4cb5-9874-eb2d84032b6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.78,
+                        "y": 49.759999
+                    },
+                    "uuid": "5a63ee34-269d-4226-8c80-73c0f8f3e8cd"
+                },
+                {
+                    "description": "Segment of SW2 on F.Silkscreen",
+                    "pos": {
+                        "x": 53.814511,
+                        "y": 57.203838
+                    },
+                    "uuid": "81d9d162-d697-48fb-9505-e33bdc46d747"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 73.08,
+                        "y": 47.109999
+                    },
+                    "uuid": "205d3d8b-894e-46cf-ae93-8477dbbb114b"
+                },
+                {
+                    "description": "Segment of SW3 on F.Silkscreen",
+                    "pos": {
+                        "x": 72.864511,
+                        "y": 57.203838
+                    },
+                    "uuid": "36f29ede-bdd9-444a-9898-c47037f6773e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW17 on F.Silkscreen",
+                    "pos": {
+                        "x": 82.377011,
+                        "y": 67.003838
+                    },
+                    "uuid": "49a6b214-58f6-43c0-8517-7202795b5548"
+                },
+                {
+                    "description": "Circle of TP2 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.75,
+                        "y": 65.75
+                    },
+                    "uuid": "4a2577d4-db9a-4671-841b-11a86634b18b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'D+' on F.Silkscreen",
+                    "pos": {
+                        "x": 66.56,
+                        "y": 51.029999
+                    },
+                    "uuid": "3420d51a-a10d-41ca-a81f-b8d5248ccbd5"
+                },
+                {
+                    "description": "NPTH pad of SW2",
+                    "pos": {
+                        "x": 65.994511,
+                        "y": 50.103838
+                    },
+                    "uuid": "24ca316b-fbb0-4e09-8318-0599bbef08a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 74.299999,
+                        "y": 48.489999
+                    },
+                    "uuid": "16a360e3-5b0e-4652-8254-3fce2da066c7"
+                },
+                {
+                    "description": "PTH pad 1 [D_R0C2] of SW3",
+                    "pos": {
+                        "x": 76.154511,
+                        "y": 47.563838
+                    },
+                    "uuid": "110a9028-3abc-4210-9ebb-bc5aaa102b56"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 81.167,
+                        "y": 66.007
+                    },
+                    "uuid": "4b2c3f1b-04de-459b-9fa0-420744588c70"
+                },
+                {
+                    "description": "PCB text 'VBUS' on B.Silkscreen",
+                    "pos": {
+                        "x": 79.87,
+                        "y": 67.21
+                    },
+                    "uuid": "d7f35427-be40-4842-8622-bbe12df81342"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'BOOT' on B.Silkscreen",
+                    "pos": {
+                        "x": 93.25,
+                        "y": 83.85
+                    },
+                    "uuid": "2f2de53f-9c73-41c2-96b6-09af7034eea7"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.157011,
+                        "y": 85.973838
+                    },
+                    "uuid": "c863eace-8eef-44b8-80fd-2cce48d514e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 103.047011,
+                        "y": 84.853838
+                    },
+                    "uuid": "b68ca5dc-4391-47e5-bcc1-a4142958cc3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 102.397011,
+                        "y": 83.733838
+                    },
+                    "uuid": "dc632230-ebc1-4c04-b15f-05e5d3829ca3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.877011,
+                        "y": 85.973838
+                    },
+                    "uuid": "6783eaa6-03f9-4c93-a22c-2c44c6e357a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.997011,
+                        "y": 85.973838
+                    },
+                    "uuid": "9def3f59-9924-42ee-8129-85ffbbd0cce0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.757011,
+                        "y": 85.973838
+                    },
+                    "uuid": "0a50c0a5-588a-49e5-a8df-0a589abd50e6"
+                },
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.157011,
+                        "y": 85.973838
+                    },
+                    "uuid": "bc62f514-4b47-43ec-afa6-445ff731e93a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 97.507011,
+                        "y": 84.853838
+                    },
+                    "uuid": "67be43b3-dc30-41c2-939a-8ae8922a0838"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.157011,
+                        "y": 85.973838
+                    },
+                    "uuid": "bc62f514-4b47-43ec-afa6-445ff731e93a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.757011,
+                        "y": 85.973838
+                    },
+                    "uuid": "0a50c0a5-588a-49e5-a8df-0a589abd50e6"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.877011,
+                        "y": 85.973838
+                    },
+                    "uuid": "6783eaa6-03f9-4c93-a22c-2c44c6e357a5"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 98.997011,
+                        "y": 85.973838
+                    },
+                    "uuid": "9def3f59-9924-42ee-8129-85ffbbd0cce0"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "Segment of D19 on B.Silkscreen",
+                    "pos": {
+                        "x": 102.397011,
+                        "y": 83.733838
+                    },
+                    "uuid": "dc632230-ebc1-4c04-b15f-05e5d3829ca3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.757011,
+                        "y": 85.973838
+                    },
+                    "uuid": "d23f9fd2-56c1-4cfc-8638-85bc52877435"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.877011,
+                        "y": 85.973838
+                    },
+                    "uuid": "679ebcbc-ed14-4064-8732-20ac1d399392"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.997011,
+                        "y": 85.973838
+                    },
+                    "uuid": "8d94e0bb-e400-4dbd-a14d-43bd42331db1"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 115.397011,
+                        "y": 83.733838
+                    },
+                    "uuid": "44106803-6c0d-429e-b33d-a0f07b4f8363"
+                },
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 116.047011,
+                        "y": 84.853838
+                    },
+                    "uuid": "7f751433-bfbe-40bd-a7e0-8bd6aba36cdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 115.397011,
+                        "y": 83.733838
+                    },
+                    "uuid": "44106803-6c0d-429e-b33d-a0f07b4f8363"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.757011,
+                        "y": 85.973838
+                    },
+                    "uuid": "d23f9fd2-56c1-4cfc-8638-85bc52877435"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.877011,
+                        "y": 85.973838
+                    },
+                    "uuid": "679ebcbc-ed14-4064-8732-20ac1d399392"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.997011,
+                        "y": 85.973838
+                    },
+                    "uuid": "8d94e0bb-e400-4dbd-a14d-43bd42331db1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "Segment of D20 on B.Silkscreen",
+                    "pos": {
+                        "x": 110.507011,
+                        "y": 84.853838
+                    },
+                    "uuid": "886ccd2a-9b0a-48a7-aa24-792530aa31a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'D+' on B.Silkscreen",
+                    "pos": {
+                        "x": 66.56,
+                        "y": 51.029999
+                    },
+                    "uuid": "9d8d28e4-1210-4ffd-b64b-c582df26d661"
+                },
+                {
+                    "description": "NPTH pad of SW2",
+                    "pos": {
+                        "x": 65.994511,
+                        "y": 50.103838
+                    },
+                    "uuid": "24ca316b-fbb0-4e09-8318-0599bbef08a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 74.299999,
+                        "y": 48.489999
+                    },
+                    "uuid": "f51ee0c0-b6fb-4cca-8663-21f6eda25e40"
+                },
+                {
+                    "description": "PTH pad 1 [D_R0C2] of SW3",
+                    "pos": {
+                        "x": 76.154511,
+                        "y": 47.563838
+                    },
+                    "uuid": "110a9028-3abc-4210-9ebb-bc5aaa102b56"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'D-' on B.Silkscreen",
+                    "pos": {
+                        "x": 74.299999,
+                        "y": 51.029999
+                    },
+                    "uuid": "3ec52d12-0219-4a24-8f61-2c49021a3312"
+                },
+                {
+                    "description": "NPTH pad of SW3",
+                    "pos": {
+                        "x": 74.884511,
+                        "y": 50.103838
+                    },
+                    "uuid": "e06900fb-5cc0-4419-b31f-44fe42d87765"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 63.0
+                    },
+                    "uuid": "26694d45-56b5-4896-b62a-7166588594b1"
+                },
+                {
+                    "description": "PTH pad 2 [COL2] of SW17",
+                    "pos": {
+                        "x": 77.817011,
+                        "y": 69.023838
+                    },
+                    "uuid": "a10d3306-7502-4252-9c7d-85a4c41e5eb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "PTH pad 1 [ROW1] of D19",
+                    "pos": {
+                        "x": 96.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "26181a8c-4b39-4d82-84ee-886a7323a5d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "PTH pad 1 [BOOT] of TP3",
+                    "pos": {
+                        "x": 93.25,
+                        "y": 85.75
+                    },
+                    "uuid": "76433289-dba8-4f53-82f7-8bfc5529c5a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 97.65,
+                        "y": 67.21
+                    },
+                    "uuid": "fc274fff-5d2b-42c8-9276-f5de6bac8335"
+                },
+                {
+                    "description": "PTH pad 2 [COL3] of SW18",
+                    "pos": {
+                        "x": 96.817011,
+                        "y": 69.023838
+                    },
+                    "uuid": "8017706d-1879-4e45-9ffb-00f7b936ab4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "PTH pad 2 [D_R1C3] of D19",
+                    "pos": {
+                        "x": 104.087011,
+                        "y": 84.853838
+                    },
+                    "uuid": "8ad20877-ce5d-4a7f-a717-b8dbef9e199d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GP20' on B.Silkscreen",
+                    "pos": {
+                        "x": 115.43,
+                        "y": 67.21
+                    },
+                    "uuid": "6200c825-0dd3-41a6-9a70-edc59bcff7e8"
+                },
+                {
+                    "description": "PTH pad 2 [COL4] of SW19",
+                    "pos": {
+                        "x": 115.817011,
+                        "y": 69.023838
+                    },
+                    "uuid": "f6cb4f0d-08d3-49ce-bfd1-c1676fb9c34c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "PTH pad 1 [ROW1] of D20",
+                    "pos": {
+                        "x": 109.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "9e0a7000-bc85-4398-a456-ced14f32a679"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "PTH pad 2 [D_R1C4] of D20",
+                    "pos": {
+                        "x": 117.087011,
+                        "y": 84.853838
+                    },
+                    "uuid": "d1626f53-c0d3-455b-98b1-85481437ce4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "PTH pad 1 [ROW1] of D19",
+                    "pos": {
+                        "x": 96.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "26181a8c-4b39-4d82-84ee-886a7323a5d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 84.0
+                    },
+                    "uuid": "b04baba1-7f7f-448a-869f-2f9800195379"
+                },
+                {
+                    "description": "PTH pad 2 [D_R1C3] of D19",
+                    "pos": {
+                        "x": 104.087011,
+                        "y": 84.853838
+                    },
+                    "uuid": "8ad20877-ce5d-4a7f-a717-b8dbef9e199d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U1 on B.Silkscreen",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 84.0
+                    },
+                    "uuid": "6fdff392-b26d-4ad0-9d69-645f872029dc"
+                },
+                {
+                    "description": "PTH pad 1 [D_R1C5] of SW20",
+                    "pos": {
+                        "x": 128.467011,
+                        "y": 71.563838
+                    },
+                    "uuid": "2ba26310-b892-4025-a49a-07d7cc956f99"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "PTH pad 2 [D_R1C4] of D20",
+                    "pos": {
+                        "x": 117.087011,
+                        "y": 84.853838
+                    },
+                    "uuid": "d1626f53-c0d3-455b-98b1-85481437ce4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'PICO UNDER PCB, CHIP SIDE UP, 3.0 mm GAP' on B.Silkscreen",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 85.2
+                    },
+                    "uuid": "32a1fb9f-509a-4de3-8e77-d760e9bebbcd"
+                },
+                {
+                    "description": "PTH pad 1 [ROW1] of D20",
+                    "pos": {
+                        "x": 109.467011,
+                        "y": 84.853838
+                    },
+                    "uuid": "9e0a7000-bc85-4398-a456-ced14f32a679"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
