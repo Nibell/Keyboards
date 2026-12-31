@@ -103,15 +103,17 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 2. **SMA + LED holes** in the top case back wall, right of the USB-C / Mac/Win recess, with `template-back-drill`:
    SMA 5.7 mm tapped 1/4"-36 UNS, LED 3.1 mm (flangeless 3 mm LED).
 3. **Back pad**: trim 18 mm off the soft pad behind the back wall for the coax and LED wires.
-4. **Foam cut-outs** for the SuperMini, 595s, fuses, J4, battery tray and wires. Plate foam: leave it out, or cut slits
-   for the diodes, SW83 and J1 (they sit on top of the PCB).
+4. **Foam cut-outs** for the SuperMini, 595s, fuses, J4, battery tray and wires, plus a 9 × 3 mm slit per diode
+   (print [`3d/foam-diode-slits.svg`](3d/foam-diode-slits.svg) at 100 % as a template). Plate foam: cut holes for
+   SW83 and J1 (the only parts on top), or leave it out.
 
 ## Build order
 
 1. **Antenna mod on the SuperMini** (the only fine soldering): desolder the ceramic chip antenna, cut the U.FL end
    off the pigtail and solder the 1.13 mm coax: centre conductor → RF feed pad, braid → the GND pad next to it.
    Keep the stripped part < 2 mm. Glue/tape the coax to the board as strain relief.
-2. **Diodes** on the top side (cathode band → square pad). Trim everything above U1/U2/U3 flush.
+2. **Diodes** on the bottom side, lying flat (cathode band → square pad, as on the bottom silk). Trim the leads flush
+   on top (switches sit there) and above U1/U2/U3.
 3. **Under the PCB**: U2/U3 74HC595 (notch = square pad), C1/C2, R1, J3/J4 (JST PH, openings as on the silk),
    F1/F2 (PTC fuses: bend them flat onto their silk outline, ~3 mm high), then the SuperMini on its pin headers,
    parts and USB-C facing down, ~0.5 mm gap (slide the plastic spacer off). Kapton over trimmed pins above it.
@@ -151,6 +153,8 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 - J4 LED: JST PH 2.0 connector + pigtail (was two solder pads).
 - F1 (battery +) and F2 (USB VBUS): 0.5 A PTC fuses, laid flat.
 - `battery-tray` has a plug bay under J3; the battery-wire foam cut-out is gone, F1/F2/J4 cut-outs changed.
+- Diodes moved to the bottom side (same holes): no plate-foam slits; the case foam gets slits instead
+  (`3d/foam-diode-slits.svg` template).
 - Silk "v2.0". Same firmware, same USB ID.
 
 ## Firmware
