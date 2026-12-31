@@ -15,7 +15,7 @@ positions come from Keychron's published CAD
 
 | Top | Bottom | 3D |
 |---|---|---|
-| ![](images/render-top.png) | ![](images/render-bottom.png) | ![](images/q1-pcba.png) |
+| ![](images/render-top.png) | ![](images/render-bottom.png) | ![](images/render-iso.png) |
 
 ## Features
 
@@ -53,7 +53,7 @@ cd Keyboards/custom-q1-rp2040
 - **`production/V2/`**: `custom-q1-rp2040.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports,
   `print-1to1.pdf` (1:1 paper print for test fitting).
   `production/V1/` is the previous revision (diodes on top), kept for reference.
-- **`3d/`**: `q1-pcba.step/.glb` – this PCB with Pico, headers, diodes and tacts (no Keychron geometry);
+- **`3d/`**: `custom-q1-rp2040.step/.glb` – this PCB with Pico, headers, diodes and tacts (no Keychron geometry);
   `foam-cut.txt` – where to trim the stock foams; `foam-diode-slits.svg` – 1:1 template for the diode slits.
 
 To make another board the same way, see [docs/new-keyboard.md](../docs/new-keyboard.md).
@@ -207,10 +207,10 @@ To change the firmware, edit the files directly in the `nibell/custom_q1_rp2040`
 
 ## 3D models
 
-`3d/q1-pcba.step` is the bare assembly: the PCB with Pico, headers, diodes and tacts.
+`3d/custom-q1-rp2040.step` is the bare assembly: the PCB with Pico, headers, diodes and tacts.
 
 ```sh
-kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' custom-q1-rp2040.kicad_pcb -o 3d/q1-pcba.step
+kicad-cli pcb export step --subst-models --component-filter 'D*,SW83,SW84,J1,TP*' custom-q1-rp2040.kicad_pcb -o 3d/custom-q1-rp2040.step
 ```
 
 Assemblies with Keychron's stock case, plate, keycaps and foams are not redistributed here because of Keychron's license.
