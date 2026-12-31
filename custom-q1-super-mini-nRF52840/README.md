@@ -46,7 +46,8 @@ The wired sibling is [custom-q1-rp2040](../custom-q1-rp2040) (Raspberry Pi Pico,
 - **`custom-q1-super-mini-nRF52840.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ PDF) and lib tables
   (shared `../extra` libraries, like custom-q1-rp2040).
 - **`images/`**: renders.
-- **`production/V2/`**: `custom-q1-super-mini-nRF52840.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
+- **`production/V2/`**: `custom-q1-super-mini-nRF52840.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports,
+  `print-1to1.pdf` (1:1 paper print for test fitting).
   `production/V1/` is the previous revision (soldered battery wires, no fuses), kept for reference.
 - **`3d/`**: `custom-q1-super-mini-nRF52840.step/.glb` (PCB with SuperMini, 595s, diodes; no Keychron geometry),
   `foam-cut.txt` (foam cuts **and case mods**), `print/` (printed parts, STEP + STL).
@@ -83,6 +84,14 @@ stock PCB, or buy new 3- or 5-pin MX switches).
 
 Upload `production/V2/custom-q1-super-mini-nRF52840.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG,
 no assembly. Pick "Specify a location" for the order number. Parts: `production/V2/bom.csv`.
+
+### Paper test fit (before ordering)
+
+Print `production/V2/print-1to1.pdf` at **100 % / Actual size** (not "fit to page") and check that the scale bar
+measures 100 mm. Page 1 is the top view on A3; pages 2–3 are the same view as two A4 tiles (overlap them on the red
+line and tape). Pages 4–6 are the mirrored bottom view (U1, U2/U3, J3/J4, F1/F2, diodes) in the same layout. Cut out
+the outline, then lay it on the plate and in the case. Check the screw holes, stab holes, the knob, J1 and the
+battery window.
 
 ## Printed parts (`3d/print/`)
 
@@ -155,6 +164,8 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 - `battery-tray` has a plug bay under J3; the battery-wire foam cut-out is gone, F1/F2/J4 cut-outs changed.
 - Diodes moved to the bottom side (same holes): no plate-foam slits; the case foam gets slits instead
   (`3d/foam-diode-slits.svg` template).
+- U1, U2/U3, C1/C2 and D77 moved so that no solder joint or part sits under the spacebar stabilizer wire
+  (it runs over the screw-hole line). The foam cut-outs for U1 and the 595s changed to match.
 - Silk "v2.0". Same firmware, same USB ID.
 
 ## Firmware

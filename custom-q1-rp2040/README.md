@@ -50,7 +50,8 @@ cd Keyboards/custom-q1-rp2040
 - **`custom-q1-rp2040.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ `custom-q1-rp2040-schematic.pdf`) and lib tables.
   Footprints, symbols and 3D models come from the repo's shared `../extra` libraries.
 - **`images/`**: renders of the PCB and PCBA.
-- **`production/V1/`**: `custom-q1-rp2040.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
+- **`production/V1/`**: `custom-q1-rp2040.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports,
+  `print-1to1.pdf` (1:1 paper print for test fitting).
 - **`3d/`**: `q1-pcba.step/.glb` – this PCB with Pico, headers, diodes and tacts (no Keychron geometry);
   `foam-cut.txt` – where to trim the stock foams.
 
@@ -79,11 +80,20 @@ Upload `production/V1/custom-q1-rp2040.zip` to JLCPCB with the defaults: 2 layer
 Pick "Specify a location" for the order number – the `JLCJLCJLCJLC` text on the back marks the spot. Board size is about 310.5 × 126.9 mm.
 No assembly service is needed. See `production/V1/bom.csv` for the parts.
 
+### Paper test fit (before ordering)
+
+Print `production/V1/print-1to1.pdf` at **100 % / Actual size** (not "fit to page") and check that the scale bar
+measures 100 mm. Page 1 is the top view on A3; pages 2–3 are the same view as two A4 tiles (overlap them on the red
+line and tape). Pages 4–6 are the mirrored bottom view (Pico) in the same layout. Cut out the outline, then lay it on
+the plate and in the case. Check the screw holes, stab holes, the knob, J1 and the Pico pocket.
+
 ## Build order
 
 1. **Desolder the encoder** from the stock PCB, or use a new EC11E with a 20 mm shaft.
 2. **Diodes** (top side, next to each switch; cathode band → square pad marked **K**). Diodes and switch leads that sit over the Pico area
    (left side; silk: "PICO UNDER PCB") **must be trimmed flush** after soldering, because the Pico sits 3 mm below them.
+   No diode sits under a stabilizer wire. D77, under the spacebar, sits just in front of the wire, so keep it flat
+   against the PCB.
 3. **Tact switches** RESET and BOOT on the top side. They line up with the plate openings and can be pressed with a
    pin through the plate.
 4. **Pico**:

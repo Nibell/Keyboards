@@ -22,8 +22,8 @@
 <polyline points="319.43,22.05 320.13,22.34 320.43,23.05" fill="none" stroke="black" stroke-width="0.3"/>
 <polyline points="320.43,144.61 319.84,146.02 318.43,146.61" fill="none" stroke="black" stroke-width="0.3"/>
 <line x1="320.43" y1="144.61" x2="320.43" y2="23.05" stroke="black" stroke-width="0.3"/>
-<rect x="152.00" y="117.00" width="53" height="26" fill="#ccc" stroke="none"/>
-<rect x="97.00" y="121.00" width="37" height="23" fill="#ccc" stroke="none"/>
+<rect x="152.00" y="117.00" width="53" height="29" fill="#ccc" stroke="none"/>
+<rect x="93.00" y="126.00" width="43" height="20" fill="#ccc" stroke="none"/>
 <rect x="71.00" y="41.00" width="36" height="13" fill="#ccc" stroke="none"/>
 <rect x="144.00" y="59.00" width="78" height="50" fill="#ccc" stroke="none"/>
 <rect x="60.00" y="22.00" width="8" height="8" fill="#ccc" stroke="none"/>
@@ -111,8 +111,8 @@
 <text x="83.71" y="72.02" font-size="1.8" text-anchor="middle" font-family="sans-serif">D19</text>
 <rect x="196.74" y="65.82" width="9" height="3" fill="none" stroke="red" stroke-width="0.3"/>
 <text x="201.24" y="71.02" font-size="1.8" text-anchor="middle" font-family="sans-serif">D40</text>
-<rect x="137.51" y="122.82" width="9" height="3" fill="none" stroke="red" stroke-width="0.3"/>
-<text x="142.01" y="128.02" font-size="1.8" text-anchor="middle" font-family="sans-serif">D77</text>
+<rect x="137.51" y="121.12" width="9" height="3" fill="none" stroke="red" stroke-width="0.3"/>
+<text x="142.01" y="126.32" font-size="1.8" text-anchor="middle" font-family="sans-serif">D77</text>
 <rect x="144.50" y="84.82" width="9" height="3" fill="none" stroke="red" stroke-width="0.3"/>
 <text x="149.00" y="90.02" font-size="1.8" text-anchor="middle" font-family="sans-serif">D52</text>
 <rect x="239.54" y="22.82" width="9" height="3" fill="none" stroke="red" stroke-width="0.3"/>

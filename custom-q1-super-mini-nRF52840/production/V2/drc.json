@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-31T09:12:48",
+    "date": "2026-12-31T15:16:26",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -26,7 +26,8 @@
     ],
     "included_severities": [
         "error",
-        "warning"
+        "warning",
+        "exclusion"
     ],
     "kicad_version": "10.0.8",
     "schematic_parity": [],
@@ -39,8 +40,8 @@
                 {
                     "description": "Footprint SW3",
                     "pos": {
-                        "x": 79.964511,
-                        "y": 50.103838
+                        "x": 79.9645,
+                        "y": 50.1038
                     },
                     "uuid": "0d6e2664-8913-417b-9291-e14f0249e537"
                 },
@@ -48,7 +49,7 @@
                     "description": "Footprint J1",
                     "pos": {
                         "x": 69.16,
-                        "y": 48.489999
+                        "y": 48.49
                     },
                     "uuid": "16ac4133-a812-429a-acc4-63e24c1daeb4"
                 }
@@ -63,21 +64,44 @@
                     "description": "Footprint J1",
                     "pos": {
                         "x": 69.16,
-                        "y": 48.489999
+                        "y": 48.49
                     },
                     "uuid": "16ac4133-a812-429a-acc4-63e24c1daeb4"
                 },
                 {
                     "description": "Footprint SW2",
                     "pos": {
-                        "x": 60.914511,
-                        "y": 50.103838
+                        "x": 60.9145,
+                        "y": 50.1038
                     },
                     "uuid": "7ce2b9a3-88af-4fae-898a-c362f7c3950f"
                 }
             ],
             "severity": "error",
             "type": "courtyards_overlap"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of ST7",
+                    "pos": {
+                        "x": 108.682,
+                        "y": 157.054
+                    },
+                    "uuid": "f51dc1d4-a218-4648-8f65-0faff38dfd64"
+                },
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 153.0
+                    },
+                    "uuid": "480ef816-f64d-455f-8cb2-c8ff55f64798"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
         },
         {
             "description": "PTH inside courtyard",
@@ -93,8 +117,8 @@
                 {
                     "description": "Footprint SW67",
                     "pos": {
-                        "x": 194.082011,
-                        "y": 131.103838
+                        "x": 194.082,
+                        "y": 131.1038
                     },
                     "uuid": "f236d746-c546-471e-9105-4aac8c1f167d"
                 }
@@ -116,8 +140,8 @@
                 {
                     "description": "Footprint SW67",
                     "pos": {
-                        "x": 194.082011,
-                        "y": 131.103838
+                        "x": 194.082,
+                        "y": 131.1038
                     },
                     "uuid": "f236d746-c546-471e-9105-4aac8c1f167d"
                 }
@@ -139,8 +163,8 @@
                 {
                     "description": "Footprint SW67",
                     "pos": {
-                        "x": 194.082011,
-                        "y": 131.103838
+                        "x": 194.082,
+                        "y": 131.1038
                     },
                     "uuid": "f236d746-c546-471e-9105-4aac8c1f167d"
                 }
@@ -172,7 +196,7 @@
             "type": "courtyards_overlap"
         },
         {
-            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
             "items": [
                 {
                     "description": "Zone [GND] on B.Cu, priority 0",
@@ -183,35 +207,12 @@
                     "uuid": "934bdcd8-a4c3-4e49-b1cb-d33810e3a894"
                 },
                 {
-                    "description": "PTH pad 2 [GND] of J1",
+                    "description": "PTH pad 8 [GND] of U3",
                     "pos": {
-                        "x": 71.7,
-                        "y": 48.489999
+                        "x": 150.4,
+                        "y": 153.0
                     },
-                    "uuid": "1bf4768d-8064-4e2f-96ae-2bb1943f2a6e"
-                }
-            ],
-            "severity": "error",
-            "type": "starved_thermal"
-        },
-        {
-            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
-            "items": [
-                {
-                    "description": "Zone [GND] on F.Cu, priority 0",
-                    "pos": {
-                        "x": 25.5,
-                        "y": 166.0
-                    },
-                    "uuid": "a18471b9-6c5d-4d74-a2f1-fb6e58e78063"
-                },
-                {
-                    "description": "PTH pad 7 [GND] of J1",
-                    "pos": {
-                        "x": 69.16,
-                        "y": 56.109999
-                    },
-                    "uuid": "f32fd3d7-814d-4999-9e06-b7b1afe60159"
+                    "uuid": "dd773186-448f-414f-9860-2be5f7179be3"
                 }
             ],
             "severity": "error",
@@ -229,35 +230,12 @@
                     "uuid": "934bdcd8-a4c3-4e49-b1cb-d33810e3a894"
                 },
                 {
-                    "description": "PTH pad 2 [GND] of SW83",
+                    "description": "PTH pad 23 [GND] of U1",
                     "pos": {
-                        "x": 135.829999,
-                        "y": 150.103999
+                        "x": 195.93,
+                        "y": 144.53
                     },
-                    "uuid": "2b37aff5-db4b-42e7-8e91-75aa79e871ae"
-                }
-            ],
-            "severity": "error",
-            "type": "starved_thermal"
-        },
-        {
-            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
-            "items": [
-                {
-                    "description": "Zone [GND] on F.Cu, priority 0",
-                    "pos": {
-                        "x": 25.5,
-                        "y": 166.0
-                    },
-                    "uuid": "a18471b9-6c5d-4d74-a2f1-fb6e58e78063"
-                },
-                {
-                    "description": "PTH pad 13 [GND] of U2",
-                    "pos": {
-                        "x": 115.69,
-                        "y": 147.23
-                    },
-                    "uuid": "f88a5d9d-7b0a-4d01-b3d2-d2096559fa3b"
+                    "uuid": "4df0e167-b23f-4cef-a6f3-59d497226491"
                 }
             ],
             "severity": "error",
@@ -270,7 +248,7 @@
                     "description": "Footprint H6",
                     "pos": {
                         "x": 165.582,
-                        "y": 138.603999
+                        "y": 138.604
                     },
                     "uuid": "08087dd2-663c-467d-a6da-d962af48231b"
                 }
@@ -300,7 +278,7 @@
                     "description": "Footprint H1",
                     "pos": {
                         "x": 318.905,
-                        "y": 140.603999
+                        "y": 140.604
                     },
                     "uuid": "0ea26d56-7a61-45fc-9a77-cb405578c5a1"
                 }
@@ -330,7 +308,7 @@
                     "description": "Footprint J1",
                     "pos": {
                         "x": 69.16,
-                        "y": 48.489999
+                        "y": 48.49
                     },
                     "uuid": "16ac4133-a812-429a-acc4-63e24c1daeb4"
                 }
@@ -389,8 +367,8 @@
                 {
                     "description": "Footprint SW83",
                     "pos": {
-                        "x": 129.329999,
-                        "y": 150.103999
+                        "x": 129.33,
+                        "y": 150.104
                     },
                     "uuid": "37f50946-fe2b-4e8a-bb28-e38cf712ef14"
                 }
@@ -570,7 +548,7 @@
                     "description": "Footprint H5",
                     "pos": {
                         "x": 51.721,
-                        "y": 153.103999
+                        "y": 153.104
                     },
                     "uuid": "ffd4f192-5cb1-46c8-a206-45305ac8eb29"
                 }
@@ -614,8 +592,8 @@
                 {
                     "description": "Footprint U3",
                     "pos": {
-                        "x": 148.81,
-                        "y": 139.61
+                        "x": 132.62,
+                        "y": 153.0
                     },
                     "uuid": "41244a7a-6b17-402c-a63a-15bb6005178c"
                 }
@@ -629,8 +607,8 @@
                 {
                     "description": "Footprint U2",
                     "pos": {
-                        "x": 123.31,
-                        "y": 139.61
+                        "x": 111.5,
+                        "y": 153.0
                     },
                     "uuid": "480ef816-f64d-455f-8cb2-c8ff55f64798"
                 }
@@ -660,7 +638,7 @@
                     "description": "Footprint U1",
                     "pos": {
                         "x": 184.5,
-                        "y": 149.25
+                        "y": 152.15
                     },
                     "uuid": "624863a1-49d4-43dc-b499-de58cba3161c"
                 }
@@ -704,8 +682,8 @@
                 {
                     "description": "Footprint C1",
                     "pos": {
-                        "x": 126.5,
-                        "y": 139.5
+                        "x": 112.0,
+                        "y": 147.2
                     },
                     "uuid": "c47963e6-09aa-4851-b7ff-cb882cec2a7a"
                 }
@@ -719,8 +697,8 @@
                 {
                     "description": "Footprint C2",
                     "pos": {
-                        "x": 138.0,
-                        "y": 139.5
+                        "x": 130.95,
+                        "y": 147.2
                     },
                     "uuid": "c52b7497-ef32-47d4-a58f-a87f216aa320"
                 }
@@ -749,8 +727,8 @@
                 {
                     "description": "Segment of SW2 on F.Silkscreen",
                     "pos": {
-                        "x": 68.014511,
-                        "y": 57.203838
+                        "x": 68.0145,
+                        "y": 57.2038
                     },
                     "uuid": "10f106c6-2c1f-4d96-b89b-2ff9d188ac58"
                 },
@@ -781,7 +759,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 67.78,
-                        "y": 48.489999
+                        "y": 48.49
                     },
                     "uuid": "bf291d8e-fe8d-44e5-b2d5-f894e6aa2462"
                 }
@@ -804,7 +782,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 67.78,
-                        "y": 49.759999
+                        "y": 49.76
                     },
                     "uuid": "b241e7fe-0f0d-4f7f-ad0f-4ab5a6a45a7e"
                 }
@@ -818,8 +796,8 @@
                 {
                     "description": "Segment of SW2 on F.Silkscreen",
                     "pos": {
-                        "x": 68.014511,
-                        "y": 57.203838
+                        "x": 68.0145,
+                        "y": 57.2038
                     },
                     "uuid": "10f106c6-2c1f-4d96-b89b-2ff9d188ac58"
                 },
@@ -841,8 +819,8 @@
                 {
                     "description": "Segment of SW2 on F.Silkscreen",
                     "pos": {
-                        "x": 53.814511,
-                        "y": 57.203838
+                        "x": 53.8145,
+                        "y": 57.2038
                     },
                     "uuid": "70fd3505-3211-41b6-ae37-280b1611b3bb"
                 },
@@ -850,7 +828,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 67.78,
-                        "y": 49.759999
+                        "y": 49.76
                     },
                     "uuid": "b241e7fe-0f0d-4f7f-ad0f-4ab5a6a45a7e"
                 }
@@ -865,15 +843,15 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 70.43,
-                        "y": 47.109999
+                        "y": 47.11
                     },
                     "uuid": "ac51aa46-c3ae-47a3-b0bf-a03a2feb55a3"
                 },
                 {
                     "description": "Segment of SW3 on F.Silkscreen",
                     "pos": {
-                        "x": 72.864511,
-                        "y": 43.003838
+                        "x": 72.8645,
+                        "y": 43.0038
                     },
                     "uuid": "c188511e-c284-4301-acca-83d224283e4a"
                 }
@@ -887,8 +865,8 @@
                 {
                     "description": "Segment of SW2 on F.Silkscreen",
                     "pos": {
-                        "x": 68.014511,
-                        "y": 57.203838
+                        "x": 68.0145,
+                        "y": 57.2038
                     },
                     "uuid": "10f106c6-2c1f-4d96-b89b-2ff9d188ac58"
                 },
@@ -896,7 +874,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 67.78,
-                        "y": 47.109999
+                        "y": 47.11
                     },
                     "uuid": "1167064f-6864-4208-a486-bccefab15173"
                 }
@@ -910,8 +888,8 @@
                 {
                     "description": "Segment of SW2 on F.Silkscreen",
                     "pos": {
-                        "x": 68.014511,
-                        "y": 57.203838
+                        "x": 68.0145,
+                        "y": 57.2038
                     },
                     "uuid": "10f106c6-2c1f-4d96-b89b-2ff9d188ac58"
                 },
@@ -919,7 +897,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 67.78,
-                        "y": 49.759999
+                        "y": 49.76
                     },
                     "uuid": "157a7dc7-030a-436a-a915-a6d2ff3cb2d2"
                 }
@@ -941,8 +919,8 @@
                 {
                     "description": "Segment of SW3 on F.Silkscreen",
                     "pos": {
-                        "x": 72.864511,
-                        "y": 43.003838
+                        "x": 72.8645,
+                        "y": 43.0038
                     },
                     "uuid": "c188511e-c284-4301-acca-83d224283e4a"
                 }
@@ -965,7 +943,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 73.08,
-                        "y": 47.109999
+                        "y": 47.11
                     },
                     "uuid": "edf384fa-4c84-4784-b1d1-72ec43fc3673"
                 }
@@ -979,8 +957,8 @@
                 {
                     "description": "Segment of SW3 on F.Silkscreen",
                     "pos": {
-                        "x": 72.864511,
-                        "y": 57.203838
+                        "x": 72.8645,
+                        "y": 57.2038
                     },
                     "uuid": "9c9c6514-5f07-4b09-9c20-52eab41e29e5"
                 },
@@ -988,7 +966,7 @@
                     "description": "Segment of J1 on F.Silkscreen",
                     "pos": {
                         "x": 73.08,
-                        "y": 47.109999
+                        "y": 47.11
                     },
                     "uuid": "edf384fa-4c84-4784-b1d1-72ec43fc3673"
                 }
@@ -1010,8 +988,8 @@
                 {
                     "description": "NPTH pad of SW2",
                     "pos": {
-                        "x": 65.994511,
-                        "y": 50.103838
+                        "x": 65.9945,
+                        "y": 50.1038
                     },
                     "uuid": "cf0c4032-6297-4f37-b1ad-d4b5fafc79b0"
                 }
@@ -1033,8 +1011,8 @@
                 {
                     "description": "PTH pad 1 [D_R0C2] of SW3",
                     "pos": {
-                        "x": 76.154511,
-                        "y": 47.563838
+                        "x": 76.1545,
+                        "y": 47.5638
                     },
                     "uuid": "aa212d93-1b66-4550-8321-08a47c0a31c4"
                 }
@@ -1046,10 +1024,125 @@
             "description": "Silkscreen clipped by solder mask",
             "items": [
                 {
+                    "description": "PCB text 'RESET' on F.Silkscreen",
+                    "pos": {
+                        "x": 132.579999,
+                        "y": 153.304
+                    },
+                    "uuid": "f5abaeb3-c3f3-432d-a60c-1948745b8f37"
+                },
+                {
+                    "description": "PTH pad 1 [COL9] of U3",
+                    "pos": {
+                        "x": 132.62,
+                        "y": 153.0
+                    },
+                    "uuid": "1b9abb71-2248-45b8-9332-69b4997e155a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'RESET' on F.Silkscreen",
+                    "pos": {
+                        "x": 132.579999,
+                        "y": 153.304
+                    },
+                    "uuid": "f5abaeb3-c3f3-432d-a60c-1948745b8f37"
+                },
+                {
+                    "description": "PTH pad 2 [COL10] of U3",
+                    "pos": {
+                        "x": 135.16,
+                        "y": 153.0
+                    },
+                    "uuid": "4f5376e3-d41f-40ca-80eb-ba6fa0e958fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SW83",
+                    "pos": {
+                        "x": 132.75,
+                        "y": 147.404
+                    },
+                    "uuid": "84c37010-add8-40f7-8c35-2174458f1f34"
+                },
+                {
+                    "description": "PTH pad 1 [VCC] of C2",
+                    "pos": {
+                        "x": 130.95,
+                        "y": 147.2
+                    },
+                    "uuid": "1141ae08-99c6-47e2-aadc-7072b9946c01"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of SW65 on F.Silkscreen",
+                    "pos": {
+                        "x": 148.982,
+                        "y": 138.2038
+                    },
+                    "uuid": "8326a2e8-5882-4acb-aa4b-c54b51363fd6"
+                },
+                {
+                    "description": "PTH pad 1 [ROW5] of D77",
+                    "pos": {
+                        "x": 154.772,
+                        "y": 138.9
+                    },
+                    "uuid": "7b22cbad-109b-4987-a09c-81130e5ebb85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of SW65 on F.Silkscreen",
+                    "pos": {
+                        "x": 148.982,
+                        "y": 138.2038
+                    },
+                    "uuid": "8326a2e8-5882-4acb-aa4b-c54b51363fd6"
+                },
+                {
+                    "description": "PTH pad 2 [D_R5C6] of D77",
+                    "pos": {
+                        "x": 162.392,
+                        "y": 138.9
+                    },
+                    "uuid": "6ca90a4c-fd22-473e-94c3-d3ca54b6689f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
                     "description": "Segment of SW67 on F.Silkscreen",
                     "pos": {
-                        "x": 201.182011,
-                        "y": 138.203838
+                        "x": 201.182,
+                        "y": 138.2038
                     },
                     "uuid": "9925bad3-4c7f-4a9f-84bf-9a22e12857c1"
                 },
@@ -1064,6 +1157,29 @@
             ],
             "severity": "warning",
             "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U2 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.61,
+                        "y": 159.46
+                    },
+                    "uuid": "d41e7357-27c6-4e96-9bc8-581f46a9a74b"
+                },
+                {
+                    "description": "PCB text 'U2 74HC595' on B.Silkscreen",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 160.0
+                    },
+                    "uuid": "fb2198fc-2b9e-45f6-8df4-de572d008c5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
         },
         {
             "description": "Silkscreen clearance",
@@ -1161,41 +1277,18 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "PCB text 'Nibell  -  Q1 V2 ISO  ZMK THT  v2.0  2026\ngithub.com/Nibell/Keyboards' on B.Silkscreen",
+                    "description": "PCB text 'U3 74HC595' on B.Silkscreen",
                     "pos": {
-                        "x": 158.5,
-                        "y": 157.0
+                        "x": 145.0,
+                        "y": 160.0
                     },
-                    "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
+                    "uuid": "9be48582-6aa0-46af-852e-f784cf59f6f5"
                 },
                 {
                     "description": "Segment of U3 on B.Silkscreen",
                     "pos": {
-                        "x": 147.65,
-                        "y": 138.28
-                    },
-                    "uuid": "8eee2b82-7361-412f-a2e3-245bbe296f49"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "PCB text 'Nibell  -  Q1 V2 ISO  ZMK THT  v2.0  2026\ngithub.com/Nibell/Keyboards' on B.Silkscreen",
-                    "pos": {
-                        "x": 158.5,
-                        "y": 157.0
-                    },
-                    "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
-                },
-                {
-                    "description": "Segment of U3 on B.Silkscreen",
-                    "pos": {
-                        "x": 142.35,
-                        "y": 158.72
+                        "x": 151.73,
+                        "y": 159.46
                     },
                     "uuid": "9d291a85-b566-4791-8036-d71eff7f624e"
                 }
@@ -1215,35 +1308,12 @@
                     "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
                 },
                 {
-                    "description": "PTH pad 11 [unconnected-(U1-D8-Pad11)] of U1",
+                    "description": "Segment of U3 on B.Silkscreen",
                     "pos": {
-                        "x": 173.07,
-                        "y": 156.87
+                        "x": 151.73,
+                        "y": 154.16
                     },
-                    "uuid": "4d31dfa8-3b3a-435e-b79a-37f7ad186223"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "PCB text 'Nibell  -  Q1 V2 ISO  ZMK THT  v2.0  2026\ngithub.com/Nibell/Keyboards' on B.Silkscreen",
-                    "pos": {
-                        "x": 158.5,
-                        "y": 157.0
-                    },
-                    "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
-                },
-                {
-                    "description": "Segment of U1 on B.Silkscreen",
-                    "pos": {
-                        "x": 202.28,
-                        "y": 158.14
-                    },
-                    "uuid": "aab26505-3733-4ff5-a05b-8596230fc7ba"
+                    "uuid": "a67ab422-dd98-44d9-b238-000702ed5f9a"
                 }
             ],
             "severity": "warning",
@@ -1264,32 +1334,9 @@
                     "description": "Segment of U1 on B.Silkscreen",
                     "pos": {
                         "x": 169.26,
-                        "y": 158.14
+                        "y": 161.04
                     },
                     "uuid": "b71b89a3-5dd3-46fb-9776-268c0427caa6"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "PCB text 'Nibell  -  Q1 V2 ISO  ZMK THT  v2.0  2026\ngithub.com/Nibell/Keyboards' on B.Silkscreen",
-                    "pos": {
-                        "x": 158.5,
-                        "y": 157.0
-                    },
-                    "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
-                },
-                {
-                    "description": "PTH pad 10 [unconnected-(U1-D7-Pad10)] of U1",
-                    "pos": {
-                        "x": 175.61,
-                        "y": 156.87
-                    },
-                    "uuid": "6ccc9d22-2950-47a1-97c6-2c4557b30990"
                 }
             ],
             "severity": "warning",
@@ -1309,8 +1356,8 @@
                 {
                     "description": "NPTH pad of SW2",
                     "pos": {
-                        "x": 65.994511,
-                        "y": 50.103838
+                        "x": 65.9945,
+                        "y": 50.1038
                     },
                     "uuid": "cf0c4032-6297-4f37-b1ad-d4b5fafc79b0"
                 }
@@ -1332,8 +1379,8 @@
                 {
                     "description": "PTH pad 1 [D_R0C2] of SW3",
                     "pos": {
-                        "x": 76.154511,
-                        "y": 47.563838
+                        "x": 76.1545,
+                        "y": 47.5638
                     },
                     "uuid": "aa212d93-1b66-4550-8321-08a47c0a31c4"
                 }
@@ -1355,8 +1402,8 @@
                 {
                     "description": "NPTH pad of SW3",
                     "pos": {
-                        "x": 74.884511,
-                        "y": 50.103838
+                        "x": 74.8845,
+                        "y": 50.1038
                     },
                     "uuid": "f79724f3-db44-4ad2-93f4-31fc12fb93ef"
                 }
@@ -1368,20 +1415,20 @@
             "description": "Silkscreen clipped by solder mask",
             "items": [
                 {
-                    "description": "PCB text 'Nibell  -  Q1 V2 ISO  ZMK THT  v2.0  2026\ngithub.com/Nibell/Keyboards' on B.Silkscreen",
+                    "description": "PCB text 'U3 74HC595' on B.Silkscreen",
                     "pos": {
-                        "x": 158.5,
-                        "y": 157.0
+                        "x": 145.0,
+                        "y": 160.0
                     },
-                    "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
+                    "uuid": "9be48582-6aa0-46af-852e-f784cf59f6f5"
                 },
                 {
-                    "description": "PTH pad 8 [GND] of U3",
+                    "description": "PTH pad 10 [VCC] of U3",
                     "pos": {
-                        "x": 148.81,
-                        "y": 157.39
+                        "x": 147.86,
+                        "y": 160.62
                     },
-                    "uuid": "dd773186-448f-414f-9860-2be5f7179be3"
+                    "uuid": "a9bf388f-f8da-49f9-a887-8d7438ba93ce"
                 }
             ],
             "severity": "warning",
@@ -1391,20 +1438,112 @@
             "description": "Silkscreen clipped by solder mask",
             "items": [
                 {
-                    "description": "PCB text 'Nibell  -  Q1 V2 ISO  ZMK THT  v2.0  2026\ngithub.com/Nibell/Keyboards' on B.Silkscreen",
+                    "description": "PCB text 'U3 74HC595' on B.Silkscreen",
                     "pos": {
-                        "x": 158.5,
-                        "y": 157.0
+                        "x": 145.0,
+                        "y": 160.0
                     },
-                    "uuid": "261cfeb9-1933-4d8f-8a25-20a264678f58"
+                    "uuid": "9be48582-6aa0-46af-852e-f784cf59f6f5"
                 },
                 {
-                    "description": "PTH pad 7 [unconnected-(U3-QH-Pad7)] of U3",
+                    "description": "PTH pad 11 [SR_CLK] of U3",
                     "pos": {
-                        "x": 148.81,
-                        "y": 154.85
+                        "x": 145.32,
+                        "y": 160.62
                     },
-                    "uuid": "ce90f661-0408-45ea-b341-9d028dac0b41"
+                    "uuid": "c358ba40-70dd-446f-bf2b-e7c981e34611"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'U3 74HC595' on B.Silkscreen",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 160.0
+                    },
+                    "uuid": "9be48582-6aa0-46af-852e-f784cf59f6f5"
+                },
+                {
+                    "description": "PTH pad 12 [SR_LATCH] of U3",
+                    "pos": {
+                        "x": 142.78,
+                        "y": 160.62
+                    },
+                    "uuid": "4e1cc0d1-446e-417f-9b62-ce352632f39d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'U2 74HC595' on B.Silkscreen",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 160.0
+                    },
+                    "uuid": "fb2198fc-2b9e-45f6-8df4-de572d008c5d"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of U2",
+                    "pos": {
+                        "x": 119.12,
+                        "y": 160.62
+                    },
+                    "uuid": "f88a5d9d-7b0a-4d01-b3d2-d2096559fa3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'U2 74HC595' on B.Silkscreen",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 160.0
+                    },
+                    "uuid": "fb2198fc-2b9e-45f6-8df4-de572d008c5d"
+                },
+                {
+                    "description": "PTH pad 14 [SR_DATA] of U2",
+                    "pos": {
+                        "x": 116.58,
+                        "y": 160.62
+                    },
+                    "uuid": "623b8f1f-2ef9-4100-94c8-b2b761f5dc95"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'U2 74HC595' on B.Silkscreen",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 160.0
+                    },
+                    "uuid": "fb2198fc-2b9e-45f6-8df4-de572d008c5d"
+                },
+                {
+                    "description": "PTH pad 12 [SR_LATCH] of U2",
+                    "pos": {
+                        "x": 121.66,
+                        "y": 160.62
+                    },
+                    "uuid": "dae3bdac-4000-42c6-8f08-182713deaa87"
                 }
             ],
             "severity": "warning",

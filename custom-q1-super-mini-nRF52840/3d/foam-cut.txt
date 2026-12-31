@@ -2,8 +2,8 @@ Bottom foams (3 mm PORON case foam + 1 mm silicone pad): cut through BOTH layers
 Measured from the LEFT edge and the BACK (USB side) edge of the PCB outline, foam lying top-up.
 
                                    from left edge     from back edge     size
-  U1 SuperMini + USB-C plug + J2 + F1 142 .. 195 mm     95 .. 121 mm      53 x 26 mm
-  U2/U3 74HC595 + C1/C2              87 .. 124 mm      99 .. 122 mm      37 x 23 mm
+  U1 SuperMini + USB-C plug + J2 + F1 142 .. 195 mm     95 .. 124 mm      53 x 29 mm
+  U2/U3 74HC595 + C1/C2              83 .. 126 mm     104 .. 124 mm      43 x 20 mm
   R1 + J4 (LED plug) + F2            61 .. 97 mm       19 .. 32 mm       36 x 13 mm
   battery tray flange + J3          134 .. 212 mm      37 .. 87 mm       78 x 50 mm
   SMA + LED wires (drop behind PCB)  50 .. 58 mm        0 ..  8 mm        8 x  8 mm
