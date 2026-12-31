@@ -11,9 +11,10 @@ You build a complete, ready-to-order keyboard in this repo. References – read 
 - `docs/new-keyboard.md` – the manual workflow; it explains every design rule used below.
 - `micropad4x4/` – the template for folder layout, README and firmware (simple board, already merged in QMK/VIA).
 - `custom-q1-rp2040/` – a large **wired** board (Raspberry Pi Pico 1 / RP2040, **QMK + VIA + Vial**): drop-in outline
-  from a case CAD, ISO layout, GND pours + stitching.
+  from a case CAD, ISO layout, GND pours + stitching. V2: diodes on the bottom, foam slit template, print PDF.
 - `custom-q1-super-mini-nRF52840/` – the same drop-in as a **wireless** board (SuperMini nRF52840 + 2 × 74HC595, LiPo,
-  SMA antenna, **ZMK**), with printed parts and case mods.
+  SMA antenna, **ZMK**), with printed parts and case mods. V2: JST PH battery/LED connectors, PTC fuses on BAT+ and
+  VBUS, diodes on the bottom, stab-wire clearance.
 - Git commit `1c92788` and earlier: `custom-q1-rp2040/` was called `custom-q1-pico/` (firmware `nibell/custom_q1_pico`).
 - Git commit `e7503be` – the removed `custom-q1-pico/tools/` pipeline (generators, router, schematic generator,
   firmware generator). Reference code only – extract it to a scratch folder, never commit it back:
@@ -49,9 +50,15 @@ the repo. Resolve at least:
 5. Controller side/mounting (default: on pin headers, top side like micropad4x4; under the PCB for drop-ins like the
    Q1 boards). Wireless: battery size/place, power switch, antenna (case material – metal needs an external antenna).
 6. Through-hole only (default, like both existing boards) or SMD allowed.
-7. Extras: rotary encoder(s), reset/boot tact switches, LEDs (default none), OLED.
-8. Case: PCB sandwich like micropad4x4 (switch plate + PCB + bottom plate, M3) / stock case / none.
-9. Firmware: RP2040 → QMK + VIA + Vial (default all three); nRF52840 → ZMK (+ ZMK Studio). Default keymap/layers.
+7. Part side. Drop-ins under a plate with plate foam default to **diodes and all other small parts on the bottom**;
+   only parts that must be pressed or reached go on top (tacts, J1). This is how both Q1 V2 boards are built.
+   Sandwich boards default to the top.
+8. Wireless power (nRF52840): battery on a **JST PH 2.0 side-entry connector** (never soldered wires), a **PTC fuse** on
+   battery + and on USB VBUS, a power switch, and off-board LEDs on a JST PH pigtail. Default: as in
+   custom-q1-super-mini-nRF52840 V2.
+9. Extras: rotary encoder(s), reset/boot tact switches, LEDs (default none), OLED.
+10. Case: PCB sandwich like micropad4x4 (switch plate + PCB + bottom plate, M3) / stock case / none.
+11. Firmware: RP2040 → QMK + VIA + Vial (default all three); nRF52840 → ZMK (+ ZMK Studio). Default keymap/layers.
 
 Then write the plan (pin map, matrix, board size, file list) to the session plan and confirm it once with the user.
 
@@ -94,6 +101,24 @@ Produce one layout file in `$SCRATCH/layout.json` that every later step reads (f
 - Sandwich case: PCB outline + switch plate (14 × 14 mm cut-outs at every switch) + bottom plate, all in one board
   file side by side, with matching M3 holes – exactly like `micropad4x4.kicad_pcb`.
 
+### Drop-in fit rules (learned on the Q1 boards – check every one)
+
+- **Stabilizer wires**: the wire (Ø1.6 mm, bottom ~0.8 mm above the PCB on the Q1) runs **over the stab screw-hole line**,
+  not over the stem holes. Read it from the stab STEP. Nothing may sit in the wire band: no top-side part body within
+  ±1.3 mm, and no top-side solder joint (that includes every bottom-mounted THT part) within ±2.5 mm of the wire.
+  Check this with a script for every stab after placement and again after routing.
+- **Parts on the bottom**: to flip a THT part but keep its holes, `Flip()` it, then try orientations 0/90/180/270 and
+  `Move()` it until every pad number is back on its old position. Then check its body against everything else under the
+  PCB, which is usually the controller: its **header plastic** (2.54 mm wide, centred on the pin row), USB connector
+  and components. Leave ≥ 0.2 mm. custom-q1-rp2040 V2 had to move D19/D20 0.25 mm away from the Pico headers.
+- **Case clearance**: load the case STEP/FCStd assembly and measure every part that is close to the case: the
+  controller, battery, connectors, antenna and LEDs. Measure in Z too. If a hole has to go through the case, extend an
+  existing cut-out when you can, so only one metal wall is drilled. Cut a foam slit or pocket for every bottom part
+  (`3d/foam-cut.txt` + a 1:1 SVG template like `3d/foam-diode-slits.svg`: foam = PCB − outline origin, verified against
+  every pad).
+- Under-PCB controller: check its pins, the switch pins above it and the diode leads. All of them are trimmed flush.
+  The README must say so.
+
 ## Phase 4 – KiCad project
 
 Create `<board>/` with:
@@ -107,13 +132,28 @@ Create `<board>/` with:
      diode cathode → row.
    - Outline on `Edge.Cuts`, mounting holes `MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom` (or the case's size),
      both marked board-only (`SetBoardOnly`, `SetExcludedFromBOM`, `SetExcludedFromPosFiles`), refs `H1…`.
+   - **Footprints**: use KiCad's built-in library when the part exists there. Examples: `Package_DIP:DIP-16_W7.62mm`,
+     `Capacitor_THT:C_Disc_*`, `Resistor_THT:R_Axial_DIN0207_*`, `Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal`,
+     `Fuse:Fuse_Bourns_MF-RHT050`, `Connector_PinHeader_2.54mm:*`. Use `extra/` only for keyboard-specific parts
+     (switches, stabs, controllers, diodes).
+   - Wireless power: battery + → PTC fuse (`F1`) → charger/BAT pin; USB VBUS → PTC fuse (`F2`). Battery and LED go on
+     JST PH connectors with a `+` / pin-1 mark on the silkscreen. Put the polarity check in the build steps, because JST PH
+     batteries are not standardised.
    - Silkscreen: back – board name, `v1.0 <year>`, `https://github.com/Nibell`, OSHW logo
-     (`Symbol:OSHW-Logo2_14.6x12mm_SilkScreen`, ref `LOGO1`, board-only), controller pin names; front – `K` at cathodes.
+     (`Symbol:OSHW-Logo2_14.6x12mm_SilkScreen`, ref `LOGO1`, board-only), controller pin names; diode side – `K` / band
+     at the cathodes.
    - Replace `${EXTRA}/3dmodels/` with `${KIPRJMOD}/../extra/3dmodels/` in the saved file.
 3. **Routing** – rows on F.Cu (horizontal), columns on B.Cu (vertical), 45° bends, 0.25 mm signal / 0.5 mm power,
    0.2 mm clearance. Small boards: route with a short script (straight row/column runs + fan-out to the controller,
    micropad4x4 is the model). Large boards: reuse `export.py` + `router.py` + `finish.py` from `e7503be`.
    Optional GND pours on both layers: then stitch them (`kfill.py` + `stitch.py`) until there is no isolated copper.
+   Freerouting (`java -jar freerouting.jar -de b.dsn -do b.ses -mp 20`) gotchas:
+   - `ImportSpecctraSES` replaces **all** tracks. Import a full route, never a partial reroute of locked tracks.
+     Hand-place the few remaining segments instead.
+   - It leaves dangling stubs. Run DRC with `--severity-all` and delete every `track_dangling` / `via_dangling`
+     segment. Repeat until there are none, then check that `unconnected_items` is still 0. A stub can be the only
+     link, so if it is, add a short track back.
+   - Take `list(board.GetTracks())` once before removing items. Calling it again after a `Remove()` can crash SWIG.
 4. **Schematic** – generate it from the board so it matches 1:1 (model: `gen_sch.py` in `e7503be`):
    symbols `extra:Placeholder_Keyswitch`, `extra:Placeholder_Diode`, `extra:MCU_Raspberry_Pi_Pico`,
    `extra:Placeholder_Switch`, `Device:RotaryEncoder_Switch`, global labels per net, `no_connect` on every unused
@@ -124,10 +164,12 @@ Create `<board>/` with:
 
 ```sh
 $CLI sch erc --format json -o $SCRATCH/erc.json <board>/<board>.kicad_sch
-$CLI pcb drc --refill-zones --schematic-parity --format json -o $SCRATCH/drc.json <board>/<board>.kicad_pcb
+$CLI pcb drc --refill-zones --schematic-parity --severity-all --format json -o $SCRATCH/drc.json <board>/<board>.kicad_pcb
 ```
 
-ERC: 0 errors. DRC: 0 `unconnected_items`, 0 clearance/short/hole errors, 0 `schematic_parity`. Allowed warnings:
+ERC: 0 errors. DRC: 0 `unconnected_items`, 0 clearance/short/hole errors, 0 `schematic_parity`,
+0 `track_dangling`/`via_dangling`, and the stabilizer-wire and bottom-part checks from Phase 3 pass. Courtyard overlaps
+you have measured as physically fine are allowed; list them in the report. Other allowed warnings:
 silk overlaps, `lib_footprint_issues` from the CLI not having the global KiCad library table, and deliberately
 net-less copper on plates. Fix and repeat until it passes. Also render and **look at** the images (Phase 5) – check
 key spacing, diode orientation, controller position and that nothing sits off the board.
@@ -152,6 +194,20 @@ Sandwich boards: one zip per layer in `production/V1/{Top,Middle,Bottom}/`, like
 (to export a layer: save a copy of the board, delete the other two layers from the copy, then plot it).
 View the renders and confirm all 3D models loaded (switches, diodes, controller).
 
+**1:1 paper print** `production/V<n>/print-1to1.pdf` (every board, so the user can test-fit before ordering):
+
+1. Export two SVGs at scale 1, board area only, with real-size holes:
+   - top: `$CLI pcb export svg --mode-single --layers Edge.Cuts,F.SilkS,F.Fab,F.Courtyard --sp --page-size-mode 2 --exclude-drawing-sheet --black-and-white --drill-shape-opt 2`
+   - bottom: the same with `--mirror` and the `B.*` layers.
+2. In a scratch venv, use `pymupdf` to place each SVG at 1:1:
+   - on A3 landscape;
+   - again as two A4 landscape tiles with 2 × 10 mm overlap and a red glue line.
+3. Every page gets a header ("print at 100 % / Actual size"), a 100 mm scale bar and a 20 × 20 mm square.
+4. Render a page and check that the page sizes are 420 × 297 mm / 297 × 210 mm.
+
+**Revisions**: a change to built hardware goes in `production/V<n+1>/`. Keep the old folder, bump the silk version
+(`v2.0`), and add a *Changes since V<n>* list to the README. Before anything is ordered, fixing in place is fine; say so.
+
 ## Phase 6 – README
 
 Copy `micropad4x4/README.md` and keep **the same sections in the same order**: title, intro, image table
@@ -160,7 +216,14 @@ Firmware, 3D models, Schematic and libraries, Editing the PCB, License. Fill in 
 pins, PID) – read them with pcbnew, don't guess. *What to buy* is a `| Qty | Part | Where |` table made from `bom.csv`
 (PCB at JLCPCB, controller, every part with an AliExpress search link or shop) plus a line on what is reused from a stock
 case; keep it in sync with `bom.csv`. Use metric units: wire in mm² (e.g. 0.14 mm²), never AWG. Board-specific subsections go under *Build order* or
-*Editing the PCB*. Add the board to *Repository Structure* in the root `README.md`.
+*Editing the PCB*. Also add these subsections, like the Q1 boards:
+- *Estimated cost* under *What to buy*: a `| Item | ≈ SEK | ≈ EUR |` table with packs, PCB ×5 incl. shipping + VAT, a total
+  row and tools-if-missing. Say these are rough prices.
+- *Paper test fit* under *Ordering*: how to print `print-1to1.pdf` and what to check.
+- Foam / case-mod steps with the templates.
+- Build steps that name the part side ("diodes on the **bottom**, trim leads flush on top"), the solder order (bottom parts
+  before an under-PCB controller) and the battery polarity check.
+- *Changes since V<n>* for a revision. Add the board to *Repository Structure* in the root `README.md`.
 
 ## Phase 7 – Firmware
 

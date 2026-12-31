@@ -78,6 +78,13 @@ For a **drop-in replacement**, measure the stock PCB or its CAD. The outline, ho
    - Rotate 2u+ footprints so the stabilizer sits under the key.
    - For a drop-in, copy the centres from the stock CAD.
 3. Put each diode next to its switch, all in the same orientation (cathode toward the row trace). This makes them easier to solder and check.
+   On a drop-in with plate foam, put the THT diodes on the **bottom** (`F` flips them; keep the same holes). Solder them
+   from the top and trim the leads flush. Cut a slit for each one in the case foam (`3d/foam-diode-slits.svg`).
+   Keep diode bodies ≥ 0.2 mm from bottom parts such as the controller header plastic.
+   - **Stabilizer wires** run over the stab screw-hole line. Keep top-side solder joints ±2.5 mm and top-side bodies
+     ±1.3 mm away from the wire.
+   - Wireless boards: put the battery and LEDs on JST PH 2.0 connectors, and a PTC fuse on battery + and on USB VBUS.
+     Prefer KiCad's built-in footprints for these.
 4. Controller: place it where the case has room. For a Pico under the PCB, check its height against the bottom case and the foam.
    Point USB toward the case opening or a daughterboard header.
 5. Draw the outline on `Edge.Cuts` (import the DXF from the case CAD with `File → Import → Graphics`).
@@ -94,14 +101,16 @@ For a **drop-in replacement**, measure the stock PCB or its CAD. The outline, ho
    - Add a GND zone over the whole board on **both** layers (`Add Filled Zone`, net GND, clearance 0.3 mm).
    - Stitch the two layers together with GND vias every 10–15 mm and in every isolated copper island.
    - Fill (`B`). The DRC report lists any isolated copper; make sure no zone piece is left without a via.
-6. Run **DRC** with *Test for parity between PCB and schematic* enabled. Target: **0 unconnected, 0 clearance errors, 0 parity errors**.
+6. Run **DRC** with *Test for parity between PCB and schematic* enabled, and report all severities. Target: **0 unconnected,
+   0 clearance errors, 0 parity errors, 0 dangling tracks or vias**. Autorouters leave stubs; delete them, then check
+   unconnected again.
    Silkscreen overlaps and courtyards inside switches are cosmetic.
 
 ## 6. Silkscreen
 
 - Front:
   - key names or references next to each switch
-  - a `K` or band at each diode cathode
+  - a `K` or band at each diode cathode (on the diode side)
   - `+` and pin-1 marks.
 - Back:
   - name, version, date
@@ -127,7 +136,10 @@ kicad-cli pcb export step --subst-models -o 3d/my-board.step my-board.kicad_pcb
 
 On macOS, `kicad-cli` is at `/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli` (or under `~/Applications`).
 Upload the zip to JLCPCB (2 layers, 1.6 mm, HASL or ENIG). Before paying, open it in JLCPCB's Gerber viewer and check every layer.
-A new revision goes in `production/V2/`.
+A new revision goes in `production/V2/`. Keep the old folder, bump the silk version and list *Changes since V1* in the README.
+
+Also add `production/V<n>/print-1to1.pdf`: the top and the mirrored bottom view at 1:1 (A3 + A4 tiles) with a 100 mm
+scale bar. Print it at 100 % and lay it in the case before ordering.
 
 ## 8. Firmware (QMK, VIA, Vial)
 
@@ -239,7 +251,9 @@ Copy the structure of [micropad4x4](../micropad4x4/README.md) or [custom-q1-rp20
 - specs: layout, controller, matrix, pin map
 - repository structure
 - **what to buy**: table with qty, part and where to buy (+ what is reused from a stock case), from `bom.csv`
-- ordering and build order
+- estimated cost (SEK + EUR)
+- ordering, paper test fit and build order (part side, polarity checks)
+- changes since the previous version
 - firmware
 - licence.
 
@@ -251,6 +265,10 @@ Add the board to *Repository Structure* in the root [README](../README.md).
 - [ ] No floating copper; both GND layers stitched
 - [ ] Unused controller pins left unconnected (not GND)
 - [ ] Footprints checked against a photo or the real case (ISO Enter, bottom row, holes, USB)
+- [ ] No dangling tracks or vias
+- [ ] Stabilizer wires clear; bottom parts clear the controller and case; foam slits match
+- [ ] Wireless: fuses on BAT+ and VBUS, JST battery polarity checked
+- [ ] Paper print test-fitted in the case
 - [ ] Gerbers checked in JLCPCB's viewer
 - [ ] Firmware: `qmk lint --strict` passes; `default`, `via` and `vial` compile
 - [ ] Board built and tested before opening the PRs
