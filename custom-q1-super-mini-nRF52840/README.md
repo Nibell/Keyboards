@@ -24,6 +24,8 @@ The wired sibling is [custom-q1-rp2040](../custom-q1-rp2040) (Raspberry Pi Pico,
 - **External antenna**: the SuperMini's chip antenna is swapped for a U.FL pigtail to an SMA bulkhead in the back wall
   (the aluminium case blocks the chip antenna).
 - **LiPo 603450** (~1000 mAh) in a 3D-printed tray in a window cut in the case floor, charged over the stock USB-C.
+  The cell **plugs in** (JST PH 2.0) and can be unplugged through the tray lid.
+- **PTC fuses** (resettable, 0.5 A) on battery + and on USB VBUS.
 - **Status LED** next to the antenna, at the same height as the USB-C port and the Mac/Win switch.
 
 ## Specs
@@ -35,7 +37,7 @@ The wired sibling is [custom-q1-rp2040](../custom-q1-rp2040) (Raspberry Pi Pico,
 | Matrix | 6 × 15, COL2ROW. Rows on GPIO, 15 columns from two daisy-chained 74HC595 on SPI |
 | Pins | ROW0–5 = P0.31, P0.29, P0.02, P1.15, P1.13, P1.11; 595 SER/SRCLK/RCLK = P0.17/P0.20/P0.22; encoder A/B = P0.24/P1.00; LED = P0.06 |
 | USB | Stock USB-C daughterboard → J1 → J2 → USB-C male plug breakout in the SuperMini's USB-C port |
-| Power | 1S LiPo → J3 (B+/B−). Battery − goes through the Mac/Win switch (J1 pin 5) = power switch |
+| Power | 1S LiPo → J3 (JST PH 2.0) → F1 (PTC 0.5 A) → B+. Battery − goes through the Mac/Win switch (J1 pin 5) = power switch. USB VBUS → F2 (PTC 0.5 A) → SuperMini |
 | PCB | 2-layer, 1.6 mm, GND pour on both layers with stitching vias, ~310.5 × 126.9 mm |
 | Firmware | ZMK shield `custom_q1_super_mini_nrf52840`, USB `4C4E:5132` (see *Firmware*) |
 
@@ -44,17 +46,18 @@ The wired sibling is [custom-q1-rp2040](../custom-q1-rp2040) (Raspberry Pi Pico,
 - **`custom-q1-super-mini-nRF52840.kicad_pro/_pcb/_sch`**: KiCad 10 project, schematic (+ PDF) and lib tables
   (shared `../extra` libraries, like custom-q1-rp2040).
 - **`images/`**: renders.
-- **`production/V1/`**: `custom-q1-super-mini-nRF52840.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
+- **`production/V2/`**: `custom-q1-super-mini-nRF52840.zip` (Gerbers + drill, JLCPCB-ready), `bom.csv`, DRC/ERC reports.
+  `production/V1/` is the previous revision (soldered battery wires, no fuses), kept for reference.
 - **`3d/`**: `custom-q1-super-mini-nRF52840.step/.glb` (PCB with SuperMini, 595s, diodes; no Keychron geometry),
   `foam-cut.txt` (foam cuts **and case mods**), `print/` (printed parts, STEP + STL).
 
 ## What to buy
 
-Everything on the PCB is through-hole. Full list with references: `production/V1/bom.csv`.
+Everything on the PCB is through-hole. Full list with references: `production/V2/bom.csv`.
 
 | Qty | Part | Where |
 |---|---|---|
-| 1 | PCB (`production/V1/custom-q1-super-mini-nRF52840.zip`, bare, no assembly) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs) |
+| 1 | PCB (`production/V2/custom-q1-super-mini-nRF52840.zip`, bare, no assembly) | [JLCPCB](https://jlcpcb.com) (min. 5 pcs) |
 | 1 | SuperMini nRF52840 (nice!nano v2 clone, normal ceramic-antenna version) + 2 × 12 pin headers | [AliExpress](https://www.aliexpress.com/w/wholesale-supermini-nrf52840.html) |
 | 2 | 74HC595 shift register, DIP-16 (SN74HC595N) | [AliExpress](https://www.aliexpress.com/w/wholesale-74hc595n-dip16.html) |
 | 83 | 1N4148 diode, DO-35 axial (buy 100) | [AliExpress](https://www.aliexpress.com/w/wholesale-1n4148-do-35.html) |
@@ -62,8 +65,11 @@ Everything on the PCB is through-hole. Full list with references: `production/V1
 | 1 | 1 kΩ resistor, 1/4 W axial | [AliExpress](https://www.aliexpress.com/w/wholesale-1k-resistor-1-4w.html) |
 | 1 | 6 × 3.5 mm tact switch, THT 2-pin, ~4.3 mm tall (RESET) | [AliExpress](https://www.aliexpress.com/w/wholesale-6x3.5-tact-switch-2pin.html) |
 | 1 | 3 mm flangeless LED, any colour | [AliExpress](https://www.aliexpress.com/w/wholesale-3mm-led-flat-top.html) |
+| 1 | JST PH 2.0 2-pin pre-crimped pigtail, 10 cm (for the LED) | [AliExpress](https://www.aliexpress.com/w/wholesale-jst-ph-2.0-2pin-cable.html) |
+| 2 | JST PH 2.0 2-pin **side-entry** header, THT (JST S2B-PH-K-S) – J3 battery, J4 LED | [AliExpress](https://www.aliexpress.com/w/wholesale-s2b-ph-k-s.html) |
+| 2 | PTC resettable fuse 0.5 A hold, radial 5.1 mm, ≤ 7.4 × 12.7 × 3 mm (Bourns MF-RHT050 or Littelfuse RXEF050) | [AliExpress](https://www.aliexpress.com/w/wholesale-mf-rht050.html) |
 | 1 | USB-C **male plug** breakout, 4 pads (VBUS/D−/D+/GND), max 10 mm wide / 3 mm thick | [AliExpress](https://www.aliexpress.com/w/wholesale-usb-type-c-male-plug-breakout-4p.html) |
-| 1 | 1S LiPo **603450** (6 × 34 × 50 mm, ~1000 mAh) with protection PCB | [AliExpress](https://www.aliexpress.com/w/wholesale-603450-lipo.html) |
+| 1 | 1S LiPo **603450** (6 × 34 × 50 mm, ~1000 mAh) with protection PCB and a **JST PH 2.0** plug | [AliExpress](https://www.aliexpress.com/w/wholesale-603450-lipo-jst-ph-2.0.html) |
 | 1 | U.FL (IPEX1) → SMA **female** bulkhead pigtail, 1.13 mm coax, 15–20 cm, long thread | [AliExpress](https://www.aliexpress.com/w/wholesale-ipex-to-sma-female-pigtail-1.13.html) |
 | 1 | 2.4 GHz SMA **male** stub antenna, 2–3 dBi (SMA, not RP-SMA) | [AliExpress](https://www.aliexpress.com/w/wholesale-2.4ghz-sma-antenna-stub.html) |
 | – | 5.7 mm drill + 1/4"-36 UNS tap, 3.1 mm drill, Kapton tape, 30 AWG wire | any |
@@ -75,14 +81,14 @@ stock PCB, or buy new 3- or 5-pin MX switches).
 
 ## Ordering
 
-Upload `production/V1/custom-q1-super-mini-nRF52840.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG,
-no assembly. Pick "Specify a location" for the order number. Parts: `production/V1/bom.csv`.
+Upload `production/V2/custom-q1-super-mini-nRF52840.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG,
+no assembly. Pick "Specify a location" for the order number. Parts: `production/V2/bom.csv`.
 
 ## Printed parts (`3d/print/`)
 
 | Part | Use |
 |---|---|
-| `battery-tray` | Holds the 603450 cell in the floor window; its roof stays under the PCB |
+| `battery-tray` | Holds the 603450 cell in the floor window; its roof stays under the PCB. The plug bay at its left end sits under J3 |
 | `battery-lid` | Flush, replaceable lid under the case |
 | `template-floor-window` | Lies on the case floor; scribe the 68 × 40 mm battery window |
 | `template-back-drill` | Clamps on the outside of the top case back wall; guide for the SMA and LED holes |
@@ -97,7 +103,8 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 2. **SMA + LED holes** in the top case back wall, right of the USB-C / Mac/Win recess, with `template-back-drill`:
    SMA 5.7 mm tapped 1/4"-36 UNS, LED 3.1 mm (flangeless 3 mm LED).
 3. **Back pad**: trim 18 mm off the soft pad behind the back wall for the coax and LED wires.
-4. **Foam cut-outs** for the SuperMini, 595s, battery tray and wires.
+4. **Foam cut-outs** for the SuperMini, 595s, fuses, J4, battery tray and wires. Plate foam: leave it out, or cut slits
+   for the diodes, SW83 and J1 (they sit on top of the PCB).
 
 ## Build order
 
@@ -105,7 +112,8 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
    off the pigtail and solder the 1.13 mm coax: centre conductor → RF feed pad, braid → the GND pad next to it.
    Keep the stripped part < 2 mm. Glue/tape the coax to the board as strain relief.
 2. **Diodes** on the top side (cathode band → square pad). Trim everything above U1/U2/U3 flush.
-3. **Under the PCB**: U2/U3 74HC595 (notch = square pad), C1/C2, R1, then the SuperMini on its pin headers,
+3. **Under the PCB**: U2/U3 74HC595 (notch = square pad), C1/C2, R1, J3/J4 (JST PH, openings as on the silk),
+   F1/F2 (PTC fuses: bend them flat onto their silk outline, ~3 mm high), then the SuperMini on its pin headers,
    parts and USB-C facing down, ~0.5 mm gap (slide the plastic spacer off). Kapton over trimmed pins above it.
 4. **RESET tact** (SW83) on top. Double-tap = UF2 bootloader.
 5. **USB-C plug breakout** in the SuperMini's port, 4 short wires to J2 (V+, D−, D+, G).
@@ -121,7 +129,11 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
 
    The Mac/Win switch connects its wire (J1 pin 5, battery −) to GND, so it switches the battery. If on/off is reversed,
    just flip the switch the other way – the position doesn't matter to the firmware.
-8. **Battery** to J3 (B+, B−), **LED** to J4 (long leg → A), **SMA bulkhead** in the case, coax along the route
+8. **Battery polarity check** before plugging in (JST PH batteries are not standardised): hold the plug as it will go
+   into J3 and measure its contacts with a multimeter – **+** must meet J3's **+** pin (square pad, silk "+").
+   If reversed, swap the two crimps in the plug (lift the latches with a needle). Then plug the battery into J3
+   through the tray's plug bay. **LED**: solder the PH pigtail to the LED (long leg on the wire that lands on J4 **A**),
+   heat-shrink, plug into J4. **SMA bulkhead** in the case, coax along the route
    in `foam-cut.txt` with slack so the top case can be lifted off.
 9. Stabs on the plate, plate + foam on the PCB, **switches** last.
 
@@ -132,6 +144,14 @@ All measurements and steps are in [`3d/foam-cut.txt`](3d/foam-cut.txt):
   still works as a wired keyboard.
 - With the switch on, hold **Fn+Del** for 2 s to turn the keyboard off (soft-off); any key turns it on again. It also
   goes to deep sleep after 30 min idle. Both still charge on USB.
+
+### Changes since V1
+
+- J3 battery: JST PH 2.0 side-entry connector at the left end of the battery tray (was two solder pads).
+- J4 LED: JST PH 2.0 connector + pigtail (was two solder pads).
+- F1 (battery +) and F2 (USB VBUS): 0.5 A PTC fuses, laid flat.
+- `battery-tray` has a plug bay under J3; the battery-wire foam cut-out is gone, F1/F2/J4 cut-outs changed.
+- Silk "v2.0". Same firmware, same USB ID.
 
 ## Firmware
 
@@ -170,8 +190,8 @@ and foams (built locally in `3d/with-stock-parts/`, gitignored) are not redistri
 ## Editing the PCB
 
 Open `custom-q1-super-mini-nRF52840.kicad_pro` in KiCad 10 from inside a clone of the whole repo. The workflow is in
-[docs/new-keyboard.md](../docs/new-keyboard.md). Remaining DRC items are cosmetic (silk overlaps, J1/J3 courtyards
-under switches by design, a few GND pads with one thermal spoke); 0 unconnected, 0 clearance errors.
+[docs/new-keyboard.md](../docs/new-keyboard.md). Remaining DRC items are cosmetic (silk overlaps, J1/J2 and J4/R1
+courtyards by design, a few GND pads with one thermal spoke); 0 unconnected, 0 clearance errors, 0 parity issues.
 
 ## License
 

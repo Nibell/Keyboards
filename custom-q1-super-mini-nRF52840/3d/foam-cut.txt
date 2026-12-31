@@ -2,12 +2,15 @@ Bottom foams (3 mm PORON case foam + 1 mm silicone pad): cut through BOTH layers
 Measured from the LEFT edge and the BACK (USB side) edge of the PCB outline, foam lying top-up.
 
                                    from left edge     from back edge     size
-  U1 SuperMini + USB-C plug + J2/J3  142 .. 186 mm      95 .. 121 mm      44 x 26 mm
+  U1 SuperMini + USB-C plug + J2 + F1 142 .. 195 mm     95 .. 121 mm      53 x 26 mm
   U2/U3 74HC595 + C1/C2              87 .. 124 mm      99 .. 122 mm      37 x 23 mm
-  R1 + J4 (status LED)               61 .. 80 mm       19 .. 25 mm       19 x  6 mm
-  battery tray flange               134 .. 212 mm      37 .. 87 mm       78 x 50 mm
-  battery wire (tray -> J3)         148 .. 162 mm      86 .. 96 mm       14 x 10 mm
+  R1 + J4 (LED plug) + F2            61 .. 97 mm       19 .. 32 mm       36 x 13 mm
+  battery tray flange + J3          134 .. 212 mm      37 .. 87 mm       78 x 50 mm
   SMA + LED wires (drop behind PCB)  50 .. 58 mm        0 ..  8 mm        8 x  8 mm
+
+F1/F2 (PTC fuses) are bent over and lie flat against the PCB (~3 mm). J3 (battery JST PH) sits
+inside the tray-flange cut-out, right above the plug bay at the tray's left end: the battery plug
+goes in there, its wire runs into the tray cavity.
 
 The SuperMini hangs ~4.7 mm under the PCB and ends ~0.5 mm above the case floor, so nothing may
 be left under it. The battery tray roof is 2.2 mm above the floor and sits under the PCB.
