@@ -80,6 +80,30 @@ Reused from the stock Q1 V2: case, plate, foams, gaskets, stabilizers, encoder +
 cable (the Mac/Win switch becomes the power switch), screws, keycaps and the **82 switches** (desolder them from the
 stock PCB, or buy new 3- or 5-pin MX switches).
 
+### Estimated cost
+
+Rough prices in SEK and EUR (1 EUR ≈ 11.5 SEK), including VAT and shipping to Sweden. Most parts come in packs, so there are spares.
+
+| Item | ≈ SEK | ≈ EUR |
+|---|---|---|
+| PCB, JLCPCB 5 pcs (310 × 127 mm, 2 layers), incl. shipping + VAT | 400–600 | 35–52 |
+| SuperMini nRF52840 | 40–70 | 3.5–6 |
+| 74HC595 DIP-16 (10-pack) | 20–30 | 2–3 |
+| 1N4148 (100-pack) | 20–30 | 2–3 |
+| 100 nF caps + 1 kΩ resistor (packs) | 20–30 | 2–3 |
+| Tact switch (pack) | 15–20 | 1.5–2 |
+| 3 mm flangeless LED (pack) | 10–20 | 1–2 |
+| JST PH 2.0 side-entry headers + pre-crimped pigtails (packs) | 40–70 | 3.5–6 |
+| PTC fuses 0.5 A (pack) | 20–30 | 2–3 |
+| USB-C male plug breakout | 15–25 | 1.5–2 |
+| LiPo 603450 with JST PH plug | 60–100 | 5–9 |
+| U.FL → SMA bulkhead pigtail + 2.4 GHz SMA stub antenna | 40–80 | 3.5–7 |
+| 3D prints (filament) | 10–20 | 1–2 |
+| **Total** | **≈ 700–1 100** | **≈ 60–95** |
+| Tools if missing: 1/4"-36 UNS tap, 5.7 + 3.1 mm drills, Kapton | + 150–300 | + 13–26 |
+
+The PCB is the largest cost, and JLCPCB's minimum order is 5 boards. Share the order with friends to make it cheaper.
+
 ## Ordering
 
 Upload `production/V2/custom-q1-super-mini-nRF52840.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG,

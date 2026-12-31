@@ -74,6 +74,23 @@ Reused from the stock Q1 V2: case, plate, foams, gaskets, stabilizers, encoder +
 cable, screws, keycaps and the **82 switches** (desolder them from the stock PCB, or buy new 3- or 5-pin MX switches).
 Optional: a new EC11E encoder with a 20 mm shaft instead of desoldering the stock one.
 
+### Estimated cost
+
+Rough prices in SEK and EUR (1 EUR ≈ 11.5 SEK), including VAT and shipping to Sweden. Most parts come in packs, so there are spares.
+
+| Item | ≈ SEK | ≈ EUR |
+|---|---|---|
+| PCB, JLCPCB 5 pcs (310 × 127 mm, 2 layers), incl. shipping + VAT | 400–600 | 35–52 |
+| Raspberry Pi Pico (RP2040) | 50–70 | 4.5–6 |
+| 1×20 pin headers (often included with the Pico) | 0–15 | 0–1.5 |
+| 1N4148 (100-pack) | 20–30 | 2–3 |
+| Tact switches (pack) | 15–20 | 1.5–2 |
+| Thin wire, Kapton | 0–50 | 0–4.5 |
+| **Total** | **≈ 500–800** | **≈ 45–70** |
+| Optional: new EC11E encoder, 20 mm shaft | + 20–40 | + 2–3.5 |
+
+The PCB is the largest cost, and JLCPCB's minimum order is 5 boards. Share the order with friends to make it cheaper.
+
 ## Ordering
 
 Upload `production/V1/custom-q1-rp2040.zip` to JLCPCB with the defaults: 2 layers, 1.6 mm, HASL or ENIG. **Black solder mask** is recommended (looks like the micropad4x4).
